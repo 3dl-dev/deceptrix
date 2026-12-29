@@ -33,6 +33,18 @@ the controller records (without logging the credential), a real login stays sile
 fake cuts the laptop and the user and the cut survives a restart, and uninstall leaves no
 residue. All of it on invented data, with a per-install seed, and no attack tools.
 
+## See the side-by-side demo
+
+```
+python3 tools/demo/run_demo.py
+```
+
+Runs the same attack twice, with and without the decoy pack, and prints the result: without
+fakes the scripted harvester reaches the file every run; with them it is caught every run, one
+alarm cuts access, and the cut survives a controller restart. The `demo` profile in the recipe
+runs this for you. It is a simulation (a scripted attacker, in-process, no real sign-in), not a
+live deployment.
+
 ## What this proves, and what comes next
 
 The self-proof shows the engine works on your machine. Pointing it at a live network (survey a

@@ -38,6 +38,26 @@
         { "name": "clean-uninstall", "check": "python3 -m identity.selftest --residue-clean",
           "why": "Uninstall leaves the machine as if the decoys were never there." }
       ]
+    },
+    "demo": {
+      "isolation": {
+        "none": true,
+        "why": "The demo is an in-process simulation on invented data: a scripted harvester, no network, no real sign-in, no real machine touched."
+      },
+      "preflight": [
+        { "name": "no-attack-tooling", "probe": "python3 -m decoy.selfcheck --no-attack-tools", "required": true,
+          "why": "Same safety gate: no attack tooling ships, controller is metadata-only." }
+      ],
+      "bringup": [
+        { "name": "install", "run": "python3 -m pip install -e . >/dev/null" }
+      ],
+      "health": [
+        { "name": "engine-imports", "check": "python3 -c \"import identity.demo\"" }
+      ],
+      "acceptance": [
+        { "name": "side-by-side-demo-runs", "check": "python3 tools/demo/run_demo.py | grep -Eq 'caught the attacker [ .]*20/20'",
+          "why": "Runs the shipped side-by-side demo and confirms the decisive result: with the decoy pack the attacker is caught every run (and, in the baseline arm, reaches the file every run). This is the demo a user runs to SEE it work; it is a simulation, not a live deployment." }
+      ]
     }
   },
   "operators_note": "sysop = a capable agent (Claude): clone, mint the seed, install, run the self-proof. petard = a local model (e.g. qwen4-35b): lights-out local ops from a generated corpus, nothing leaves the network. preflight = the safety gate: no attack tooling ships, consent is asserted before any live deployment.",
