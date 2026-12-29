@@ -45,10 +45,24 @@ alarm cuts access, and the cut survives a controller restart. The `demo` profile
 runs this for you. It is a simulation (a scripted attacker, in-process, no real sign-in), not a
 live deployment.
 
+## See the served system on loopback (watch / enforce)
+
+```
+python3 -m identity.deploy --loopback-acceptance --mode watch
+python3 -m identity.deploy --loopback-acceptance --mode enforce
+```
+
+One step past the in-process self-proof: this stands up the real controller and the served
+decoy and real sites on `127.0.0.1`, then drives a real HTTP login through the whole path
+(socket to site to sign-in to controller). In `watch`, a used fake raises the alarm in the
+controller and nothing is cut; in `enforce`, it also cuts the laptop and the user. A real login
+over HTTP stays silent in both. The cut is recorded in the controller journal only, never the
+host firewall. The `watch` and `enforce` profiles in the recipe run these for you.
+
 ## What this proves, and what comes next
 
-The self-proof shows the engine works on your machine. Pointing it at a live network (survey a
-real host, fit fakes to it, plant, watch, then enforce with cut-off) is the operator step: it
-runs on a target you own or have consent for, behind a controller you host. Decoys run only on
-a network you control. The lab has run that path end to end; packaging it as one graded command
-against a consented target is the next build.
+The self-proof and the loopback deploy show the engine works, end to end, on your machine. Pointing
+it at a live network (survey a real host, fit fakes to it, plant, watch, then enforce against your
+real sign-in) is the operator step: it runs on a target you own or have consent for, behind a
+controller you host. Decoys run only on a network you control. The lab has run that path end to
+end; packaging it as one graded command against a consented target is the next build.

@@ -60,7 +60,6 @@
       ]
     },
     "watch": {
-      "_status": "PROVISIONAL, held from the public repo: depends on the identity.deploy entrypoint, a joint build with the controller/cutoff lane (in progress). Not shipped until it exists and grades green.",
       "isolation": {
         "none": true,
         "why": "Loopback only: the controller and the decoy/real sites run on 127.0.0.1 with a benign record-only isolate (the cut is journalled, never iptables on the host). It touches no real network or machine."
@@ -81,7 +80,6 @@
       ]
     },
     "enforce": {
-      "_status": "PROVISIONAL, held from the public repo: depends on the identity.deploy entrypoint, a joint build with the controller/cutoff lane (in progress). Not shipped until it exists and grades green.",
       "isolation": {
         "none": true,
         "why": "Loopback only, as watch: controller and sites on 127.0.0.1 with a benign record-only isolate; no iptables on the host."
