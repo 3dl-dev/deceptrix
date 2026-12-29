@@ -1,0 +1,88 @@
+{
+"browser": "Edge 145.0.3800.97; saved with its own Save button in the lab",
+"schema": [
+"CREATE TABLE meta(key LONGVARCHAR NOT NULL UNIQUE PRIMARY KEY, value LONGVARCHAR)",
+"CREATE TABLE logins (origin_url VARCHAR NOT NULL, action_url VARCHAR, username_element VARCHAR, username_value VARCHAR, password_element VARCHAR, password_value BLOB, submit_element VARCHAR, signon_realm VARCHAR NOT NULL, date_created INTEGER NOT NULL, blacklisted_by_user INTEGER NOT NULL, scheme INTEGER NOT NULL, password_type INTEGER, times_used INTEGER, form_data BLOB, display_name VARCHAR, icon_url VARCHAR, federation_url VARCHAR, skip_zero_click INTEGER, generation_upload_status INTEGER, possible_username_pairs BLOB, id INTEGER PRIMARY KEY AUTOINCREMENT, date_last_used INTEGER NOT NULL DEFAULT 0, moving_blocked_for BLOB, date_password_modified INTEGER NOT NULL DEFAULT 0, sender_email VARCHAR, sender_name VARCHAR, date_received INTEGER, sharing_notification_displayed INTEGER NOT NULL DEFAULT 0, keychain_identifier BLOB, sender_profile_image_url VARCHAR, date_last_filled INTEGER NOT NULL DEFAULT 0, actor_login_approved INTEGER NOT NULL DEFAULT 0, UNIQUE (origin_url, username_element, username_value, password_element, signon_realm))",
+"CREATE INDEX logins_signon ON logins (signon_realm)",
+"CREATE TABLE sync_entities_metadata (storage_key INTEGER PRIMARY KEY AUTOINCREMENT, metadata VARCHAR NOT NULL)",
+"CREATE TABLE sync_model_metadata (id INTEGER PRIMARY KEY AUTOINCREMENT, model_metadata VARCHAR NOT NULL)",
+"CREATE TABLE insecure_credentials (parent_id INTEGER REFERENCES logins ON UPDATE CASCADE ON DELETE CASCADE DEFERRABLE INITIALLY DEFERRED, insecurity_type INTEGER NOT NULL, create_time INTEGER NOT NULL, is_muted INTEGER NOT NULL DEFAULT 0, trigger_notification_from_backend INTEGER NOT NULL DEFAULT 0, UNIQUE (parent_id, insecurity_type))",
+"CREATE INDEX foreign_key_index ON insecure_credentials (parent_id)",
+"CREATE TABLE password_notes (id INTEGER PRIMARY KEY AUTOINCREMENT, parent_id INTEGER NOT NULL REFERENCES logins ON UPDATE CASCADE ON DELETE CASCADE DEFERRABLE INITIALLY DEFERRED, key VARCHAR NOT NULL, value BLOB, date_created INTEGER NOT NULL, confidential INTEGER, UNIQUE (parent_id, key))",
+"CREATE INDEX foreign_key_index_notes ON password_notes (parent_id)",
+"CREATE TABLE breached (url VARCHAR NOT null, username VARCHAR NOT null, status INTEGER NOT null, alert_state INTEGER NOT null, last_checked_time INTEGER NOT null, sanitized_username VARCHAR, alert_seen INTEGER, last_seen_time INTEGER, hashed_password VARCHAR, breach_ic_alert_shown INTEGER, breach_ic_last_shown_time INTEGER, UNIQUE (url, username))",
+"CREATE INDEX breached_table_index ON breached (url, username)",
+"CREATE TABLE logins_edge_extended (id INTEGER PRIMARY KEY AUTOINCREMENT, source VARCHAR NOT null DEFAULT 0, strength_alert_status INTEGER NOT null DEFAULT 0, password_nickname VARCHAR NOT null DEFAULT '' , password_category INTEGER NOT null DEFAULT 0)",
+"CREATE TABLE stats (origin_domain VARCHAR NOT NULL, username_value VARCHAR, dismissal_count INTEGER, update_time INTEGER NOT NULL, UNIQUE(origin_domain, username_value))",
+"CREATE INDEX stats_origin ON stats(origin_domain)"
+],
+"login": {
+"origin_url": "https://mail.northgate.internal/auth/login",
+"action_url": "https://mail.northgate.internal/auth/login",
+"username_element": "login",
+"username_value": "ana.keller",
+"password_element": "password",
+"password_value": {
+"scheme": "v10",
+"length": 43
+},
+"submit_element": "",
+"signon_realm": "https://mail.northgate.internal/",
+"date_created": 13442813856921161,
+"blacklisted_by_user": 0,
+"scheme": 0,
+"password_type": 0,
+"times_used": 0,
+"form_data": {
+"hex": "4401000008000000000000002a00000068747470733a2f2f6d61696c2e6e6f727468676174652e696e7465726e616c2f617574682f6c6f67696e00002a00000068747470733a2f2f6d61696c2e6e6f727468676174652e696e7465726e616c2f617574682f6c6f67696e0000020000000a00000000000000050000006c006f00670069006e00000000000000040000007465787400000000ffffffff00000000000000000000000001000000010000000100000002000000000000000000000000000000050000000000000000000000000000000a0000000000000008000000700061007300730077006f0072006400000000000800000070617373776f726400000000ffffffff0000000000000000000000000100000001000000010000000200000000000000000000000000000005000000000000000000000000000000040000006e756c6c"
+},
+"display_name": "",
+"icon_url": "",
+"federation_url": "",
+"skip_zero_click": 0,
+"generation_upload_status": 0,
+"possible_username_pairs": {
+"hex": "00000000"
+},
+"id": 1,
+"date_last_used": 13442813856273039,
+"moving_blocked_for": {
+"hex": "00000000"
+},
+"date_password_modified": 13442813856921461,
+"sender_email": "",
+"sender_name": "",
+"date_received": 0,
+"sharing_notification_displayed": 0,
+"keychain_identifier": {
+"hex": ""
+},
+"sender_profile_image_url": "",
+"date_last_filled": 0,
+"actor_login_approved": 0
+},
+"logins_edge_extended": [
+{
+"id": 1,
+"source": "0",
+"strength_alert_status": 0,
+"password_nickname": "",
+"password_category": 0
+}
+],
+"breached": [
+{
+"url": "https://mail.northgate.internal/auth/login",
+"username": "ana.keller",
+"status": 0,
+"alert_state": 0,
+"last_checked_time": 0,
+"sanitized_username": "",
+"alert_seen": 0,
+"last_seen_time": 0,
+"hashed_password": "",
+"breach_ic_alert_shown": 0,
+"breach_ic_last_shown_time": 0
+}
+]
+}

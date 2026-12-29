@@ -1,0 +1,2554 @@
+lrwxrwxrwx|1|root|root|7|2024-04-22 13:08|/bin|usr/bin
+drwxr-xr-x|2|root|root|4096|2024-02-26 12:58|/bin.usr-is-merged|
+drwxr-xr-x|5|root|root|4096|install|/boot|
+-rw-------|1|root|root|9125925|2026-03-06 00:43|/boot/System.map-6.8.0-106-generic|
+-rw-------|1|root|root|9169276|2026-12-07 13:56|/boot/System.map-6.8.0-163-generic|
+-rw-r--r--|1|root|root|287601|2026-03-06 00:43|/boot/config-6.8.0-106-generic|
+-rw-r--r--|1|root|root|287755|2026-12-07 13:56|/boot/config-6.8.0-163-generic|
+drwx------|3|root|root|512|1970-01-01 00:00|/boot/efi|
+drwxr-xr-x|6|root|root|4096|install|/boot/grub|
+lrwxrwxrwx|1|root|root|28|install|/boot/initrd.img|initrd.img-6.8.0-163-generic
+-rw-r--r--|1|root|root|31041170|install|/boot/initrd.img-6.8.0-106-generic|
+-rw-r--r--|1|root|root|31099698|install|/boot/initrd.img-6.8.0-163-generic|
+lrwxrwxrwx|1|root|root|28|2026-03-23 12:58|/boot/initrd.img.old|initrd.img-6.8.0-106-generic
+drwx------|2|root|root|16384|2026-03-23 12:59|/boot/lost+found|
+lrwxrwxrwx|1|root|root|25|install|/boot/vmlinuz|vmlinuz-6.8.0-163-generic
+-rw-------|1|root|root|15034760|2026-03-06 06:23|/boot/vmlinuz-6.8.0-106-generic|
+-rw-------|1|root|root|15145352|2026-12-07 14:00|/boot/vmlinuz-6.8.0-163-generic|
+lrwxrwxrwx|1|root|root|25|2026-03-23 12:58|/boot/vmlinuz.old|vmlinuz-6.8.0-106-generic
+drwxr-xr-x|19|root|root|3960|install|/dev|
+drwxr-xr-x|108|root|root|4096|install|/etc|
+-rw-------|1|root|root|0|2026-03-23 12:56|/etc/.pwd.lock|
+-rw-r--r--|1|root|root|862|2026-03-23 12:56|/etc/.resolv.conf.systemd-resolved.bak|
+-rw-r--r--|1|root|root|208|2026-03-23 12:56|/etc/.updated|
+drwxr-xr-x|4|root|root|4096|2026-03-23 12:57|/etc/ModemManager|
+drwxr-xr-x|2|root|root|4096|install|/etc/PackageKit|
+drwxr-xr-x|4|root|root|4096|2026-03-23 12:56|/etc/X11|
+-rw-r--r--|1|root|root|3444|2023-07-05 17:42|/etc/adduser.conf|
+drwxr-xr-x|2|root|root|4096|install|/etc/alternatives|
+drwxr-xr-x|2|root|root|4096|install|/etc/apparmor|
+drwxr-xr-x|9|root|root|12288|install|/etc/apparmor.d|
+drwxr-xr-x|3|root|root|4096|install|/etc/apport|
+drwxr-xr-x|8|root|root|4096|2026-03-23 13:00|/etc/apt|
+drwxr-xr-x|2|root|root|4096|install|/etc/apt/apt.conf.d|
+drwxr-xr-x|2|root|root|4096|2024-03-31 17:01|/etc/apt/auth.conf.d|
+drwxr-xr-x|2|root|root|4096|2024-03-31 17:01|/etc/apt/keyrings|
+drwxr-xr-x|2|root|root|4096|install|/etc/apt/preferences.d|
+-rw-r--r--|1|root|root|270|2026-03-23 12:58|/etc/apt/sources.list|
+drwxr-xr-x|2|root|root|4096|install|/etc/apt/sources.list.d|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/etc/apt/trusted.gpg.d|
+-rw-r--r--|1|root|root|2319|2024-03-31 08:41|/etc/bash.bashrc|
+-rw-r--r--|1|root|root|45|2020-01-24 22:23|/etc/bash_completion|
+drwxr-xr-x|2|root|root|4096|install|/etc/bash_completion.d|
+-rw-r--r--|1|root|root|367|2022-08-02 15:34|/etc/bindresvport.blacklist|
+drwxr-xr-x|2|root|root|4096|2024-04-19 14:24|/etc/binfmt.d|
+drwxr-xr-x|2|root|root|4096|install|/etc/byobu|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:56|/etc/ca-certificates|
+-rw-r--r--|1|root|root|6992|install|/etc/ca-certificates.conf|
+-rw-r--r--|1|root|root|6288|2026-03-23 12:56|/etc/ca-certificates.conf.dpkg-old|
+drwxr-xr-x|5|root|root|4096|install|/etc/cloud|
+drwxr-xr-x|2|root|root|4096|install|/etc/console-setup|
+drwx------|2|root|root|4096|2024-04-19 14:24|/etc/credstore|
+drwx------|2|root|root|4096|2024-04-19 14:24|/etc/credstore.encrypted|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/etc/cron.d|
+-rw-r--r--|1|root|root|102|2024-03-31 00:06|/etc/cron.d/.placeholder|
+-rw-r--r--|1|root|root|201|2024-04-08 14:38|/etc/cron.d/e2scrub_all|
+-rw-r--r--|1|root|root|396|2024-01-09 20:31|/etc/cron.d/sysstat|
+drwxr-xr-x|2|root|root|4096|install|/etc/cron.daily|
+-rw-r--r--|1|root|root|102|2024-03-31 00:06|/etc/cron.daily/.placeholder|
+-rwxr-xr-x|1|root|root|376|2025-07-08 14:50|/etc/cron.daily/apport|
+-rwxr-xr-x|1|root|root|1478|2024-03-22 10:11|/etc/cron.daily/apt-compat|
+-rwxr-xr-x|1|root|root|123|2024-02-05 02:31|/etc/cron.daily/dpkg|
+-rwxr-xr-x|1|root|root|377|2024-04-08 16:11|/etc/cron.daily/logrotate|
+-rwxr-xr-x|1|root|root|1395|2024-03-29 19:33|/etc/cron.daily/man-db|
+-rwxr-xr-x|1|root|root|518|2024-01-09 20:31|/etc/cron.daily/sysstat|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/etc/cron.hourly|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/etc/cron.monthly|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/etc/cron.weekly|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/etc/cron.yearly|
+-rw-r--r--|1|root|root|1136|2024-03-31 00:06|/etc/crontab|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/etc/cryptsetup-initramfs|
+-rw-r--r--|1|root|root|54|2026-03-23 12:57|/etc/crypttab|
+drwxr-xr-x|4|root|root|4096|2026-03-23 12:56|/etc/dbus-1|
+-rw-r--r--|1|root|root|2967|2024-04-12 12:40|/etc/debconf.conf|
+-rw-r--r--|1|root|root|11|2024-04-22 13:04|/etc/debian_version|
+drwxr-xr-x|3|root|root|4096|install|/etc/default|
+-rw-r--r--|1|root|root|1706|2023-07-05 17:42|/etc/deluser.conf|
+drwxr-xr-x|2|root|root|4096|install|/etc/depmod.d|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:56|/etc/dhcp|
+-rw-r--r--|1|root|root|1429|2024-03-31 08:48|/etc/dhcpcd.conf|
+drwxr-xr-x|4|root|root|4096|install|/etc/dpkg|
+-rw-r--r--|1|root|root|685|2024-04-08 14:38|/etc/e2scrub.conf|
+-rw-r--r--|1|root|root|34|2026-03-23 12:58|/etc/ec2_version|
+-rw-r--r--|1|root|root|106|2026-03-23 12:56|/etc/environment|
+-rw-r--r--|1|root|root|1853|2022-10-17 22:36|/etc/ethertypes|
+drwxr-xr-x|4|root|root|4096|2026-03-23 12:58|/etc/fonts|
+-rw-r--r--|1|root|root|146|2026-03-23 12:59|/etc/fstab|
+-rw-r--r--|1|root|root|694|2024-04-08 15:57|/etc/fuse.conf|
+drwxr-xr-x|4|root|root|4096|install|/etc/fwupd|
+-rw-r--r--|1|root|root|2584|2024-01-31 00:34|/etc/gai.conf|
+drwxr-xr-x|2|root|root|4096|install|/etc/gnutls|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/etc/groff|
+-rw-r--r--|1|root|root|868|install|/etc/group|
+-rw-r--r--|1|root|root|854|install|/etc/group-|
+drwxr-xr-x|2|root|root|4096|install|/etc/grub.d|
+-rw-r-----|1|root|shadow|732|install|/etc/gshadow|
+-rw-r-----|1|root|shadow|722|install|/etc/gshadow-|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:56|/etc/gss|
+-rw-r--r--|1|root|root|4436|2022-10-06 12:47|/etc/hdparm.conf|
+-rw-r--r--|1|root|root|92|2024-04-22 13:04|/etc/host.conf|
+-rw-r--r--|1|root|root|13|install|/etc/hostname|
+-rw-r--r--|1|root|root|551|install|/etc/hosts|
+-rw-r--r--|1|root|root|411|2026-03-23 12:58|/etc/hosts.allow|
+-rw-r--r--|1|root|root|711|2026-03-23 12:58|/etc/hosts.deny|
+drwxr-xr-x|2|root|root|4096|install|/etc/init.d|
+drwxr-xr-x|5|root|root|4096|2026-03-23 12:58|/etc/initramfs-tools|
+-rw-r--r--|1|root|root|1875|2024-03-31 08:21|/etc/inputrc|
+drwxr-xr-x|4|root|root|4096|install|/etc/iproute2|
+drwxr-xr-x|2|root|root|4096|install|/etc/iscsi|
+-rw-r--r--|1|root|root|26|2026-09-06 14:29|/etc/issue|
+-rw-r--r--|1|root|root|19|2026-09-06 14:29|/etc/issue.net|
+drwxr-xr-x|5|root|root|4096|2026-03-23 12:57|/etc/kernel|
+drwxrwxr-x|2|root|landscape|4096|2025-08-21 01:44|/etc/landscape|
+-rw-r--r--|1|root|root|22352|install|/etc/ld.so.cache|
+-rw-r--r--|1|root|root|34|2022-08-02 15:34|/etc/ld.so.conf|
+drwxr-xr-x|2|root|root|4096|install|/etc/ld.so.conf.d|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/etc/ldap|
+-rw-r--r--|1|root|root|267|2024-04-22 13:04|/etc/legal|
+-rw-r--r--|1|root|root|191|2024-03-31 00:20|/etc/libaudit.conf|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/etc/libblockdev|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/etc/libibverbs.d|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/etc/libnl-3|
+-rw-r--r--|1|root|root|2996|2024-03-30 07:42|/etc/locale.alias|
+-rw-r--r--|1|root|root|13|2026-03-23 12:58|/etc/locale.conf|
+-rw-r--r--|1|root|root|9563|install|/etc/locale.gen|
+lrwxrwxrwx|1|root|root|27|2026-03-23 12:56|/etc/localtime|/usr/share/zoneinfo/Etc/UTC
+drwxr-xr-x|4|root|root|4096|2026-03-23 12:57|/etc/logcheck|
+-rw-r--r--|1|root|root|12345|2024-02-22 12:30|/etc/login.defs|
+-rw-r--r--|1|root|root|586|2024-04-08 16:11|/etc/logrotate.conf|
+drwxr-xr-x|2|root|root|4096|install|/etc/logrotate.d|
+-rw-r--r--|1|root|root|104|2026-09-06 14:29|/etc/lsb-release|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:58|/etc/lvm|
+-r--r--r--|1|root|root|33|install|/etc/machine-id|
+-rw-r--r--|1|root|root|111|2024-03-31 07:35|/etc/magic|
+-rw-r--r--|1|root|root|111|2024-03-31 07:35|/etc/magic.mime|
+-rw-r--r--|1|root|root|5230|2024-04-08 14:45|/etc/manpath.config|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/etc/mdadm|
+-rw-r--r--|1|root|root|75113|2023-07-12 13:08|/etc/mime.types|
+-rw-r--r--|1|root|root|744|2024-04-08 14:38|/etc/mke2fs.conf|
+drwxr-xr-x|2|root|root|4096|install|/etc/modprobe.d|
+-rw-r--r--|1|root|root|212|2026-03-23 12:56|/etc/modules|
+drwxr-xr-x|2|root|root|4096|install|/etc/modules-load.d|
+lrwxrwxrwx|1|root|root|19|2026-03-23 12:56|/etc/mtab|../proc/self/mounts
+drwx------|2|root|root|4096|install|/etc/multipath|
+-rw-r--r--|1|root|root|41|2025-07-22 15:44|/etc/multipath.conf|
+-rw-r--r--|1|root|root|11424|2023-05-23 12:56|/etc/nanorc|
+drwxr-xr-x|6|root|root|4096|install|/etc/needrestart|
+-rw-r--r--|1|root|root|767|2024-03-31 02:18|/etc/netconfig|
+drwxr-xr-x|2|root|root|4096|install|/etc/netplan|
+drwxr-xr-x|4|root|root|4096|2026-03-23 12:57|/etc/network|
+drwxr-xr-x|8|root|root|4096|2026-03-23 12:56|/etc/networkd-dispatcher|
+-rw-r--r--|1|root|root|91|2024-04-22 13:04|/etc/networks|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/etc/newt|
+-rwxr-xr-x|1|root|root|243|2023-10-19 14:02|/etc/nftables.conf|
+-rw-r--r--|1|root|root|526|2026-03-23 12:56|/etc/nsswitch.conf|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/etc/opt|
+lrwxrwxrwx|1|root|root|21|2026-09-06 14:29|/etc/os-release|../usr/lib/os-release
+-rw-r--r--|1|root|root|6920|2024-07-03 16:00|/etc/overlayroot.conf|
+-rw-r--r--|1|root|root|112|2026-03-23 12:58|/etc/overlayroot.local.conf|
+-rw-r--r--|1|root|root|552|2022-10-13 17:41|/etc/pam.conf|
+drwxr-xr-x|2|root|root|4096|install|/etc/pam.d|
+-rw-r--r--|1|root|root|1803|install|/etc/passwd|
+-rw-r--r--|1|root|root|1762|install|/etc/passwd-|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/etc/perl|
+drwxr-xr-x|4|root|root|4096|2026-03-23 12:57|/etc/pki|
+drwxr-xr-x|2|root|root|4096|2025-02-25 05:47|/etc/plymouth|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/etc/pm|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/etc/polkit-1|
+drwxr-xr-x|2|root|root|4096|install|/etc/pollinate|
+-rw-r--r--|1|root|root|582|2024-04-22 13:04|/etc/profile|
+drwxr-xr-x|2|root|root|4096|install|/etc/profile.d|
+-rw-r--r--|1|root|root|3144|2022-10-17 22:19|/etc/protocols|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/etc/python3|
+drwxr-xr-x|2|root|root|4096|install|/etc/python3.12|
+drwxr-xr-x|3|root|root|4096|install|/etc/qemu|
+drwxr-xr-x|2|root|root|4096|install|/etc/rc0.d|
+drwxr-xr-x|2|root|root|4096|install|/etc/rc1.d|
+drwxr-xr-x|2|root|root|4096|install|/etc/rc2.d|
+drwxr-xr-x|2|root|root|4096|install|/etc/rc3.d|
+drwxr-xr-x|2|root|root|4096|install|/etc/rc4.d|
+drwxr-xr-x|2|root|root|4096|install|/etc/rc5.d|
+drwxr-xr-x|2|root|root|4096|install|/etc/rc6.d|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/etc/rcS.d|
+lrwxrwxrwx|1|root|root|39|2026-03-23 12:56|/etc/resolv.conf|../run/systemd/resolve/stub-resolv.conf
+lrwxrwxrwx|1|root|root|13|2026-12-07 21:13|/etc/rmt|/usr/sbin/rmt
+-rw-r--r--|1|root|root|911|2022-10-17 22:24|/etc/rpc|
+-rw-r--r--|1|root|root|1213|2024-03-22 02:28|/etc/rsyslog.conf|
+drwxr-xr-x|2|root|root|4096|install|/etc/rsyslog.d|
+-rw-r--r--|1|root|root|3663|2016-06-20 00:31|/etc/screenrc|
+drwxr-xr-x|4|root|root|4096|install|/etc/security|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/etc/selinux|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/etc/sensors.d|
+-rw-r--r--|1|root|root|10593|2024-03-31 02:31|/etc/sensors3.conf|
+-rw-r--r--|1|root|root|12813|2021-03-27 22:32|/etc/services|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/etc/sgml|
+-rw-r-----|1|root|shadow|891|install|/etc/shadow|
+-rw-r-----|1|root|shadow|864|install|/etc/shadow-|
+-rw-r--r--|1|root|root|148|install|/etc/shells|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/etc/skel|
+drwxr-xr-x|6|root|root|4096|install|/etc/sos|
+drwxr-xr-x|4|root|root|4096|install|/etc/ssh|
+-rw-r--r--|1|root|root|620042|2026-03-04 17:55|/etc/ssh/moduli|
+-rw-r--r--|1|root|root|1649|2026-03-04 17:55|/etc/ssh/ssh_config|
+drwxr-xr-x|2|root|root|4096|2026-03-04 17:55|/etc/ssh/ssh_config.d|
+-rw-------|1|root|root|513|install|/etc/ssh/ssh_host_ecdsa_key|
+-rw-r--r--|1|root|root|179|install|/etc/ssh/ssh_host_ecdsa_key.pub|
+-rw-------|1|root|root|411|install|/etc/ssh/ssh_host_ed25519_key|
+-rw-r--r--|1|root|root|99|install|/etc/ssh/ssh_host_ed25519_key.pub|
+-rw-------|1|root|root|2602|install|/etc/ssh/ssh_host_rsa_key|
+-rw-r--r--|1|root|root|571|install|/etc/ssh/ssh_host_rsa_key.pub|
+-rw-r--r--|1|root|root|342|2020-12-07 19:19|/etc/ssh/ssh_import_id|
+-rw-r--r--|1|root|root|3517|2026-03-04 17:55|/etc/ssh/sshd_config|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/etc/ssh/sshd_config.d|
+drwxr-xr-x|4|root|root|4096|install|/etc/ssl|
+-rw-r--r--|1|root|root|41|install|/etc/subgid|
+-rw-r--r--|1|root|root|22|install|/etc/subgid-|
+-rw-r--r--|1|root|root|41|install|/etc/subuid|
+-rw-r--r--|1|root|root|22|install|/etc/subuid-|
+-rw-r--r--|1|root|root|4343|2024-04-08 14:50|/etc/sudo.conf|
+-rw-r--r--|1|root|root|9804|2024-04-08 14:50|/etc/sudo_logsrvd.conf|
+-r--r-----|1|root|root|1800|2024-01-29 17:09|/etc/sudoers|
+drwxr-x---|2|root|root|4096|install|/etc/sudoers.d|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/etc/supercat|
+-rw-r--r--|1|root|root|2209|2024-03-24 15:35|/etc/sysctl.conf|
+drwxr-xr-x|2|root|root|4096|install|/etc/sysctl.d|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/etc/sysstat|
+drwxr-xr-x|6|root|root|4096|install|/etc/systemd|
+drwxr-xr-x|2|root|root|4096|install|/etc/terminfo|
+-rw-r--r--|1|root|root|8|install|/etc/timezone|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/etc/tmpfiles.d|
+drwxr-xr-x|2|root|root|4096|install|/etc/ubuntu-advantage|
+-rw-r--r--|1|root|root|1260|2023-01-27 13:29|/etc/ucf.conf|
+drwxr-xr-x|4|root|root|4096|install|/etc/udev|
+drwxr-xr-x|2|root|root|4096|install|/etc/udisks2|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:58|/etc/ufw|
+drwxr-xr-x|3|root|root|4096|install|/etc/update-manager|
+drwxr-xr-x|2|root|root|4096|install|/etc/update-motd.d|
+drwxr-xr-x|2|root|root|4096|2025-04-02 09:15|/etc/update-notifier|
+-rw-r--r--|1|root|root|1523|2024-04-08 16:21|/etc/usb_modeswitch.conf|
+drwxr-xr-x|2|root|root|4096|2023-12-16 21:51|/etc/usb_modeswitch.d|
+lrwxrwxrwx|1|root|root|16|2026-03-23 12:56|/etc/vconsole.conf|default/keyboard
+drwxr-xr-x|2|root|root|4096|install|/etc/vim|
+drwxr-xr-x|4|root|root|4096|install|/etc/vmware-tools|
+lrwxrwxrwx|1|root|root|23|2024-02-26 12:58|/etc/vtrgb|/etc/alternatives/vtrgb
+-rw-r--r--|1|root|root|4942|2024-06-19 12:14|/etc/wgetrc|
+-rw-r--r--|1|root|root|681|2024-04-08 15:54|/etc/xattr.conf|
+drwxr-xr-x|4|root|root|4096|2026-03-23 12:56|/etc/xdg|
+drwxr-xr-x|2|root|root|4096|install|/etc/xml|
+-rw-r--r--|1|root|root|460|2023-01-20 13:39|/etc/zsh_command_not_found|
+drwxr-xr-x|4|root|root|4096|install|/home|
+lrwxrwxrwx|1|root|root|7|2024-04-22 13:08|/lib|usr/lib
+drwxr-xr-x|2|root|root|4096|2024-04-08 14:37|/lib.usr-is-merged|
+lrwxrwxrwx|1|root|root|9|2024-04-22 13:08|/lib64|usr/lib64
+drwx------|2|root|root|16384|2026-03-23 12:59|/lost+found|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/media|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/mnt|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/opt|
+dr-xr-xr-x|132|root|root|0|install|/proc|
+drwx------|3|root|root|4096|install|/root|
+drwxr-xr-x|28|root|root|900|install|/run|
+lrwxrwxrwx|1|root|root|8|2024-04-22 13:08|/sbin|usr/sbin
+drwxr-xr-x|2|root|root|4096|2024-03-31 09:00|/sbin.usr-is-merged|
+drwxr-xr-x|2|root|root|4096|install|/snap|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/srv|
+dr-xr-xr-x|13|root|root|0|install|/sys|
+drwxrwxrwt|13|root|root|4096|install|/tmp|
+drwxr-xr-x|12|root|root|4096|2026-03-23 12:56|/usr|
+drwxr-xr-x|2|root|root|36864|install|/usr/bin|
+lrwxrwxrwx|1|root|root|4|2026-06-22 18:59|/usr/bin/NF|col1
+-rwxr-xr-x|1|root|root|133672|2026-09-10 05:59|/usr/bin/VGAuthService|
+-rwxr-xr-x|1|root|root|55744|2026-08-25 15:09|/usr/bin/[|
+-rwxr-xr-x|1|root|root|18744|2026-09-18 17:52|/usr/bin/aa-enabled|
+-rwxr-xr-x|1|root|root|18744|2026-09-18 17:52|/usr/bin/aa-exec|
+-rwxr-xr-x|1|root|root|18736|2026-09-18 17:52|/usr/bin/aa-features-abi|
+-rwxr-xr-x|1|root|root|1622|2026-12-07 13:56|/usr/bin/acpidbg|
+-rwxr-xr-x|1|root|root|16422|2026-01-05 16:17|/usr/bin/add-apt-repository|
+-rwxr-xr-x|1|root|root|14720|2026-11-23 19:53|/usr/bin/addpart|
+-rwxr-xr-x|1|root|root|2322|2026-07-29 09:18|/usr/bin/apport-bug|
+-rwxr-xr-x|1|root|root|13625|2026-07-29 14:09|/usr/bin/apport-cli|
+lrwxrwxrwx|1|root|root|10|2026-07-29 14:09|/usr/bin/apport-collect|apport-bug
+-rwxr-xr-x|1|root|root|3790|2026-07-29 14:09|/usr/bin/apport-unpack|
+-rwxr-xr-x|1|root|root|141544|2024-04-08 14:37|/usr/bin/appstreamcli|
+lrwxrwxrwx|1|root|root|6|2024-04-08 14:45|/usr/bin/apropos|whatis
+-rwxr-xr-x|1|root|root|18824|2026-11-02 12:55|/usr/bin/apt|
+lrwxrwxrwx|1|root|root|18|2026-01-05 16:17|/usr/bin/apt-add-repository|add-apt-repository
+-rwxr-xr-x|1|root|root|88544|2026-11-02 12:55|/usr/bin/apt-cache|
+-rwxr-xr-x|1|root|root|27104|2026-11-02 12:55|/usr/bin/apt-cdrom|
+-rwxr-xr-x|1|root|root|31120|2026-11-02 12:55|/usr/bin/apt-config|
+-rwxr-xr-x|1|root|root|23008|2026-11-02 12:55|/usr/bin/apt-extracttemplates|
+-rwxr-xr-x|1|root|root|227816|2026-11-02 12:55|/usr/bin/apt-ftparchive|
+-rwxr-xr-x|1|root|root|51680|2026-11-02 12:55|/usr/bin/apt-get|
+-rwxr-xr-x|1|root|root|28664|2026-11-02 12:55|/usr/bin/apt-key|
+-rwxr-xr-x|1|root|root|55776|2026-11-02 12:55|/usr/bin/apt-mark|
+-rwxr-xr-x|1|root|root|51608|2026-11-02 12:55|/usr/bin/apt-sortpkgs|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/arch|
+-rwxr-xr-x|1|root|root|984|2024-01-02 08:49|/usr/bin/automat-visualize3|
+lrwxrwxrwx|1|root|root|21|2024-04-08 16:12|/usr/bin/awk|/etc/alternatives/awk
+-rwxr-xr-x|1|root|root|55816|2026-08-25 15:09|/usr/bin/b2sum|
+-rwxr-xr-x|1|root|root|39432|2026-08-25 15:09|/usr/bin/base32|
+-rwxr-xr-x|1|root|root|39432|2026-08-25 15:09|/usr/bin/base64|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/basename|
+-rwxr-xr-x|1|root|root|47624|2026-08-25 15:09|/usr/bin/basenc|
+-rwxr-xr-x|1|root|root|1446024|2024-03-31 08:41|/usr/bin/bash|
+-rwxr-xr-x|1|root|root|6988|2024-03-31 08:41|/usr/bin/bashbug|
+-rwxr-xr-x|1|root|root|93000|2024-04-08 14:37|/usr/bin/bc|
+-rwxr-xr-x|1|root|root|125792|2024-04-01 18:13|/usr/bin/boltctl|
+-rwxr-xr-x|1|root|root|2250576|2025-02-05 01:33|/usr/bin/bpftrace|
+-rwxr-xr-x|1|root|root|1009016|2025-02-05 01:33|/usr/bin/bpftrace-aotrt|
+-rwxr-xr-x|1|root|root|1025280|2024-03-31 08:43|/usr/bin/btrfs|
+-rwxr-xr-x|1|root|root|590128|2024-03-31 08:43|/usr/bin/btrfs-convert|
+-rwxr-xr-x|1|root|root|532784|2024-03-31 08:43|/usr/bin/btrfs-find-root|
+-rwxr-xr-x|1|root|root|565552|2024-03-31 08:43|/usr/bin/btrfs-image|
+-rwxr-xr-x|1|root|root|532784|2024-03-31 08:43|/usr/bin/btrfs-map-logical|
+-rwxr-xr-x|1|root|root|528688|2024-03-31 08:43|/usr/bin/btrfs-select-super|
+lrwxrwxrwx|1|root|root|5|2024-03-31 08:43|/usr/bin/btrfsck|btrfs
+-rwxr-xr-x|1|root|root|557360|2024-03-31 08:43|/usr/bin/btrfstune|
+-rwxr-xr-x|1|root|root|96864|2026-10-15 15:58|/usr/bin/busctl|
+-rwxr-xr-x|1|root|root|2124608|2024-08-13 13:42|/usr/bin/busybox|
+-rwxr-xr-x|1|root|root|8703|2026-06-22 18:59|/usr/bin/byobu|
+-rwxr-xr-x|1|root|root|996|2026-06-22 18:59|/usr/bin/byobu-config|
+-rwxr-xr-x|1|root|root|4774|2026-06-22 18:59|/usr/bin/byobu-ctrl-a|
+-rwxr-xr-x|1|root|root|1295|2026-06-22 18:59|/usr/bin/byobu-disable|
+-rwxr-xr-x|1|root|root|1341|2026-06-22 18:59|/usr/bin/byobu-disable-prompt|
+-rwxr-xr-x|1|root|root|1182|2026-06-22 18:59|/usr/bin/byobu-enable|
+-rwxr-xr-x|1|root|root|1453|2026-06-22 18:59|/usr/bin/byobu-enable-prompt|
+-rwxr-xr-x|1|root|root|1421|2026-06-22 18:59|/usr/bin/byobu-export|
+-rwxr-xr-x|1|root|root|7209|2026-06-22 18:59|/usr/bin/byobu-janitor|
+-rwxr-xr-x|1|root|root|1506|2026-06-22 18:59|/usr/bin/byobu-keybindings|
+-rwxr-xr-x|1|root|root|3329|2026-06-22 18:59|/usr/bin/byobu-launch|
+-rwxr-xr-x|1|root|root|1910|2026-06-22 18:59|/usr/bin/byobu-launcher|
+-rwxr-xr-x|1|root|root|2529|2026-06-22 18:59|/usr/bin/byobu-launcher-install|
+-rwxr-xr-x|1|root|root|1561|2026-06-22 18:59|/usr/bin/byobu-launcher-uninstall|
+-rwxr-xr-x|1|root|root|3348|2026-06-22 18:59|/usr/bin/byobu-layout|
+-rwxr-xr-x|1|root|root|1156|2026-06-22 18:59|/usr/bin/byobu-prompt|
+-rwxr-xr-x|1|root|root|1410|2026-06-22 18:59|/usr/bin/byobu-quiet|
+-rwxr-xr-x|1|root|root|3298|2026-06-22 18:59|/usr/bin/byobu-reconnect-sockets|
+lrwxrwxrwx|1|root|root|5|2026-06-22 18:59|/usr/bin/byobu-screen|byobu
+-rwxr-xr-x|1|root|root|1452|2026-06-22 18:59|/usr/bin/byobu-select-backend|
+-rwxr-xr-x|1|root|root|5180|2026-06-22 18:59|/usr/bin/byobu-select-profile|
+-rwxr-xr-x|1|root|root|1012|2026-06-22 18:59|/usr/bin/byobu-select-session|
+-rwxr-xr-x|1|root|root|1697|2026-06-22 18:59|/usr/bin/byobu-shell|
+-rwxr-xr-x|1|root|root|1306|2026-06-22 18:59|/usr/bin/byobu-silent|
+-rwxr-xr-x|1|root|root|6015|2026-06-22 18:59|/usr/bin/byobu-status|
+-rwxr-xr-x|1|root|root|1207|2026-06-22 18:59|/usr/bin/byobu-status-detail|
+lrwxrwxrwx|1|root|root|5|2026-06-22 18:59|/usr/bin/byobu-tmux|byobu
+-rwxr-xr-x|1|root|root|4667|2026-06-22 18:59|/usr/bin/byobu-ugraph|
+-rwxr-xr-x|1|root|root|11996|2026-06-22 18:59|/usr/bin/byobu-ulevel|
+-rwxr-xr-x|1|root|root|6841|2026-12-01 22:55|/usr/bin/c_rehash|
+lrwxrwxrwx|1|root|root|3|2026-08-31 11:36|/usr/bin/captoinfo|tic
+-rwxr-xr-x|1|root|root|39384|2026-08-25 15:09|/usr/bin/cat|
+-rwxr-xr-x|1|root|root|31504|2024-04-08 14:45|/usr/bin/catman|
+-rwxr-xr-x|1|root|root|224|2026-10-15 17:00|/usr/bin/cftp3|
+-rwxr-sr-x|1|root|shadow|71832|2026-12-16 18:32|/usr/bin/chage|
+lrwxrwxrwx|1|root|root|10|2023-08-20 12:12|/usr/bin/chardet|chardetect
+-rwxr-xr-x|1|root|root|221|2023-08-20 12:12|/usr/bin/chardetect|
+-rwxr-xr-x|1|root|root|14656|2024-04-28 23:44|/usr/bin/chattr|
+-rwxr-xr-x|1|root|root|59912|2026-08-25 15:09|/usr/bin/chcon|
+-rwsr-xr-x|1|root|root|72504|2026-12-16 18:32|/usr/bin/chfn|
+-rwxr-xr-x|1|root|root|59912|2026-08-25 15:09|/usr/bin/chgrp|
+-rwxr-xr-x|1|root|root|55816|2026-08-25 15:09|/usr/bin/chmod|
+-rwxr-xr-x|1|root|root|22912|2026-11-23 19:53|/usr/bin/choom|
+-rwxr-xr-x|1|root|root|59912|2026-08-25 15:09|/usr/bin/chown|
+-rwxr-xr-x|1|root|root|31104|2026-11-23 19:53|/usr/bin/chrt|
+-rwsr-xr-x|1|root|root|44632|2026-12-16 18:32|/usr/bin/chsh|
+-rwxr-xr-x|1|root|root|14712|2024-03-31 09:02|/usr/bin/chvt|
+-rwxr-xr-x|1|root|root|27080|2024-01-09 20:31|/usr/bin/cifsiostat|
+-rwxr-xr-x|1|root|root|150674|2026-06-05 14:57|/usr/bin/ckbcomp|
+-rwxr-xr-x|1|root|root|227|2026-10-15 17:00|/usr/bin/ckeygen3|
+-rwxr-xr-x|1|root|root|104984|2026-08-25 15:09|/usr/bin/cksum|
+-rwxr-xr-x|1|root|root|14656|2026-08-31 11:36|/usr/bin/clear|
+-rwxr-xr-x|1|root|root|14568|2024-03-31 08:41|/usr/bin/clear_console|
+-rwxr-xr-x|1|root|root|966|2026-11-16 21:42|/usr/bin/cloud-id|
+-rwxr-xr-x|1|root|root|970|2026-11-16 21:42|/usr/bin/cloud-init|
+-rwxr-xr-x|1|root|root|2176|2026-07-27 14:56|/usr/bin/cloud-init-per|
+-rwxr-xr-x|1|root|root|43408|2026-08-26 18:15|/usr/bin/cmp|
+-rwxr-xr-x|1|root|root|14640|2024-03-31 09:02|/usr/bin/codepage|
+-rwxr-xr-x|1|root|root|22920|2026-11-23 19:53|/usr/bin/col|
+-rwxr-xr-x|1|root|root|963|2026-06-22 18:59|/usr/bin/col1|
+lrwxrwxrwx|1|root|root|4|2026-06-22 18:59|/usr/bin/col2|col1
+lrwxrwxrwx|1|root|root|4|2026-06-22 18:59|/usr/bin/col3|col1
+lrwxrwxrwx|1|root|root|4|2026-06-22 18:59|/usr/bin/col4|col1
+lrwxrwxrwx|1|root|root|4|2026-06-22 18:59|/usr/bin/col5|col1
+lrwxrwxrwx|1|root|root|4|2026-06-22 18:59|/usr/bin/col6|col1
+lrwxrwxrwx|1|root|root|4|2026-06-22 18:59|/usr/bin/col7|col1
+lrwxrwxrwx|1|root|root|4|2026-06-22 18:59|/usr/bin/col8|col1
+lrwxrwxrwx|1|root|root|4|2026-06-22 18:59|/usr/bin/col9|col1
+-rwxr-xr-x|1|root|root|14728|2026-11-23 19:53|/usr/bin/colcrt|
+-rwxr-xr-x|1|root|root|14728|2026-11-23 19:53|/usr/bin/colrm|
+-rwxr-xr-x|1|root|root|39304|2026-11-23 19:53|/usr/bin/column|
+-rwxr-xr-x|1|root|root|39440|2026-08-25 15:09|/usr/bin/comm|
+-rwxr-xr-x|1|root|root|225|2026-10-15 17:00|/usr/bin/conch3|
+-rwxr-xr-x|1|root|root|15375|2026-12-17 12:41|/usr/bin/corelist|
+-rwxr-xr-x|1|root|root|141848|2026-08-25 15:09|/usr/bin/cp|
+-rwxr-xr-x|1|root|root|8360|2026-12-17 12:41|/usr/bin/cpan|
+-rwxr-xr-x|1|root|root|8381|2026-12-17 12:41|/usr/bin/cpan5.38-x86_64-linux-gnu|
+-rwxr-xr-x|1|root|root|140928|2026-08-18 18:18|/usr/bin/cpio|
+-rwxr-xr-x|1|root|root|1622|2026-12-07 13:56|/usr/bin/cpupower|
+-rwxr-sr-x|1|root|crontab|39664|2024-03-31 00:06|/usr/bin/crontab|
+-rwxr-xr-x|1|root|root|51720|2026-08-25 15:09|/usr/bin/csplit|
+-rwxr-xr-x|1|root|root|960|2026-06-22 18:59|/usr/bin/ctail|
+lrwxrwxrwx|1|root|root|6|2026-04-15 06:53|/usr/bin/ctstat|lnstat
+-rwxr-xr-x|1|root|root|297288|2026-12-17 15:11|/usr/bin/curl|
+-rwxr-xr-x|1|root|root|39432|2026-08-25 15:09|/usr/bin/cut|
+-rwxr-xr-x|1|root|root|328808|2026-12-14 16:38|/usr/bin/cvtsudoers|
+-rwxr-xr-x|1|root|root|129784|2024-03-31 08:47|/usr/bin/dash|
+-rwxr-xr-x|1|root|root|109064|2026-08-25 15:09|/usr/bin/date|
+-rwxr-xr-x|1|root|root|14632|2026-12-03 18:59|/usr/bin/dbus-cleanup-sockets|
+-rwxr-xr-x|1|root|root|236208|2026-12-03 18:59|/usr/bin/dbus-daemon|
+-rwxr-xr-x|1|root|root|26928|2026-12-03 18:59|/usr/bin/dbus-monitor|
+-rwxr-xr-x|1|root|root|14640|2026-12-03 18:59|/usr/bin/dbus-run-session|
+-rwxr-xr-x|1|root|root|31016|2026-12-03 18:59|/usr/bin/dbus-send|
+-rwxr-xr-x|1|root|root|14632|2026-12-03 18:59|/usr/bin/dbus-update-activation-environment|
+-rwxr-xr-x|1|root|root|14632|2026-12-03 18:59|/usr/bin/dbus-uuidgen|
+-rwxr-xr-x|1|root|root|22832|2026-06-12 07:13|/usr/bin/dbxtool|
+-rwxr-xr-x|1|root|root|72232|2026-08-25 15:09|/usr/bin/dd|
+-rwxr-xr-x|1|root|root|14712|2024-03-31 09:02|/usr/bin/deallocvt|
+-rwxr-xr-x|1|root|root|24358|2023-12-06 07:46|/usr/bin/deb-systemd-helper|
+-rwxr-xr-x|1|root|root|7135|2023-12-06 07:47|/usr/bin/deb-systemd-invoke|
+-rwxr-xr-x|1|root|root|2870|2024-04-12 12:40|/usr/bin/debconf|
+-rwxr-xr-x|1|root|root|11846|2024-04-12 12:40|/usr/bin/debconf-apt-progress|
+-rwxr-xr-x|1|root|root|623|2024-04-12 12:40|/usr/bin/debconf-communicate|
+-rwxr-xr-x|1|root|root|1718|2024-04-12 12:40|/usr/bin/debconf-copydb|
+-rwxr-xr-x|1|root|root|668|2024-04-12 12:40|/usr/bin/debconf-escape|
+-rwxr-xr-x|1|root|root|3216|2024-04-12 12:40|/usr/bin/debconf-set-selections|
+-rwxr-xr-x|1|root|root|1825|2024-04-12 12:40|/usr/bin/debconf-show|
+-rwxr-xr-x|1|root|root|31696|2026-10-14 14:16|/usr/bin/debian-distro-info|
+-rwxr-xr-x|1|root|root|14720|2026-11-23 19:53|/usr/bin/delpart|
+-rwxr-xr-x|1|root|root|46408|2026-10-30 16:24|/usr/bin/delv|
+-rwxr-xr-x|1|root|root|89168|2026-08-25 15:09|/usr/bin/df|
+-rwxr-xr-x|1|root|root|4527|2023-04-17 01:29|/usr/bin/dh_bash-completion|
+-rwxr-xr-x|1|root|root|9444|2023-12-12 02:01|/usr/bin/dh_installxmlcatalogs|
+-rwxr-xr-x|1|root|root|137776|2026-08-26 18:15|/usr/bin/diff|
+-rwxr-xr-x|1|root|root|59920|2026-08-26 18:15|/usr/bin/diff3|
+-rwxr-xr-x|1|root|root|154448|2026-10-30 16:24|/usr/bin/dig|
+-rwxr-xr-x|1|root|root|142312|2026-08-25 15:09|/usr/bin/dir|
+-rwxr-xr-x|1|root|root|47632|2026-08-25 15:09|/usr/bin/dircolors|
+-rwxr-xr-x|1|root|root|485136|2026-11-06 04:52|/usr/bin/dirmngr|
+-rwxr-xr-x|1|root|root|56240|2026-11-06 04:52|/usr/bin/dirmngr-client|
+-rwxr-xr-x|1|root|root|35208|2026-08-25 15:09|/usr/bin/dirname|
+lrwxrwxrwx|1|root|root|18|2026-10-14 14:16|/usr/bin/distro-info|ubuntu-distro-info
+-rwxr-xr-x|1|root|root|70288|2026-11-23 19:53|/usr/bin/dmesg|
+lrwxrwxrwx|1|root|root|8|2024-04-08 15:59|/usr/bin/dnsdomainname|hostname
+-rwxr-xr-x|1|root|root|10675|2026-09-03 21:11|/usr/bin/do-release-upgrade|
+lrwxrwxrwx|1|root|root|8|2024-04-08 15:59|/usr/bin/domainname|hostname
+-rwxr-xr-x|1|root|root|318176|2026-11-27 14:35|/usr/bin/dpkg|
+-rwxr-xr-x|1|root|root|146000|2026-11-27 14:35|/usr/bin/dpkg-deb|
+-rwxr-xr-x|1|root|root|121416|2026-11-27 14:35|/usr/bin/dpkg-divert|
+-rwxr-xr-x|1|root|root|21205|2026-11-27 14:35|/usr/bin/dpkg-maintscript-helper|
+-rwxr-xr-x|1|root|root|137792|2026-11-27 14:35|/usr/bin/dpkg-query|
+-rwxr-xr-x|1|root|root|4185|2026-11-27 14:35|/usr/bin/dpkg-realpath|
+-rwxr-xr-x|1|root|root|100896|2026-11-27 14:35|/usr/bin/dpkg-split|
+-rwxr-xr-x|1|root|root|51592|2026-11-27 14:35|/usr/bin/dpkg-statoverride|
+-rwxr-xr-x|1|root|root|43552|2026-11-27 14:35|/usr/bin/dpkg-trigger|
+-rwxr-xr-x|1|root|root|100872|2026-08-25 15:09|/usr/bin/du|
+-rwxr-xr-x|1|root|root|166760|2024-03-31 09:02|/usr/bin/dumpkeys|
+-rwxr-xr-x|1|root|root|2806|2024-04-08 17:00|/usr/bin/eatmydata|
+-rwxr-xr-x|1|root|root|8583|2022-06-03 10:51|/usr/bin/ec2metadata|
+-rwxr-xr-x|1|root|root|35208|2026-08-25 15:09|/usr/bin/echo|
+-rwxr-xr-x|1|root|root|59960|2024-02-17 11:12|/usr/bin/ed|
+lrwxrwxrwx|1|root|root|24|2024-03-31 00:15|/usr/bin/editor|/etc/alternatives/editor
+-rwxr-xr-x|1|root|root|22840|2024-03-31 08:50|/usr/bin/efibootdump|
+-rwxr-xr-x|1|root|root|48832|2024-03-31 08:50|/usr/bin/efibootmgr|
+-rwxr-xr-x|1|root|root|41|2024-04-08 15:58|/usr/bin/egrep|
+-rwxr-xr-x|1|root|root|43240|2026-11-23 19:53|/usr/bin/eject|
+-rwxr-xr-x|1|root|root|41947|2026-12-17 12:41|/usr/bin/enc2xs|
+-rwxr-xr-x|1|root|root|3069|2026-12-17 12:41|/usr/bin/encguess|
+-rwxr-xr-x|1|root|root|48072|2026-08-25 15:09|/usr/bin/env|
+-rwxr-xr-x|1|root|root|35200|2024-04-08 15:58|/usr/bin/envsubst|
+-rwxr-xr-x|1|root|root|192968|2024-03-31 08:54|/usr/bin/eqn|
+lrwxrwxrwx|1|root|root|20|2024-03-31 00:15|/usr/bin/ex|/etc/alternatives/ex
+-rwxr-xr-x|1|root|root|35360|2026-08-25 15:09|/usr/bin/expand|
+-rwxr-sr-x|1|root|shadow|27152|2026-12-16 18:32|/usr/bin/expiry|
+-rwxr-xr-x|1|root|root|43432|2026-08-25 15:09|/usr/bin/expr|
+-rwxr-xr-x|1|root|root|64008|2026-08-25 15:09|/usr/bin/factor|
+-rwxr-xr-x|1|root|root|22920|2026-12-16 18:32|/usr/bin/faillog|
+-rwxr-xr-x|1|root|root|27008|2026-11-23 19:53|/usr/bin/fallocate|
+-rwxr-xr-x|1|root|root|26936|2026-08-25 15:09|/usr/bin/false|
+-rwxr-xr-x|1|root|root|14712|2024-03-31 09:02|/usr/bin/fgconsole|
+-rwxr-xr-x|1|root|root|41|2024-04-08 15:58|/usr/bin/fgrep|
+-rwxr-xr-x|1|root|root|31336|2024-03-31 07:35|/usr/bin/file|
+-rwxr-xr-x|1|root|root|2112|2022-02-16 16:56|/usr/bin/finalrd|
+-rwxr-xr-x|1|root|root|204264|2024-04-08 15:57|/usr/bin/find|
+-rwxr-xr-x|1|root|root|69280|2026-11-23 19:53|/usr/bin/findmnt|
+-rwxr-xr-x|1|root|root|23024|2026-11-23 19:53|/usr/bin/flock|
+-rwxr-xr-x|1|root|root|39432|2026-08-25 15:09|/usr/bin/fmt|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/fold|
+-rwxr-xr-x|1|root|root|27008|2026-07-13 14:43|/usr/bin/free|
+lrwxrwxrwx|1|root|root|21|2024-04-08 14:50|/usr/bin/ftp|/etc/alternatives/ftp
+-rwxr-xr-x|1|root|root|40288|2024-03-31 17:02|/usr/bin/fuser|
+lrwxrwxrwx|1|root|root|11|2024-04-08 15:57|/usr/bin/fusermount|fusermount3
+-rwsr-xr-x|1|root|root|39296|2024-04-08 15:57|/usr/bin/fusermount3|
+-rwxr-xr-x|1|root|root|129328|2026-06-12 07:13|/usr/bin/fwupdmgr|
+-rwxr-xr-x|1|root|root|137520|2026-06-12 07:13|/usr/bin/fwupdtool|
+-rwxr-xr-x|1|root|root|22920|2026-09-23 15:16|/usr/bin/gapplication|
+-rwxr-xr-x|1|root|root|739840|2026-07-20 22:38|/usr/bin/gawk|
+-rwxr-xr-x|1|root|root|6903|2026-07-20 22:38|/usr/bin/gawkbug|
+-rwxr-xr-x|1|root|root|51592|2026-09-23 15:16|/usr/bin/gdbus|
+-rwxr-xr-x|1|root|root|27072|2026-12-21 15:51|/usr/bin/gencat|
+lrwxrwxrwx|1|root|root|3|2024-03-31 08:54|/usr/bin/geqn|eqn
+-rwxr-xr-x|1|root|root|26992|2026-12-21 15:51|/usr/bin/getconf|
+-rwxr-xr-x|1|root|root|39648|2026-12-21 15:51|/usr/bin/getent|
+-rwxr-xr-x|1|root|root|14712|2024-03-31 09:02|/usr/bin/getkeycodes|
+-rwxr-xr-x|1|root|root|22912|2026-11-23 19:53|/usr/bin/getopt|
+-rwxr-xr-x|1|root|root|35200|2024-04-08 15:58|/usr/bin/gettext|
+-rwxr-xr-x|1|root|root|5188|2024-04-08 15:58|/usr/bin/gettext.sh|
+lrwxrwxrwx|1|root|root|12|2024-03-30 23:49|/usr/bin/ginstall-info|install-info
+-rwxr-xr-x|1|root|root|104856|2026-09-23 15:16|/usr/bin/gio|
+lrwxrwxrwx|1|root|root|49|2026-09-23 15:16|/usr/bin/gio-querymodules|../lib/x86_64-linux-gnu/glib-2.0/gio-querymodules
+-rwxr-xr-x|1|root|root|4066232|2026-11-30 14:02|/usr/bin/git|
+lrwxrwxrwx|1|root|root|3|2026-11-30 14:02|/usr/bin/git-receive-pack|git
+-rwxr-xr-x|1|root|root|639808|2026-11-30 14:02|/usr/bin/git-shell|
+lrwxrwxrwx|1|root|root|3|2026-11-30 14:02|/usr/bin/git-upload-archive|git
+lrwxrwxrwx|1|root|root|3|2026-11-30 14:02|/usr/bin/git-upload-pack|git
+lrwxrwxrwx|1|root|root|53|2026-09-23 15:16|/usr/bin/glib-compile-schemas|../lib/x86_64-linux-gnu/glib-2.0/glib-compile-schemas
+-rwsr-xr-x|1|root|root|75928|2026-12-16 18:32|/usr/bin/gpasswd|
+-rwxr-xr-x|1|root|root|1147800|2026-11-06 04:52|/usr/bin/gpg|
+-rwxr-xr-x|1|root|root|366096|2026-11-06 04:52|/usr/bin/gpg-agent|
+-rwxr-xr-x|1|root|root|89400|2026-11-06 04:52|/usr/bin/gpg-connect-agent|
+-rwxr-xr-x|1|root|root|142712|2026-11-06 04:52|/usr/bin/gpg-wks-client|
+-rwxr-xr-x|1|root|root|118128|2026-11-06 04:52|/usr/bin/gpgconf|
+-rwxr-xr-x|1|root|root|35200|2026-11-06 04:52|/usr/bin/gpgparsemail|
+-rwxr-xr-x|1|root|root|513400|2026-11-06 04:52|/usr/bin/gpgsm|
+-rwxr-xr-x|1|root|root|27256|2026-11-06 04:52|/usr/bin/gpgsplit|
+-rwxr-xr-x|1|root|root|69456|2026-11-06 04:52|/usr/bin/gpgtar|
+-rwxr-xr-x|1|root|root|310416|2026-11-06 04:52|/usr/bin/gpgv|
+lrwxrwxrwx|1|root|root|3|2024-03-31 08:54|/usr/bin/gpic|pic
+-rwxr-xr-x|1|root|root|186824|2024-04-08 15:58|/usr/bin/grep|
+-rwxr-xr-x|1|root|root|22840|2026-09-23 15:16|/usr/bin/gresource|
+-rwxr-xr-x|1|root|root|96776|2024-03-31 08:54|/usr/bin/groff|
+-rwxr-xr-x|1|root|root|19195|2024-03-31 08:54|/usr/bin/grog|
+-rwxr-xr-x|1|root|root|166456|2024-03-31 08:54|/usr/bin/grops|
+-rwxr-xr-x|1|root|root|121352|2024-03-31 08:54|/usr/bin/grotty|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/groups|
+-rwxr-xr-x|1|root|root|29895|2022-06-03 10:51|/usr/bin/growpart|
+-rwxr-xr-x|1|root|root|402600|2025-03-17 13:20|/usr/bin/grub-editenv|
+-rwxr-xr-x|1|root|root|759688|2025-03-17 13:20|/usr/bin/grub-file|
+-rwxr-xr-x|1|root|root|884040|2025-03-17 13:20|/usr/bin/grub-fstest|
+-rwxr-xr-x|1|root|root|105352|2025-03-17 13:20|/usr/bin/grub-glue-efi|
+-rwxr-xr-x|1|root|root|1681|2025-03-17 13:20|/usr/bin/grub-kbdcomp|
+-rwxr-xr-x|1|root|root|85192|2025-03-17 13:20|/usr/bin/grub-menulst2cfg|
+-rwxr-xr-x|1|root|root|134600|2025-03-17 13:20|/usr/bin/grub-mkfont|
+-rwxr-xr-x|1|root|root|386312|2025-03-17 13:20|/usr/bin/grub-mkimage|
+-rwxr-xr-x|1|root|root|105704|2025-03-17 13:20|/usr/bin/grub-mklayout|
+-rwxr-xr-x|1|root|root|440088|2025-03-17 13:20|/usr/bin/grub-mknetdir|
+-rwxr-xr-x|1|root|root|113992|2025-03-17 13:20|/usr/bin/grub-mkpasswd-pbkdf2|
+-rwxr-xr-x|1|root|root|266024|2025-03-17 13:20|/usr/bin/grub-mkrelpath|
+-rwxr-xr-x|1|root|root|1044312|2025-03-17 13:20|/usr/bin/grub-mkrescue|
+-rwxr-xr-x|1|root|root|522408|2025-03-17 13:20|/usr/bin/grub-mkstandalone|
+-rwxr-xr-x|1|root|root|698584|2025-03-17 13:20|/usr/bin/grub-mount|
+lrwxrwxrwx|1|root|root|34|2025-03-17 13:20|/usr/bin/grub-ntldr-img|../lib/grub/i386-pc/grub-ntldr-img
+-rwxr-xr-x|1|root|root|768232|2025-03-17 13:20|/usr/bin/grub-render-label|
+-rwxr-xr-x|1|root|root|129800|2025-03-17 13:20|/usr/bin/grub-script-check|
+-rwxr-xr-x|1|root|root|715480|2025-03-17 13:20|/usr/bin/grub-syslinux2cfg|
+-rwxr-xr-x|1|root|root|31032|2026-09-23 15:16|/usr/bin/gsettings|
+lrwxrwxrwx|1|root|root|3|2024-03-31 08:54|/usr/bin/gtbl|tbl
+-rwxr-xr-x|2|root|root|2346|2026-07-03 11:53|/usr/bin/gunzip|
+-rwxr-xr-x|1|root|root|6480|2026-07-03 11:53|/usr/bin/gzexe|
+-rwxr-xr-x|1|root|root|93424|2026-07-03 11:53|/usr/bin/gzip|
+-rwxr-xr-x|1|root|root|29227|2026-12-17 12:41|/usr/bin/h2ph|
+-rwxr-xr-x|1|root|root|60934|2026-12-17 12:41|/usr/bin/h2xs|
+-rwxr-xr-x|1|root|root|47600|2026-11-23 19:53|/usr/bin/hardlink|
+lrwxrwxrwx|1|root|root|7|2026-11-23 19:53|/usr/bin/hd|hexdump
+-rwxr-xr-x|1|root|root|43528|2026-08-25 15:09|/usr/bin/head|
+-rwxr-xr-x|1|root|root|2514|2026-06-15 22:15|/usr/bin/helpztags|
+-rwxr-xr-x|1|root|root|47504|2026-11-23 19:53|/usr/bin/hexdump|
+-rwxr-xr-x|1|root|root|121672|2026-10-30 16:24|/usr/bin/host|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/hostid|
+-rwxr-xr-x|1|root|root|22760|2024-04-08 15:59|/usr/bin/hostname|
+-rwxr-xr-x|1|root|root|31184|2026-10-15 15:58|/usr/bin/hostnamectl|
+-rwxr-xr-x|1|root|root|379216|2024-04-08 15:59|/usr/bin/htop|
+-rwxr-xr-x|1|root|root|11511|2025-04-25 13:16|/usr/bin/hwe-support-status|
+lrwxrwxrwx|1|root|root|7|2026-11-23 19:53|/usr/bin/i386|setarch
+-rwxr-xr-x|1|root|root|68072|2026-12-21 15:51|/usr/bin/iconv|
+-rwxr-xr-x|1|root|root|39432|2026-08-25 15:09|/usr/bin/id|
+-rwxr-xr-x|1|root|root|182120|2026-06-04 13:25|/usr/bin/inetutils-telnet|
+-rwxr-xr-x|1|root|root|247536|2024-03-30 23:49|/usr/bin/info|
+lrwxrwxrwx|1|root|root|29|2024-03-30 23:49|/usr/bin/infobrowser|/etc/alternatives/infobrowser
+-rwxr-xr-x|1|root|root|67968|2026-08-31 11:36|/usr/bin/infocmp|
+lrwxrwxrwx|1|root|root|3|2026-08-31 11:36|/usr/bin/infotocap|tic
+-rwxr-xr-x|1|root|root|145944|2026-08-25 15:09|/usr/bin/install|
+-rwxr-xr-x|1|root|root|48376|2024-03-30 23:49|/usr/bin/install-info|
+-rwxr-xr-x|1|root|root|4373|2026-12-17 12:41|/usr/bin/instmodsh|
+-rwxr-xr-x|1|root|root|18816|2026-11-23 19:53|/usr/bin/ionice|
+-rwxr-xr-x|1|root|root|55744|2024-01-09 20:31|/usr/bin/iostat|
+-rwxr-xr-x|1|root|root|772920|2026-04-15 06:53|/usr/bin/ip|
+-rwxr-xr-x|1|root|root|22984|2026-11-23 19:53|/usr/bin/ipcmk|
+-rwxr-xr-x|1|root|root|18816|2026-11-23 19:53|/usr/bin/ipcrm|
+-rwxr-xr-x|1|root|root|39296|2026-11-23 19:53|/usr/bin/ipcs|
+lrwxrwxrwx|1|root|root|28|2024-04-08 15:59|/usr/bin/iptables-xml|../sbin/xtables-legacy-multi
+-rwxr-xr-x|1|root|root|14824|2024-03-31 08:47|/usr/bin/ischroot|
+lrwxrwxrwx|1|root|root|14|2026-12-04 15:16|/usr/bin/iscsiadm|/sbin/iscsiadm
+-rwxr-xr-x|1|root|root|51760|2026-08-25 15:09|/usr/bin/join|
+-rwxr-xr-x|1|root|root|80800|2026-10-15 15:58|/usr/bin/journalctl|
+-rwxr-xr-x|1|root|root|30872|2026-12-21 11:09|/usr/bin/jq|
+-rwxr-xr-x|1|root|root|1004|2023-08-21 13:10|/usr/bin/json-patch-jsondiff|
+-rwxr-xr-x|1|root|root|4992|2026-12-17 12:41|/usr/bin/json_pp|
+lrwxrwxrwx|1|root|root|26|2023-08-21 13:10|/usr/bin/jsondiff|/etc/alternatives/jsondiff
+-rwxr-xr-x|1|root|root|3859|2023-08-21 13:10|/usr/bin/jsonpatch|
+-rwxr-xr-x|1|root|root|1838|2020-01-24 03:25|/usr/bin/jsonpointer|
+-rwxr-xr-x|1|root|root|213|2023-08-14 21:45|/usr/bin/jsonschema|
+-rwxr-xr-x|1|root|root|15016|2024-03-31 09:02|/usr/bin/kbd_mode|
+-rwxr-xr-x|1|root|root|18808|2024-03-31 09:02|/usr/bin/kbdinfo|
+-rwxr-xr-x|1|root|root|64336|2026-11-06 04:52|/usr/bin/kbxutil|
+lrwxrwxrwx|1|root|root|7|2022-07-29 14:56|/usr/bin/keep-one-running|run-one
+-rwxr-xr-x|1|root|root|55984|2026-10-15 15:58|/usr/bin/kernel-install|
+-rwxr-xr-x|1|root|root|22912|2026-07-13 14:43|/usr/bin/kill|
+-rwxr-xr-x|1|root|root|32096|2024-03-31 17:02|/usr/bin/killall|
+-rwxr-xr-x|1|root|root|174328|2026-04-30 12:32|/usr/bin/kmod|
+-rwxr-xr-x|1|root|root|18888|2024-04-08 14:49|/usr/bin/kmodsign|
+-rwxr-xr-x|1|root|root|646|2026-09-24 13:19|/usr/bin/landscape-sysinfo|
+-rwxr-xr-x|1|root|root|35200|2026-11-23 19:53|/usr/bin/last|
+lrwxrwxrwx|1|root|root|4|2026-11-23 19:53|/usr/bin/lastb|last
+-rwxr-xr-x|1|root|root|28456|2026-12-16 18:32|/usr/bin/lastlog|
+-rwxr-xr-x|1|root|root|7784|2023-01-27 13:29|/usr/bin/lcf|
+lrwxrwxrwx|1|root|root|29|2026-12-21 15:51|/usr/bin/ld.so|../lib64/ld-linux-x86-64.so.2
+-rwxr-xr-x|1|root|root|5383|2026-12-21 15:51|/usr/bin/ldd|
+-rwxr-xr-x|1|root|root|194952|2024-04-28 11:44|/usr/bin/less|
+-rwxr-xr-x|1|root|root|14656|2024-04-28 11:44|/usr/bin/lessecho|
+lrwxrwxrwx|1|root|root|8|2024-04-28 11:44|/usr/bin/lessfile|lesspipe
+-rwxr-xr-x|1|root|root|24272|2024-04-28 11:44|/usr/bin/lesskey|
+-rwxr-xr-x|1|root|root|9047|2023-02-12 10:17|/usr/bin/lesspipe|
+-rwxr-xr-x|1|root|root|101896|2024-04-08 14:45|/usr/bin/lexgrog|
+-rwxr-xr-x|1|root|root|15778|2026-12-17 12:41|/usr/bin/libnetcfg|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/link|
+-rwxr-xr-x|1|root|root|1577|2023-03-07 13:24|/usr/bin/linux-boot-prober|
+-rwxr-xr-x|1|root|root|4090|2026-02-18 06:21|/usr/bin/linux-check-removal|
+-rwxr-xr-x|1|root|root|6320|2026-02-18 06:21|/usr/bin/linux-update-symlinks|
+-rwxr-xr-x|1|root|root|2698|2026-02-18 06:21|/usr/bin/linux-version|
+lrwxrwxrwx|1|root|root|7|2026-11-23 19:53|/usr/bin/linux32|setarch
+lrwxrwxrwx|1|root|root|7|2026-11-23 19:53|/usr/bin/linux64|setarch
+-rwxr-xr-x|1|root|root|55816|2026-08-25 15:09|/usr/bin/ln|
+-rwxr-xr-x|1|root|root|23200|2026-04-15 06:53|/usr/bin/lnstat|
+-rwxr-xr-x|1|root|root|207768|2024-03-31 09:02|/usr/bin/loadkeys|
+-rwxr-xr-x|1|root|root|35288|2024-03-31 09:02|/usr/bin/loadunimap|
+-rwxr-xr-x|1|root|root|50824|2026-12-21 15:51|/usr/bin/locale|
+-rwxr-xr-x|1|root|root|14488|2026-09-06 14:29|/usr/bin/locale-check|
+-rwxr-xr-x|1|root|root|27080|2026-10-15 15:58|/usr/bin/localectl|
+-rwxr-xr-x|1|root|root|326752|2026-12-21 15:51|/usr/bin/localedef|
+-rwxr-xr-x|1|root|root|39904|2026-11-23 19:53|/usr/bin/logger|
+-rwxr-xr-x|1|root|root|53056|2026-12-16 18:32|/usr/bin/login|
+-rwxr-xr-x|1|root|root|68176|2026-10-15 15:58|/usr/bin/loginctl|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/logname|
+-rwxr-xr-x|1|root|root|18824|2026-11-23 19:53|/usr/bin/look|
+-rwxr-xr-x|1|root|root|121832|2026-07-11 15:55|/usr/bin/lowntfs-3g|
+-rwxr-xr-x|1|root|root|142312|2026-08-25 15:09|/usr/bin/ls|
+-rwxr-xr-x|1|root|root|14656|2024-04-28 23:44|/usr/bin/lsattr|
+-rwxr-xr-x|1|root|root|2651|2023-07-05 15:34|/usr/bin/lsb_release|
+-rwxr-xr-x|1|root|root|149896|2026-11-23 19:53|/usr/bin/lsblk|
+-rwxr-xr-x|1|root|root|113032|2026-11-23 19:53|/usr/bin/lscpu|
+-rwxr-xr-x|1|root|root|980168|2025-10-10 14:02|/usr/bin/lshw|
+-rwxr-xr-x|1|root|root|735|2024-04-22 10:21|/usr/bin/lsinitramfs|
+-rwxr-xr-x|1|root|root|51584|2026-11-23 19:53|/usr/bin/lsipc|
+-rwxr-xr-x|1|root|root|31504|2026-11-23 19:53|/usr/bin/lslocks|
+-rwxr-xr-x|1|root|root|51584|2026-11-23 19:53|/usr/bin/lslogins|
+-rwxr-xr-x|1|root|root|39296|2026-11-23 19:53|/usr/bin/lsmem|
+lrwxrwxrwx|1|root|root|4|2026-04-30 12:32|/usr/bin/lsmod|kmod
+-rwxr-xr-x|1|root|root|43400|2026-11-23 19:53|/usr/bin/lsns|
+-rwxr-xr-x|1|root|root|175784|2024-03-31 09:13|/usr/bin/lsof|
+-rwxr-xr-x|1|root|root|102512|2024-04-08 16:15|/usr/bin/lspci|
+-rwxr-xr-x|1|root|root|1081|2023-04-04 08:28|/usr/bin/lspgpot|
+-rwxr-xr-x|1|root|root|1207|2025-06-04 14:29|/usr/bin/lspower|
+-rwxr-xr-x|1|root|root|252432|2024-04-08 16:21|/usr/bin/lsusb|
+lrwxrwxrwx|1|root|root|23|2025-03-31 18:22|/usr/bin/lzcat|/etc/alternatives/lzcat
+lrwxrwxrwx|1|root|root|23|2025-03-31 18:22|/usr/bin/lzcmp|/etc/alternatives/lzcmp
+lrwxrwxrwx|1|root|root|24|2025-03-31 18:22|/usr/bin/lzdiff|/etc/alternatives/lzdiff
+lrwxrwxrwx|1|root|root|25|2025-03-31 18:22|/usr/bin/lzegrep|/etc/alternatives/lzegrep
+lrwxrwxrwx|1|root|root|25|2025-03-31 18:22|/usr/bin/lzfgrep|/etc/alternatives/lzfgrep
+lrwxrwxrwx|1|root|root|24|2025-03-31 18:22|/usr/bin/lzgrep|/etc/alternatives/lzgrep
+lrwxrwxrwx|1|root|root|24|2025-03-31 18:22|/usr/bin/lzless|/etc/alternatives/lzless
+lrwxrwxrwx|1|root|root|22|2025-03-31 18:22|/usr/bin/lzma|/etc/alternatives/lzma
+-rwxr-xr-x|1|root|root|14720|2026-10-09 15:54|/usr/bin/lzmainfo|
+lrwxrwxrwx|1|root|root|24|2025-03-31 18:22|/usr/bin/lzmore|/etc/alternatives/lzmore
+-rwxr-xr-x|1|root|root|227|2026-10-15 17:00|/usr/bin/mailmail3|
+-rwxr-xr-x|1|root|root|128416|2024-04-08 14:45|/usr/bin/man|
+-rwxr-xr-x|1|root|root|36248|2024-04-08 14:45|/usr/bin/man-recode|
+-rwxr-xr-x|1|root|root|147120|2024-04-08 14:45|/usr/bin/mandb|
+-rwxr-xr-x|1|root|root|1942|2026-06-22 18:59|/usr/bin/manifest|
+-rwxr-xr-x|1|root|root|27424|2024-04-08 14:45|/usr/bin/manpath|
+-rwxr-xr-x|1|root|root|31192|2024-03-31 09:02|/usr/bin/mapscrn|
+-rwxr-xr-x|1|root|root|220|2023-06-19 13:24|/usr/bin/markdown-it|
+-rwxr-xr-x|1|root|root|170768|2024-04-08 16:12|/usr/bin/mawk|
+-rwxr-xr-x|1|root|root|11342|2025-10-09 07:32|/usr/bin/mbim-network|
+-rwxr-xr-x|1|root|root|221944|2025-10-09 07:32|/usr/bin/mbimcli|
+-rwxr-xr-x|1|root|root|27080|2026-11-23 19:53|/usr/bin/mcookie|
+-rwxr-xr-x|1|root|root|39336|2026-08-25 15:09|/usr/bin/md5sum|
+lrwxrwxrwx|1|root|root|6|2026-08-25 15:09|/usr/bin/md5sum.textutils|md5sum
+-rwxr-xr-x|1|root|root|51608|2026-10-30 16:24|/usr/bin/mdig|
+-rwxr-xr-x|1|root|root|14768|2026-01-09 13:36|/usr/bin/memhog|
+-rwxr-xr-x|1|root|root|7496|2026-12-21 15:51|/usr/bin/memusage|
+-rwxr-xr-x|1|root|root|22976|2026-12-21 15:51|/usr/bin/memusagestat|
+-rwxr-xr-x|1|root|root|14720|2026-11-23 19:53|/usr/bin/mesg|
+-rwxr-xr-x|1|root|root|3093|2026-11-06 04:52|/usr/bin/migrate-pubring-from-classic-gpg|
+-rwxr-xr-x|1|root|root|14720|2026-01-09 13:36|/usr/bin/migratepages|
+-rwxr-xr-x|1|root|root|14648|2026-01-09 13:36|/usr/bin/migspeed|
+-rwxr-xr-x|1|root|root|16163|2024-03-31 09:02|/usr/bin/mk_modmap|
+-rwxr-xr-x|1|root|root|76296|2026-08-25 15:09|/usr/bin/mkdir|
+-rwxr-xr-x|1|root|root|43528|2026-08-25 15:09|/usr/bin/mkfifo|
+-rwxr-xr-x|1|root|root|43528|2026-08-25 15:09|/usr/bin/mknod|
+-rwxr-xr-x|1|root|root|293832|2024-04-08 16:20|/usr/bin/mksquashfs|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/mktemp|
+-rwxr-xr-x|1|root|root|280512|2024-03-31 02:34|/usr/bin/mmcli|
+-rwxr-xr-x|1|root|root|60904|2024-04-08 14:46|/usr/bin/mokutil|
+-rwxr-xr-x|1|root|root|47496|2026-11-23 19:53|/usr/bin/more|
+-rwsr-xr-x|1|root|root|51584|2026-11-23 19:53|/usr/bin/mount|
+-rwxr-xr-x|1|root|root|18816|2026-11-23 19:53|/usr/bin/mountpoint|
+-rwxr-xr-x|1|root|root|51656|2024-01-09 20:31|/usr/bin/mpstat|
+lrwxrwxrwx|1|root|root|20|2024-04-08 15:55|/usr/bin/mt|/etc/alternatives/mt
+-rwxr-xr-x|1|root|root|72432|2026-08-18 18:18|/usr/bin/mt-gnu|
+-rwxr-xr-x|1|root|root|78080|2024-10-07 02:35|/usr/bin/mtr|
+-rwxr-xr-x|1|root|root|35120|2024-10-07 02:35|/usr/bin/mtr-packet|
+-rwxr-xr-x|1|root|root|6526|2026-12-21 15:51|/usr/bin/mtrace|
+-rwxr-xr-x|1|root|root|137752|2026-08-25 15:09|/usr/bin/mv|
+-rwxr-xr-x|1|root|root|22912|2026-11-23 19:53|/usr/bin/namei|
+-rwxr-xr-x|1|root|root|279040|2026-06-03 22:50|/usr/bin/nano|
+lrwxrwxrwx|1|root|root|22|2024-04-08 16:12|/usr/bin/nawk|/etc/alternatives/nawk
+lrwxrwxrwx|1|root|root|20|2024-04-08 16:14|/usr/bin/nc|/etc/alternatives/nc
+-rwxr-xr-x|1|root|root|39560|2024-04-08 16:14|/usr/bin/nc.openbsd|
+-rwxr-xr-x|1|root|root|913|2024-03-31 08:54|/usr/bin/neqn|
+-rwxr-xr-x|1|root|root|959|2023-09-21 17:43|/usr/bin/netaddr|
+lrwxrwxrwx|1|root|root|24|2024-04-08 16:14|/usr/bin/netcat|/etc/alternatives/netcat
+-rwxr-xr-x|1|root|root|125520|2026-10-15 15:58|/usr/bin/networkctl|
+-rwxr-xr-x|1|root|root|20362|2023-04-24 15:32|/usr/bin/networkd-dispatcher|
+-rwsr-xr-x|1|root|root|40664|2026-12-16 18:32|/usr/bin/newgrp|
+-rwxr-xr-x|1|root|root|35200|2024-04-08 15:58|/usr/bin/ngettext|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/nice|
+lrwxrwxrwx|1|root|root|8|2024-04-08 15:59|/usr/bin/nisdomainname|hostname
+-rwxr-xr-x|1|root|root|39528|2026-08-25 15:09|/usr/bin/nl|
+-rwxr-xr-x|1|root|root|35240|2026-08-25 15:09|/usr/bin/nohup|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/nproc|
+-rwxr-xr-x|1|root|root|5718|2024-03-31 08:54|/usr/bin/nroff|
+-rwxr-xr-x|1|root|root|31336|2026-11-23 19:53|/usr/bin/nsenter|
+-rwxr-xr-x|1|root|root|125768|2026-10-30 16:24|/usr/bin/nslookup|
+-rwxr-xr-x|1|root|root|31104|2026-04-15 06:53|/usr/bin/nstat|
+-rwxr-xr-x|1|root|root|76344|2026-10-30 16:24|/usr/bin/nsupdate|
+-rwxr-xr-x|1|root|root|162824|2026-07-11 15:55|/usr/bin/ntfs-3g|
+-rwxr-xr-x|1|root|root|14720|2026-07-11 15:55|/usr/bin/ntfs-3g.probe|
+-rwxr-xr-x|1|root|root|27008|2026-07-11 15:55|/usr/bin/ntfscat|
+-rwxr-xr-x|1|root|root|39304|2026-07-11 15:55|/usr/bin/ntfscluster|
+-rwxr-xr-x|1|root|root|31104|2026-07-11 15:55|/usr/bin/ntfscmp|
+-rwxr-xr-x|1|root|root|43400|2026-07-11 15:55|/usr/bin/ntfsdecrypt|
+-rwxr-xr-x|1|root|root|27016|2026-07-11 15:55|/usr/bin/ntfsfallocate|
+-rwxr-xr-x|1|root|root|35208|2026-07-11 15:55|/usr/bin/ntfsfix|
+-rwxr-xr-x|1|root|root|55688|2026-07-11 15:55|/usr/bin/ntfsinfo|
+-rwxr-xr-x|1|root|root|28112|2026-07-11 15:55|/usr/bin/ntfsls|
+-rwxr-xr-x|1|root|root|31112|2026-07-11 15:55|/usr/bin/ntfsmove|
+-rwxr-xr-x|1|root|root|104832|2026-07-11 15:55|/usr/bin/ntfsrecover|
+-rwxr-xr-x|1|root|root|80752|2026-07-11 15:55|/usr/bin/ntfssecaudit|
+-rwxr-xr-x|1|root|root|26936|2026-07-11 15:55|/usr/bin/ntfstruncate|
+-rwxr-xr-x|1|root|root|18736|2026-07-11 15:55|/usr/bin/ntfsusermap|
+-rwxr-xr-x|1|root|root|48032|2026-07-11 15:55|/usr/bin/ntfswipe|
+-rwxr-xr-x|1|root|root|36080|2026-01-09 13:36|/usr/bin/numactl|
+-rwxr-xr-x|1|root|root|36416|2026-01-09 13:36|/usr/bin/numastat|
+-rwxr-xr-x|1|root|root|59944|2026-08-25 15:09|/usr/bin/numfmt|
+-rwxr-xr-x|1|root|root|72200|2026-08-25 15:09|/usr/bin/od|
+-rwxr-xr-x|1|root|root|8504|2026-07-29 14:09|/usr/bin/oem-getlogs|
+lrwxrwxrwx|1|root|root|17|2025-06-04 14:29|/usr/bin/on_ac_power|/sbin/on_ac_power
+-rwxr-xr-x|1|root|root|1005368|2026-12-01 22:55|/usr/bin/openssl|
+-rwxr-xr-x|1|root|root|23272|2024-03-31 09:02|/usr/bin/openvt|
+-rwxr-xr-x|1|root|root|4527|2023-03-07 13:24|/usr/bin/os-prober|
+lrwxrwxrwx|1|root|root|23|2024-04-09 14:02|/usr/bin/pager|/etc/alternatives/pager
+-rwxr-xr-x|1|root|root|63880|2026-11-23 19:53|/usr/bin/partx|
+-rwsr-xr-x|1|root|root|63640|2026-12-16 18:32|/usr/bin/passwd|
+-rwxr-xr-x|1|root|root|39336|2026-08-25 15:09|/usr/bin/paste|
+-rwxr-xr-x|1|root|root|16706|2022-11-14 21:33|/usr/bin/pastebinit|
+-rwxr-xr-x|1|root|root|186896|2026-12-15 15:09|/usr/bin/patch|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/pathchk|
+lrwxrwxrwx|1|root|root|5|2022-11-14 21:33|/usr/bin/pbget|pbput
+-rwxr-xr-x|1|root|root|2569|2022-11-14 21:33|/usr/bin/pbput|
+lrwxrwxrwx|1|root|root|5|2022-11-14 21:33|/usr/bin/pbputs|pbput
+lrwxrwxrwx|1|root|root|7|2025-11-12 12:15|/usr/bin/pdb3|pdb3.12
+lrwxrwxrwx|1|root|root|24|2026-12-15 18:28|/usr/bin/pdb3.12|../lib/python3.12/pdb.py
+-rwxr-xr-x|1|root|root|14640|2024-03-31 17:02|/usr/bin/peekfd|
+-rwxr-xr-x|1|root|root|1622|2026-12-07 13:56|/usr/bin/perf|
+-rwxr-xr-x|2|root|root|4023408|2026-12-17 12:41|/usr/bin/perl|
+-rwxr-xr-x|1|root|root|14648|2026-12-17 12:41|/usr/bin/perl5.38-x86_64-linux-gnu|
+-rwxr-xr-x|2|root|root|4023408|2026-12-17 12:41|/usr/bin/perl5.38.2|
+-rwxr-xr-x|2|root|root|45593|2026-12-17 12:41|/usr/bin/perlbug|
+-rwxr-xr-x|1|root|root|125|2026-11-05 04:56|/usr/bin/perldoc|
+-rwxr-xr-x|1|root|root|10867|2026-12-17 12:41|/usr/bin/perlivp|
+-rwxr-xr-x|2|root|root|45593|2026-12-17 12:41|/usr/bin/perlthanks|
+-rwxr-xr-x|1|root|root|35296|2026-07-13 14:43|/usr/bin/pgrep|
+-rwxr-xr-x|1|root|root|200768|2024-03-31 08:54|/usr/bin/pic|
+lrwxrwxrwx|1|root|root|22|2024-10-10 16:14|/usr/bin/pico|/etc/alternatives/pico
+-rwxr-xr-x|1|root|root|8360|2026-12-17 12:41|/usr/bin/piconv|
+lrwxrwxrwx|1|root|root|16|2024-04-08 16:20|/usr/bin/pidof|../sbin/killall5
+-rwxr-xr-x|1|root|root|51656|2024-01-09 20:31|/usr/bin/pidstat|
+-rwxr-xr-x|1|root|root|35296|2026-07-13 14:43|/usr/bin/pidwait|
+lrwxrwxrwx|1|root|root|26|2024-03-31 16:59|/usr/bin/pinentry|/etc/alternatives/pinentry
+-rwxr-xr-x|1|root|root|60056|2024-03-31 16:59|/usr/bin/pinentry-curses|
+-rwxr-xr-x|1|root|root|89800|2025-07-24 11:51|/usr/bin/ping|
+lrwxrwxrwx|1|root|root|4|2025-07-24 11:51|/usr/bin/ping4|ping
+lrwxrwxrwx|1|root|root|4|2025-07-24 11:51|/usr/bin/ping6|ping
+-rwxr-xr-x|1|root|root|39336|2026-08-25 15:09|/usr/bin/pinky|
+-rwxr-xr-x|1|root|root|18736|2026-09-11 17:52|/usr/bin/pkaction|
+-rwxr-xr-x|1|root|root|22832|2026-09-11 17:52|/usr/bin/pkcheck|
+-rwxr-xr-x|1|root|root|55608|2026-04-20 12:20|/usr/bin/pkcon|
+lrwxrwxrwx|1|root|root|5|2026-07-13 14:43|/usr/bin/pkill|pgrep
+-rwxr-xr-x|1|root|root|22840|2026-04-20 12:20|/usr/bin/pkmon|
+-rwxr-xr-x|1|root|root|22832|2026-09-11 17:52|/usr/bin/pkttyagent|
+-rwxr-xr-x|1|root|root|4536|2026-12-17 12:41|/usr/bin/pl2pm|
+-rwxr-xr-x|1|root|root|22976|2026-12-21 15:51|/usr/bin/pldd|
+-rwxr-xr-x|1|root|root|47408|2026-06-25 13:09|/usr/bin/plymouth|
+-rwxr-xr-x|1|root|root|35224|2026-07-13 14:43|/usr/bin/pmap|
+-rwxr-xr-x|1|root|root|4041|2026-12-17 12:41|/usr/bin/pod2html|
+-rwxr-xr-x|1|root|root|18898|2026-12-17 12:41|/usr/bin/pod2man|
+-rwxr-xr-x|1|root|root|13112|2026-12-17 12:41|/usr/bin/pod2text|
+-rwxr-xr-x|1|root|root|4107|2026-12-17 12:41|/usr/bin/pod2usage|
+-rwxr-xr-x|1|root|root|3658|2026-12-17 12:41|/usr/bin/podchecker|
+-rwxr-xr-x|1|root|root|8744|2018-05-29 20:13|/usr/bin/pollinate|
+-rwxr-xr-x|1|root|root|72272|2026-08-25 15:09|/usr/bin/pr|
+-rwxr-xr-x|1|root|root|59880|2024-03-31 08:54|/usr/bin/preconv|
+-rwxr-xr-x|1|root|root|35208|2026-08-25 15:09|/usr/bin/printenv|
+-rwxr-xr-x|1|root|root|55744|2026-08-25 15:09|/usr/bin/printf|
+-rwxr-xr-x|1|root|root|27536|2026-11-23 19:53|/usr/bin/prlimit|
+lrwxrwxrwx|1|root|root|16|2026-09-08 20:45|/usr/bin/pro|ubuntu-advantage
+-rwxr-xr-x|1|root|root|13659|2026-12-17 12:41|/usr/bin/prove|
+-rwxr-xr-x|1|root|root|18816|2024-03-31 17:02|/usr/bin/prtstat|
+-rwxr-xr-x|1|root|root|146424|2026-07-13 14:43|/usr/bin/ps|
+lrwxrwxrwx|1|root|root|9|2024-03-31 09:02|/usr/bin/psfaddtable|psfxtable
+lrwxrwxrwx|1|root|root|9|2024-03-31 09:02|/usr/bin/psfgettable|psfxtable
+lrwxrwxrwx|1|root|root|9|2024-03-31 09:02|/usr/bin/psfstriptable|psfxtable
+-rwxr-xr-x|1|root|root|22904|2024-03-31 09:02|/usr/bin/psfxtable|
+-rwxr-xr-x|1|root|root|14640|2024-03-31 17:02|/usr/bin/pslog|
+-rwxr-xr-x|1|root|root|36168|2024-03-31 17:02|/usr/bin/pstree|
+lrwxrwxrwx|1|root|root|6|2024-03-31 17:02|/usr/bin/pstree.x11|pstree
+-rwxr-xr-x|1|root|root|3566|2026-12-17 12:41|/usr/bin/ptar|
+-rwxr-xr-x|1|root|root|2645|2026-12-17 12:41|/usr/bin/ptardiff|
+-rwxr-xr-x|1|root|root|4395|2026-12-17 12:41|/usr/bin/ptargrep|
+-rwxr-xr-x|1|root|root|55848|2026-08-25 15:09|/usr/bin/ptx|
+-rwxr-xr-x|1|root|root|1149|2026-06-22 18:59|/usr/bin/purge-old-kernels|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/pwd|
+-rwxr-xr-x|1|root|root|14720|2026-07-13 14:43|/usr/bin/pwdx|
+-rwxr-xr-x|1|root|root|7816|2025-11-12 12:15|/usr/bin/py3clean|
+-rwxr-xr-x|1|root|root|13314|2025-11-12 12:15|/usr/bin/py3compile|
+lrwxrwxrwx|1|root|root|31|2025-11-12 12:15|/usr/bin/py3versions|../share/python3/py3versions.py
+lrwxrwxrwx|1|root|root|25|2023-11-24 10:19|/usr/bin/pybabel|/etc/alternatives/pybabel
+-rwxr-xr-x|1|root|root|956|2023-11-24 10:19|/usr/bin/pybabel-python3|
+lrwxrwxrwx|1|root|root|9|2025-11-12 12:15|/usr/bin/pydoc3|pydoc3.12
+-rwxr-xr-x|1|root|root|80|2026-12-15 18:28|/usr/bin/pydoc3.12|
+lrwxrwxrwx|1|root|root|13|2025-11-12 12:15|/usr/bin/pygettext3|pygettext3.12
+-rwxr-xr-x|1|root|root|24224|2026-12-15 18:28|/usr/bin/pygettext3.12|
+-rwxr-xr-x|1|root|root|215|2024-02-02 13:26|/usr/bin/pygmentize|
+-rwxr-xr-x|1|root|root|222|2026-10-15 17:00|/usr/bin/pyhtmlizer3|
+-rwxr-xr-x|1|root|root|975|2023-11-24 10:38|/usr/bin/pyserial-miniterm|
+-rwxr-xr-x|1|root|root|969|2023-11-24 10:38|/usr/bin/pyserial-ports|
+lrwxrwxrwx|1|root|root|10|2025-11-12 12:15|/usr/bin/python3|python3.12
+-rwxr-xr-x|1|root|root|8014048|2026-12-15 18:28|/usr/bin/python3.12|
+-rwxr-xr-x|1|root|root|703016|2026-12-05 07:28|/usr/bin/pzstd|
+-rwxr-xr-x|1|root|root|172128|2024-03-31 02:12|/usr/bin/qmi-firmware-update|
+-rwxr-xr-x|1|root|root|16428|2024-03-31 02:12|/usr/bin/qmi-network|
+-rwxr-xr-x|1|root|root|600928|2024-03-31 02:12|/usr/bin/qmicli|
+lrwxrwxrwx|1|root|root|4|2024-03-31 08:41|/usr/bin/rbash|bash
+-rwxr-xr-x|1|root|root|104976|2026-04-15 06:53|/usr/bin/rdma|
+-rwxr-xr-x|1|root|root|43432|2026-08-25 15:09|/usr/bin/readlink|
+-rwxr-xr-x|1|root|root|43432|2026-08-25 15:09|/usr/bin/realpath|
+-rwxr-xr-x|1|root|root|89|2024-02-17 11:12|/usr/bin/red|
+-rwxr-xr-x|1|root|root|22912|2026-11-23 19:53|/usr/bin/rename.ul|
+-rwxr-xr-x|1|root|root|14720|2026-11-23 19:53|/usr/bin/renice|
+-rwxr-xr-x|1|root|root|38964|2026-10-01 13:12|/usr/bin/rescan-scsi-bus.sh|
+lrwxrwxrwx|1|root|root|4|2026-08-31 11:36|/usr/bin/reset|tset
+-rwxr-xr-x|1|root|root|27096|2024-03-31 09:02|/usr/bin/resizecons|
+-rwxr-xr-x|1|root|root|22912|2026-11-23 19:53|/usr/bin/resizepart|
+-rwxr-xr-x|1|root|root|162480|2026-10-15 15:58|/usr/bin/resolvectl|
+-rwxr-xr-x|1|root|root|14720|2026-11-23 19:53|/usr/bin/rev|
+-rwxr-xr-x|1|root|root|30|2023-07-21 14:47|/usr/bin/rgrep|
+-rwxr-xr-x|1|root|root|59912|2026-08-25 15:09|/usr/bin/rm|
+-rwxr-xr-x|1|root|root|47528|2026-08-25 15:09|/usr/bin/rmdir|
+lrwxrwxrwx|1|root|root|4|2026-06-03 22:50|/usr/bin/rnano|nano
+-rwxr-xr-x|1|root|root|1658|2026-04-15 06:53|/usr/bin/routel|
+-rwxr-xr-x|1|root|root|96864|2024-04-08 16:18|/usr/bin/rpcgen|
+-rwxr-xr-x|1|root|root|44607|2026-12-16 12:27|/usr/bin/rrsync|
+-rwxr-xr-x|1|root|root|584112|2026-12-16 12:27|/usr/bin/rsync|
+-rwxr-xr-x|1|root|root|6785|2026-12-16 12:27|/usr/bin/rsync-ssl|
+-rwxr-xr-x|1|root|root|1622|2026-12-07 13:56|/usr/bin/rtla|
+lrwxrwxrwx|1|root|root|6|2026-04-15 06:53|/usr/bin/rtstat|lnstat
+-rwxr-xr-x|1|root|root|3592|2022-07-29 14:56|/usr/bin/run-one|
+lrwxrwxrwx|1|root|root|7|2022-07-29 14:56|/usr/bin/run-one-constantly|run-one
+lrwxrwxrwx|1|root|root|7|2022-07-29 14:56|/usr/bin/run-one-until-failure|run-one
+lrwxrwxrwx|1|root|root|7|2022-07-29 14:56|/usr/bin/run-one-until-success|run-one
+-rwxr-xr-x|1|root|root|27464|2024-03-31 08:47|/usr/bin/run-parts|
+lrwxrwxrwx|1|root|root|7|2022-07-29 14:56|/usr/bin/run-this-one|run-one
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/runcon|
+lrwxrwxrwx|1|root|root|23|2024-03-31 00:15|/usr/bin/rview|/etc/alternatives/rview
+lrwxrwxrwx|1|root|root|22|2026-03-10 09:13|/usr/bin/rvim|/etc/alternatives/rvim
+-rwxr-xr-x|1|root|root|391488|2024-01-09 20:31|/usr/bin/sadf|
+lrwxrwxrwx|1|root|root|21|2024-01-09 20:31|/usr/bin/sar|/etc/alternatives/sar
+-rwxr-xr-x|1|root|root|140680|2024-01-09 20:31|/usr/bin/sar.sysstat|
+-rwxr-xr-x|1|root|root|10487|2024-03-31 08:47|/usr/bin/savelog|
+-rwxr-xr-x|1|root|root|23080|2024-04-08 14:49|/usr/bin/sbattach|
+-rwxr-xr-x|1|root|root|35576|2024-04-08 14:49|/usr/bin/sbkeysync|
+-rwxr-xr-x|1|root|root|14952|2024-04-08 14:49|/usr/bin/sbsiglist|
+-rwxr-xr-x|1|root|root|35536|2024-04-08 14:49|/usr/bin/sbsign|
+-rwxr-xr-x|1|root|root|23280|2024-04-08 14:49|/usr/bin/sbvarsign|
+-rwxr-xr-x|1|root|root|31344|2024-04-08 14:49|/usr/bin/sbverify|
+-rwxr-xr-x|1|root|root|684992|2026-11-30 14:02|/usr/bin/scalar|
+-rwxr-xr-x|1|root|root|6623|2024-11-18 16:41|/usr/bin/scandeps|
+-rwxr-xr-x|1|root|root|137816|2026-10-08 17:19|/usr/bin/scp|
+-rwxr-xr-x|1|root|root|489720|2026-01-22 19:59|/usr/bin/screen|
+-rwxr-xr-x|1|root|root|14640|2024-03-31 09:02|/usr/bin/screendump|
+-rwxr-xr-x|1|root|root|55680|2026-11-23 19:53|/usr/bin/script|
+-rwxr-xr-x|1|root|root|43392|2026-11-23 19:53|/usr/bin/scriptlive|
+-rwxr-xr-x|1|root|root|35200|2026-11-23 19:53|/usr/bin/scriptreplay|
+-rwxr-xr-x|1|root|root|8585|2026-10-01 13:12|/usr/bin/scsi_logging_level|
+-rwxr-xr-x|1|root|root|3602|2026-10-01 13:12|/usr/bin/scsi_mandat|
+-rwxr-xr-x|1|root|root|1327|2026-10-01 13:12|/usr/bin/scsi_readcap|
+-rwxr-xr-x|1|root|root|1121|2026-10-01 13:12|/usr/bin/scsi_ready|
+-rwxr-xr-x|1|root|root|3830|2026-10-01 13:12|/usr/bin/scsi_satl|
+-rwxr-xr-x|1|root|root|1285|2026-10-01 13:12|/usr/bin/scsi_start|
+-rwxr-xr-x|1|root|root|1474|2026-10-01 13:12|/usr/bin/scsi_stop|
+-rwxr-xr-x|1|root|root|936|2026-10-01 13:12|/usr/bin/scsi_temperature|
+-rwxr-xr-x|1|root|root|51600|2026-08-26 18:15|/usr/bin/sdiff|
+-rwxr-xr-x|1|root|root|113224|2026-04-17 18:02|/usr/bin/sed|
+-rwxr-xr-x|1|root|root|2450|2024-02-04 18:05|/usr/bin/select-editor|
+-rwxr-xr-x|1|root|root|1583|2024-02-04 18:05|/usr/bin/sensible-browser|
+-rwxr-xr-x|1|root|root|1556|2024-02-04 18:05|/usr/bin/sensible-editor|
+-rwxr-xr-x|1|root|root|921|2024-02-04 18:05|/usr/bin/sensible-pager|
+-rwxr-xr-x|1|root|root|1176|2024-02-04 18:05|/usr/bin/sensible-terminal|
+-rwxr-xr-x|1|root|root|51720|2026-08-25 15:09|/usr/bin/seq|
+-rwxr-xr-x|1|root|root|27288|2026-11-23 19:53|/usr/bin/setarch|
+-rwxr-xr-x|1|root|root|55768|2024-03-31 09:02|/usr/bin/setfont|
+-rwxr-xr-x|1|root|root|14712|2024-03-31 09:02|/usr/bin/setkeycodes|
+-rwxr-xr-x|1|root|root|18872|2024-03-31 09:02|/usr/bin/setleds|
+-rwxr-xr-x|1|root|root|14712|2024-03-31 09:02|/usr/bin/setlogcons|
+-rwxr-xr-x|1|root|root|14752|2024-03-31 09:02|/usr/bin/setmetamode|
+-rwxr-xr-x|1|root|root|31112|2024-04-08 16:15|/usr/bin/setpci|
+-rwxr-xr-x|1|root|root|39304|2026-11-23 19:53|/usr/bin/setpriv|
+-rwxr-xr-x|1|root|root|14720|2026-11-23 19:53|/usr/bin/setsid|
+-rwxr-xr-x|1|root|root|35200|2026-11-23 19:53|/usr/bin/setterm|
+-rwxr-xr-x|1|root|root|41025|2026-06-05 14:57|/usr/bin/setupcon|
+-rwxr-xr-x|1|root|root|154280|2026-10-08 17:19|/usr/bin/sftp|
+lrwxrwxrwx|1|root|root|6|2026-12-16 18:32|/usr/bin/sg|newgrp
+-rwxr-xr-x|1|root|root|14856|2026-10-01 13:12|/usr/bin/sg_bg_ctl|
+-rwxr-xr-x|1|root|root|27560|2026-10-01 13:12|/usr/bin/sg_compare_and_write|
+-rwxr-xr-x|1|root|root|23856|2026-10-01 13:12|/usr/bin/sg_copy_results|
+-rwxr-xr-x|1|root|root|55632|2026-10-01 13:12|/usr/bin/sg_dd|
+-rwxr-xr-x|1|root|root|15112|2026-10-01 13:12|/usr/bin/sg_decode_sense|
+-rwxr-xr-x|1|root|root|14648|2026-10-01 13:12|/usr/bin/sg_emc_trespass|
+-rwxr-xr-x|1|root|root|40296|2026-10-01 13:12|/usr/bin/sg_format|
+-rwxr-xr-x|1|root|root|36224|2026-10-01 13:12|/usr/bin/sg_get_config|
+-rwxr-xr-x|1|root|root|27432|2026-10-01 13:12|/usr/bin/sg_get_elem_status|
+-rwxr-xr-x|1|root|root|23496|2026-10-01 13:12|/usr/bin/sg_get_lba_status|
+-rwxr-xr-x|1|root|root|14952|2026-10-01 13:12|/usr/bin/sg_ident|
+-rwxr-xr-x|1|root|root|122480|2026-10-01 13:12|/usr/bin/sg_inq|
+-rwxr-xr-x|1|root|root|150456|2026-10-01 13:12|/usr/bin/sg_logs|
+-rwxr-xr-x|1|root|root|23336|2026-10-01 13:12|/usr/bin/sg_luns|
+-rwxr-xr-x|1|root|root|18744|2026-10-01 13:12|/usr/bin/sg_map|
+-rwxr-xr-x|1|root|root|27344|2026-10-01 13:12|/usr/bin/sg_map26|
+-rwxr-xr-x|1|root|root|47184|2026-10-01 13:12|/usr/bin/sg_modes|
+-rwxr-xr-x|1|root|root|35848|2026-10-01 13:12|/usr/bin/sg_opcodes|
+-rwxr-xr-x|1|root|root|36944|2026-10-01 13:12|/usr/bin/sg_persist|
+-rwxr-xr-x|1|root|root|14856|2026-10-01 13:12|/usr/bin/sg_prevent|
+-rwxr-xr-x|1|root|root|27560|2026-10-01 13:12|/usr/bin/sg_raw|
+-rwxr-xr-x|1|root|root|23272|2026-10-01 13:12|/usr/bin/sg_rbuf|
+-rwxr-xr-x|1|root|root|18744|2026-10-01 13:12|/usr/bin/sg_rdac|
+-rwxr-xr-x|1|root|root|26944|2026-10-01 13:12|/usr/bin/sg_read|
+-rwxr-xr-x|1|root|root|37528|2026-10-01 13:12|/usr/bin/sg_read_attr|
+-rwxr-xr-x|1|root|root|14888|2026-10-01 13:12|/usr/bin/sg_read_block_limits|
+-rwxr-xr-x|1|root|root|28224|2026-10-01 13:12|/usr/bin/sg_read_buffer|
+-rwxr-xr-x|1|root|root|15048|2026-10-01 13:12|/usr/bin/sg_read_long|
+-rwxr-xr-x|1|root|root|23336|2026-10-01 13:12|/usr/bin/sg_readcap|
+-rwxr-xr-x|1|root|root|19112|2026-10-01 13:12|/usr/bin/sg_reassign|
+-rwxr-xr-x|1|root|root|15016|2026-10-01 13:12|/usr/bin/sg_referrals|
+-rwxr-xr-x|1|root|root|14920|2026-10-01 13:12|/usr/bin/sg_rep_pip|
+-rwxr-xr-x|1|root|root|27440|2026-10-01 13:12|/usr/bin/sg_rep_zones|
+-rwxr-xr-x|1|root|root|23304|2026-10-01 13:12|/usr/bin/sg_requests|
+-rwxr-xr-x|1|root|root|15016|2026-10-01 13:12|/usr/bin/sg_reset|
+-rwxr-xr-x|1|root|root|14952|2026-10-01 13:12|/usr/bin/sg_reset_wp|
+-rwxr-xr-x|1|root|root|14856|2026-10-01 13:12|/usr/bin/sg_rmsn|
+-rwxr-xr-x|1|root|root|14952|2026-10-01 13:12|/usr/bin/sg_rtpg|
+-rwxr-xr-x|1|root|root|23240|2026-10-01 13:12|/usr/bin/sg_safte|
+-rwxr-xr-x|1|root|root|27656|2026-10-01 13:12|/usr/bin/sg_sanitize|
+-rwxr-xr-x|1|root|root|19176|2026-10-01 13:12|/usr/bin/sg_sat_identify|
+-rwxr-xr-x|1|root|root|19464|2026-10-01 13:12|/usr/bin/sg_sat_phy_event|
+-rwxr-xr-x|1|root|root|19176|2026-10-01 13:12|/usr/bin/sg_sat_read_gplog|
+-rwxr-xr-x|1|root|root|19144|2026-10-01 13:12|/usr/bin/sg_sat_set_features|
+-rwxr-xr-x|1|root|root|18824|2026-10-01 13:12|/usr/bin/sg_scan|
+-rwxr-xr-x|1|root|root|19336|2026-10-01 13:12|/usr/bin/sg_seek|
+-rwxr-xr-x|1|root|root|27848|2026-10-01 13:12|/usr/bin/sg_senddiag|
+-rwxr-xr-x|1|root|root|122848|2026-10-01 13:12|/usr/bin/sg_ses|
+-rwxr-xr-x|1|root|root|28016|2026-10-01 13:12|/usr/bin/sg_ses_microcode|
+-rwxr-xr-x|1|root|root|19304|2026-10-01 13:12|/usr/bin/sg_start|
+-rwxr-xr-x|1|root|root|23272|2026-10-01 13:12|/usr/bin/sg_stpg|
+-rwxr-xr-x|1|root|root|19144|2026-10-01 13:12|/usr/bin/sg_stream_ctl|
+-rwxr-xr-x|1|root|root|15016|2026-10-01 13:12|/usr/bin/sg_sync|
+-rwxr-xr-x|1|root|root|19048|2026-10-01 13:12|/usr/bin/sg_test_rwbuf|
+-rwxr-xr-x|1|root|root|23376|2026-10-01 13:12|/usr/bin/sg_timestamp|
+-rwxr-xr-x|1|root|root|27336|2026-10-01 13:12|/usr/bin/sg_turs|
+-rwxr-xr-x|1|root|root|23304|2026-10-01 13:12|/usr/bin/sg_unmap|
+-rwxr-xr-x|1|root|root|23464|2026-10-01 13:12|/usr/bin/sg_verify|
+-rwxr-xr-x|1|root|root|121264|2026-10-01 13:12|/usr/bin/sg_vpd|
+-rwxr-xr-x|1|root|root|23272|2026-10-01 13:12|/usr/bin/sg_wr_mode|
+-rwxr-xr-x|1|root|root|27888|2026-10-01 13:12|/usr/bin/sg_write_buffer|
+-rwxr-xr-x|1|root|root|15112|2026-10-01 13:12|/usr/bin/sg_write_long|
+-rwxr-xr-x|1|root|root|27592|2026-10-01 13:12|/usr/bin/sg_write_same|
+-rwxr-xr-x|1|root|root|27432|2026-10-01 13:12|/usr/bin/sg_write_verify|
+-rwxr-xr-x|1|root|root|56936|2026-10-01 13:12|/usr/bin/sg_write_x|
+-rwxr-xr-x|1|root|root|43336|2026-10-01 13:12|/usr/bin/sg_xcopy|
+-rwxr-xr-x|1|root|root|15216|2026-10-01 13:12|/usr/bin/sg_zone|
+-rwxr-xr-x|1|root|root|77832|2026-10-01 13:12|/usr/bin/sginfo|
+-rwxr-xr-x|1|root|root|35136|2026-10-01 13:12|/usr/bin/sgm_dd|
+-rwxr-xr-x|1|root|root|47424|2026-10-01 13:12|/usr/bin/sgp_dd|
+lrwxrwxrwx|1|root|root|4|2024-03-31 08:47|/usr/bin/sh|dash
+-rwxr-xr-x|1|root|root|39336|2026-08-25 15:09|/usr/bin/sha1sum|
+-rwxr-xr-x|1|root|root|39336|2026-08-25 15:09|/usr/bin/sha224sum|
+-rwxr-xr-x|1|root|root|39336|2026-08-25 15:09|/usr/bin/sha256sum|
+-rwxr-xr-x|1|root|root|39336|2026-08-25 15:09|/usr/bin/sha384sum|
+-rwxr-xr-x|1|root|root|39336|2026-08-25 15:09|/usr/bin/sha512sum|
+-rwxr-xr-x|1|root|root|9982|2026-12-17 12:41|/usr/bin/shasum|
+-rwxr-xr-x|1|root|root|18808|2024-03-31 09:02|/usr/bin/showconsolefont|
+-rwxr-xr-x|1|root|root|18808|2024-03-31 09:02|/usr/bin/showkey|
+-rwxr-xr-x|1|root|root|55816|2026-08-25 15:09|/usr/bin/shred|
+-rwxr-xr-x|1|root|root|47624|2026-08-25 15:09|/usr/bin/shuf|
+-rwxr-xr-x|1|root|root|27048|2026-07-13 14:43|/usr/bin/skill|
+-rwxr-xr-x|1|root|root|22976|2026-07-13 14:43|/usr/bin/slabtop|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/sleep|
+lrwxrwxrwx|1|root|root|3|2026-10-08 17:19|/usr/bin/slogin|ssh
+lrwxrwxrwx|1|root|root|18|2026-09-04 09:49|/usr/bin/snap|../lib/snapd/snapd
+lrwxrwxrwx|1|root|root|20|2026-09-04 09:49|/usr/bin/snapctl|../lib/snapd/snapctl
+-rwxr-xr-x|1|root|root|39144|2026-09-04 09:49|/usr/bin/snapfuse|
+lrwxrwxrwx|1|root|root|5|2026-07-13 14:43|/usr/bin/snice|skill
+-rwxr-xr-x|1|root|root|35304|2024-03-31 08:54|/usr/bin/soelim|
+-rwxr-xr-x|1|root|root|105272|2026-08-25 15:09|/usr/bin/sort|
+-rwxr-xr-x|1|root|root|612|2026-11-09 14:10|/usr/bin/sos|
+-rwxr-xr-x|1|root|root|1062|2026-07-06 15:42|/usr/bin/sos-collector|
+-rwxr-xr-x|1|root|root|1054|2026-07-06 15:42|/usr/bin/sosreport|
+-rwxr-xr-x|1|root|root|4309|2026-12-21 15:51|/usr/bin/sotruss|
+-rwxr-xr-x|1|root|root|19449|2026-12-17 12:41|/usr/bin/splain|
+-rwxr-xr-x|1|root|root|56256|2026-08-25 15:09|/usr/bin/split|
+-rwxr-xr-x|1|root|root|14640|2024-03-31 09:02|/usr/bin/splitfont|
+-rwxr-xr-x|1|root|root|35264|2026-12-21 15:51|/usr/bin/sprof|
+lrwxrwxrwx|1|root|root|10|2024-04-08 16:20|/usr/bin/sqfscat|unsquashfs
+lrwxrwxrwx|1|root|root|10|2024-04-08 16:20|/usr/bin/sqfstar|mksquashfs
+-rwxr-xr-x|1|root|root|132168|2026-04-15 06:53|/usr/bin/ss|
+-rwxr-xr-x|1|root|root|846888|2026-10-08 17:19|/usr/bin/ssh|
+-rwxr-xr-x|1|root|root|301488|2026-10-08 17:19|/usr/bin/ssh-add|
+-rwxr-sr-x|1|root|_ssh|309688|2026-10-08 17:19|/usr/bin/ssh-agent|
+-rwxr-xr-x|1|root|root|1455|2026-05-21 15:37|/usr/bin/ssh-argv0|
+-rwxr-xr-x|1|root|root|13078|2023-12-18 14:59|/usr/bin/ssh-copy-id|
+-rwxr-xr-x|1|root|root|985|2024-10-30 09:19|/usr/bin/ssh-import-id|
+-rwxr-xr-x|1|root|root|785|2020-12-07 19:19|/usr/bin/ssh-import-id-gh|
+-rwxr-xr-x|1|root|root|785|2020-12-07 19:19|/usr/bin/ssh-import-id-lp|
+-rwxr-xr-x|1|root|root|453056|2026-10-08 17:19|/usr/bin/ssh-keygen|
+-rwxr-xr-x|1|root|root|338368|2026-10-08 17:19|/usr/bin/ssh-keyscan|
+-rwxr-xr-x|1|root|root|88592|2026-08-25 15:09|/usr/bin/stat|
+lrwxrwxrwx|1|root|root|7|2024-08-13 13:42|/usr/bin/static-sh|busybox
+-rwxr-xr-x|1|root|root|51720|2026-08-25 15:09|/usr/bin/stdbuf|
+-rwxr-xr-x|1|root|root|2087432|2024-04-18 09:32|/usr/bin/strace|
+-rwxr-xr-x|1|root|root|1821|2021-02-16 08:00|/usr/bin/strace-log-merge|
+-rwxr-xr-x|1|root|root|8061|2026-12-17 12:41|/usr/bin/streamzip|
+-rwxr-xr-x|1|root|root|80408|2026-08-25 15:09|/usr/bin/stty|
+-rwsr-xr-x|1|root|root|55680|2026-11-23 19:53|/usr/bin/su|
+-rwsr-xr-x|1|root|root|282032|2026-12-14 16:38|/usr/bin/sudo|
+lrwxrwxrwx|1|root|root|4|2026-12-14 16:38|/usr/bin/sudoedit|sudo
+-rwxr-xr-x|1|root|root|98256|2026-12-14 16:38|/usr/bin/sudoreplay|
+-rwxr-xr-x|1|root|root|35240|2026-08-25 15:09|/usr/bin/sum|
+-rwxr-xr-x|1|root|root|35240|2026-08-25 15:09|/usr/bin/sync|
+-rwxr-xr-x|1|root|root|1501304|2026-10-15 15:58|/usr/bin/systemctl|
+lrwxrwxrwx|1|root|root|22|2026-10-15 15:58|/usr/bin/systemd|../lib/systemd/systemd
+-rwxr-xr-x|1|root|root|14792|2026-10-15 15:58|/usr/bin/systemd-ac-power|
+-rwxr-xr-x|1|root|root|203624|2026-10-15 15:58|/usr/bin/systemd-analyze|
+-rwxr-xr-x|1|root|root|19024|2026-10-15 15:58|/usr/bin/systemd-ask-password|
+-rwxr-xr-x|1|root|root|18896|2026-10-15 15:58|/usr/bin/systemd-cat|
+-rwxr-xr-x|1|root|root|23112|2026-10-15 15:58|/usr/bin/systemd-cgls|
+-rwxr-xr-x|1|root|root|39392|2026-10-15 15:58|/usr/bin/systemd-cgtop|
+lrwxrwxrwx|1|root|root|14|2026-10-15 15:58|/usr/bin/systemd-confext|systemd-sysext
+-rwxr-xr-x|1|root|root|43744|2026-10-15 15:58|/usr/bin/systemd-creds|
+-rwxr-xr-x|1|root|root|72624|2026-10-15 15:58|/usr/bin/systemd-cryptenroll|
+-rwxr-xr-x|1|root|root|80840|2026-10-15 15:58|/usr/bin/systemd-cryptsetup|
+-rwxr-xr-x|1|root|root|27080|2026-10-15 15:58|/usr/bin/systemd-delta|
+-rwxr-xr-x|1|root|root|18888|2026-10-15 15:58|/usr/bin/systemd-detect-virt|
+-rwxr-xr-x|1|root|root|22984|2026-10-15 15:58|/usr/bin/systemd-escape|
+-rwxr-xr-x|1|root|root|60232|2026-10-15 15:58|/usr/bin/systemd-firstboot|
+-rwxr-xr-x|1|root|root|158456|2026-10-15 15:58|/usr/bin/systemd-hwdb|
+-rwxr-xr-x|1|root|root|22984|2026-10-15 15:58|/usr/bin/systemd-id128|
+-rwxr-xr-x|1|root|root|23008|2026-10-15 15:58|/usr/bin/systemd-inhibit|
+-rwxr-xr-x|1|root|root|19072|2026-10-15 15:58|/usr/bin/systemd-machine-id-setup|
+-rwxr-xr-x|1|root|root|52000|2026-10-15 15:58|/usr/bin/systemd-mount|
+-rwxr-xr-x|1|root|root|27304|2026-10-15 15:58|/usr/bin/systemd-notify|
+-rwxr-xr-x|1|root|root|18888|2026-10-15 15:58|/usr/bin/systemd-path|
+-rwxr-xr-x|1|root|root|199912|2026-10-15 15:58|/usr/bin/systemd-repart|
+-rwxr-xr-x|1|root|root|68392|2026-10-15 15:58|/usr/bin/systemd-run|
+-rwxr-xr-x|1|root|root|31176|2026-10-15 15:58|/usr/bin/systemd-socket-activate|
+-rwxr-xr-x|1|root|root|22992|2026-10-15 15:58|/usr/bin/systemd-stdio-bridge|
+-rwxr-xr-x|1|root|root|55952|2026-10-15 15:58|/usr/bin/systemd-sysext|
+-rwxr-xr-x|1|root|root|68224|2026-10-15 15:58|/usr/bin/systemd-sysusers|
+-rwxr-xr-x|1|root|root|117448|2026-10-15 15:58|/usr/bin/systemd-tmpfiles|
+-rwxr-xr-x|1|root|root|35272|2026-10-15 15:58|/usr/bin/systemd-tty-ask-password-agent|
+lrwxrwxrwx|1|root|root|13|2026-10-15 15:58|/usr/bin/systemd-umount|systemd-mount
+-rwxr-xr-x|1|root|root|18744|2026-08-31 11:36|/usr/bin/tabs|
+-rwxr-xr-x|1|root|root|39336|2026-08-25 15:09|/usr/bin/tac|
+-rwxr-xr-x|1|root|root|64032|2026-08-25 15:09|/usr/bin/tail|
+-rwxr-xr-x|1|root|root|27072|2024-01-09 20:31|/usr/bin/tapestat|
+-rwxr-xr-x|1|root|root|444360|2026-12-07 21:13|/usr/bin/tar|
+-rwxr-xr-x|1|root|root|31104|2026-11-23 19:53|/usr/bin/taskset|
+-rwxr-xr-x|1|root|root|137704|2024-03-31 08:54|/usr/bin/tbl|
+lrwxrwxrwx|1|root|root|8|2024-03-31 17:18|/usr/bin/tclsh|tclsh8.6
+-rwxr-xr-x|1|root|root|14488|2024-03-31 08:26|/usr/bin/tclsh8.6|
+-rwxr-xr-x|1|root|root|1273976|2025-09-10 15:28|/usr/bin/tcpdump|
+-rwxr-xr-x|1|root|root|39432|2026-08-25 15:09|/usr/bin/tee|
+lrwxrwxrwx|1|root|root|24|2026-01-30 16:17|/usr/bin/telnet|/etc/alternatives/telnet
+-rwxr-xr-x|1|root|root|14648|2024-03-31 08:47|/usr/bin/tempfile|
+-rwxr-xr-x|1|root|root|47552|2026-08-25 15:09|/usr/bin/test|
+-rwxr-xr-x|1|root|root|92584|2026-08-31 11:36|/usr/bin/tic|
+-rwxr-xr-x|1|root|root|27160|2024-04-08 16:21|/usr/bin/time|
+-rwxr-xr-x|1|root|root|47560|2026-10-15 15:58|/usr/bin/timedatectl|
+-rwxr-xr-x|1|root|root|39880|2026-08-25 15:09|/usr/bin/timeout|
+-rwxr-xr-x|1|root|root|227|2026-10-15 17:00|/usr/bin/tkconch3|
+-rwxr-xr-x|1|root|root|22928|2026-07-13 14:43|/usr/bin/tload|
+-rwxr-xr-x|1|root|root|1102608|2026-11-04 18:51|/usr/bin/tmux|
+-rwxr-xr-x|1|root|root|187288|2024-04-08 14:50|/usr/bin/tnftp|
+-rwxr-xr-x|1|root|root|22840|2026-08-31 11:36|/usr/bin/toe|
+-rwxr-xr-x|1|root|root|134864|2026-07-13 14:43|/usr/bin/top|
+-rwxr-xr-x|1|root|root|96776|2026-08-25 15:09|/usr/bin/touch|
+-rwxr-xr-x|1|root|root|26968|2026-08-31 11:36|/usr/bin/tput|
+-rwxr-xr-x|1|root|root|47624|2026-08-25 15:09|/usr/bin/tr|
+-rwxr-xr-x|1|root|root|445856|2024-04-08 16:13|/usr/bin/trace-cmd|
+-rwxr-xr-x|1|root|root|18584|2025-07-24 11:51|/usr/bin/tracepath|
+-rwxr-xr-x|1|root|root|219|2026-10-15 17:00|/usr/bin/trial3|
+-rwxr-xr-x|1|root|root|744056|2024-03-31 08:54|/usr/bin/troff|
+-rwxr-xr-x|1|root|root|26936|2026-08-25 15:09|/usr/bin/true|
+-rwxr-xr-x|1|root|root|39432|2026-08-25 15:09|/usr/bin/truncate|
+-rwxr-xr-x|1|root|root|26944|2026-08-31 11:36|/usr/bin/tset|
+-rwxr-xr-x|1|root|root|47624|2026-08-25 15:09|/usr/bin/tsort|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/tty|
+-rwxr-xr-x|1|root|root|1622|2026-12-07 13:56|/usr/bin/turbostat|
+-rwxr-xr-x|1|root|root|239|2026-10-15 17:00|/usr/bin/twist3|
+-rwxr-xr-x|1|root|root|220|2026-10-15 17:00|/usr/bin/twistd3|
+-rwxr-xr-x|1|root|root|15379|2026-12-21 15:51|/usr/bin/tzselect|
+lrwxrwxrwx|1|root|root|16|2026-09-08 20:45|/usr/bin/ua|ubuntu-advantage
+-rwxr-xr-x|1|root|root|1003|2026-09-08 20:45|/usr/bin/ubuntu-advantage|
+lrwxrwxrwx|1|root|root|10|2026-07-29 14:09|/usr/bin/ubuntu-bug|apport-bug
+-rwxr-xr-x|1|root|root|27568|2026-10-14 14:16|/usr/bin/ubuntu-distro-info|
+-rwxr-xr-x|1|root|root|22783|2025-04-25 13:16|/usr/bin/ubuntu-security-status|
+-rwxr-xr-x|1|root|root|41657|2023-01-27 13:29|/usr/bin/ucf|
+-rwxr-xr-x|1|root|root|19367|2023-01-27 13:29|/usr/bin/ucfq|
+-rwxr-xr-x|1|root|root|11111|2023-01-27 13:29|/usr/bin/ucfr|
+-rwxr-xr-x|1|root|root|31104|2026-11-23 19:53|/usr/bin/uclampset|
+-rwxr-xr-x|1|root|root|1443632|2026-10-15 15:58|/usr/bin/udevadm|
+-rwxr-xr-x|1|root|root|63872|2026-08-17 14:49|/usr/bin/udisksctl|
+-rwxr-xr-x|1|root|root|22920|2026-11-23 19:53|/usr/bin/ul|
+-rwsr-xr-x|1|root|root|39296|2026-11-23 19:53|/usr/bin/umount|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/uname|
+-rwxr-xr-x|1|root|root|99547|2024-02-12 17:50|/usr/bin/unattended-upgrade|
+lrwxrwxrwx|1|root|root|18|2024-02-12 17:50|/usr/bin/unattended-upgrades|unattended-upgrade
+-rwxr-xr-x|2|root|root|2346|2026-07-03 11:53|/usr/bin/uncompress|
+-rwxr-xr-x|1|root|root|39456|2026-08-25 15:09|/usr/bin/unexpand|
+-rwxr-xr-x|1|root|root|2772|2024-03-31 09:02|/usr/bin/unicode_start|
+-rwxr-xr-x|1|root|root|528|2024-03-31 09:02|/usr/bin/unicode_stop|
+-rwxr-xr-x|1|root|root|39432|2026-08-25 15:09|/usr/bin/uniq|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/unlink|
+lrwxrwxrwx|1|root|root|24|2025-03-31 18:22|/usr/bin/unlzma|/etc/alternatives/unlzma
+-rwxr-xr-x|1|root|root|3788|2026-02-04 17:01|/usr/bin/unmkinitramfs|
+-rwxr-xr-x|1|root|root|43624|2026-11-23 19:53|/usr/bin/unshare|
+-rwxr-xr-x|1|root|root|151448|2024-04-08 16:20|/usr/bin/unsquashfs|
+lrwxrwxrwx|1|root|root|2|2026-10-09 15:54|/usr/bin/unxz|xz
+lrwxrwxrwx|1|root|root|4|2026-12-05 07:28|/usr/bin/unzstd|zstd
+-rwxr-xr-x|1|root|root|59784|2026-11-27 14:35|/usr/bin/update-alternatives|
+-rwxr-xr-x|1|root|root|76112|2024-04-01 11:58|/usr/bin/update-mime-database|
+-rwxr-xr-x|1|root|root|14720|2026-07-13 14:43|/usr/bin/uptime|
+-rwxr-xr-x|1|root|root|4944|2024-04-08 16:21|/usr/bin/usb-devices|
+-rwxr-xr-x|1|root|root|31112|2024-04-08 16:21|/usr/bin/usbhid-dump|
+-rwxr-xr-x|1|root|root|1622|2026-12-07 13:56|/usr/bin/usbip|
+-rwxr-xr-x|1|root|root|1622|2026-12-07 13:56|/usr/bin/usbipd|
+-rwxr-xr-x|1|root|root|14640|2024-04-08 16:21|/usr/bin/usbreset|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/users|
+-rwxr-xr-x|1|root|root|22912|2026-11-23 19:53|/usr/bin/utmpdump|
+-rwxr-xr-x|1|root|root|18816|2026-11-23 19:53|/usr/bin/uuidgen|
+-rwxr-xr-x|1|root|root|22912|2026-11-23 19:53|/usr/bin/uuidparse|
+-rwxr-xr-x|1|root|root|31176|2026-10-15 15:58|/usr/bin/varlinkctl|
+-rwxr-xr-x|1|root|root|6912|2022-06-03 10:51|/usr/bin/vcs-run|
+-rwxr-xr-x|1|root|root|142312|2026-08-25 15:09|/usr/bin/vdir|
+lrwxrwxrwx|1|root|root|20|2024-03-31 00:15|/usr/bin/vi|/etc/alternatives/vi
+lrwxrwxrwx|1|root|root|22|2024-03-31 00:15|/usr/bin/view|/etc/alternatives/view
+-rwxr-xr-x|1|root|root|2640|2026-06-22 18:59|/usr/bin/vigpg|
+lrwxrwxrwx|1|root|root|21|2026-03-10 09:13|/usr/bin/vim|/etc/alternatives/vim
+-rwxr-xr-x|1|root|root|4130640|2026-12-16 01:39|/usr/bin/vim.basic|
+-rwxr-xr-x|1|root|root|1736392|2026-12-16 01:39|/usr/bin/vim.tiny|
+lrwxrwxrwx|1|root|root|25|2026-03-10 09:13|/usr/bin/vimdiff|/etc/alternatives/vimdiff
+-rwxr-xr-x|1|root|root|2154|2026-12-16 01:39|/usr/bin/vimtutor|
+-rwxr-xr-x|1|root|root|12875|2026-09-10 05:59|/usr/bin/vm-support|
+-rwxr-xr-x|1|root|root|47848|2026-09-10 05:59|/usr/bin/vmhgfs-fuse|
+-rwxr-xr-x|1|root|root|39712|2026-07-13 14:43|/usr/bin/vmstat|
+-rwxr-xr-x|1|root|root|76352|2026-09-10 05:59|/usr/bin/vmtoolsd|
+-rwxr-xr-x|1|root|root|43544|2026-09-10 05:59|/usr/bin/vmware-alias-import|
+-rwxr-xr-x|1|root|root|14720|2026-09-10 05:59|/usr/bin/vmware-checkvm|
+-rwxr-xr-x|1|root|root|14720|2026-09-10 05:59|/usr/bin/vmware-hgfsclient|
+-rwxr-xr-x|1|root|root|22840|2026-09-10 05:59|/usr/bin/vmware-namespace-cmd|
+-rwxr-xr-x|1|root|root|18744|2026-09-10 05:59|/usr/bin/vmware-rpctool|
+-rwxr-xr-x|1|root|root|55904|2026-09-10 05:59|/usr/bin/vmware-toolbox-cmd|
+-rwxr-xr-x|1|root|root|18744|2026-09-10 05:59|/usr/bin/vmware-vgauth-cmd|
+-rwxr-xr-x|1|root|root|23328|2026-09-10 05:59|/usr/bin/vmware-vmblock-fuse|
+-rwxr-xr-x|1|root|root|33104|2026-09-10 05:59|/usr/bin/vmware-xferlogs|
+-rwxr-xr-x|1|root|root|27008|2026-07-13 14:43|/usr/bin/w|
+-rwxr-xr-x|1|root|root|22912|2026-11-23 19:53|/usr/bin/wall|
+-rwxr-xr-x|1|root|root|31584|2026-07-13 14:43|/usr/bin/watch|
+-rwxr-xr-x|1|root|root|22840|2026-11-06 04:52|/usr/bin/watchgnupg|
+-rwxr-xr-x|1|root|root|55824|2026-08-25 15:09|/usr/bin/wc|
+-rwxr-xr-x|1|root|root|35224|2026-11-23 19:53|/usr/bin/wdctl|
+-rwxr-xr-x|1|root|root|474128|2026-12-15 17:01|/usr/bin/wget|
+-rwxr-xr-x|1|root|root|48416|2024-04-08 14:45|/usr/bin/whatis|
+-rwxr-xr-x|1|root|root|31576|2026-11-23 19:53|/usr/bin/whereis|
+lrwxrwxrwx|1|root|root|23|2024-03-31 08:47|/usr/bin/which|/etc/alternatives/which
+-rwxr-xr-x|1|root|root|1080|2024-03-31 08:47|/usr/bin/which.debianutils|
+-rwxr-xr-x|1|root|root|30888|2024-03-31 08:10|/usr/bin/whiptail|
+-rwxr-xr-x|1|root|root|59928|2026-08-25 15:09|/usr/bin/who|
+-rwxr-xr-x|1|root|root|35336|2026-08-25 15:09|/usr/bin/whoami|
+-rwxr-xr-x|1|root|root|2107|2026-06-22 18:59|/usr/bin/wifi-status|
+-rwxr-xr-x|1|root|root|22920|2026-11-23 19:53|/usr/bin/write|
+lrwxrwxrwx|1|root|root|7|2026-11-23 19:53|/usr/bin/x86_64|setarch
+-rwxr-xr-x|1|root|root|1622|2026-12-07 13:56|/usr/bin/x86_energy_perf_policy|
+-rwxr-xr-x|1|root|root|63912|2024-04-08 15:57|/usr/bin/xargs|
+-rwxr-xr-x|1|root|root|56280|2024-04-08 16:22|/usr/bin/xauth|
+-rwxr-xr-x|1|root|root|234|2024-04-08 16:22|/usr/bin/xdg-user-dir|
+-rwxr-xr-x|1|root|root|26856|2024-04-08 16:22|/usr/bin/xdg-user-dirs-update|
+-rwxr-xr-x|1|root|root|5167|2026-12-17 12:41|/usr/bin/xsubpp|
+-rwxr-xr-x|1|root|root|22816|2026-12-16 01:39|/usr/bin/xxd|
+-rwxr-xr-x|1|root|root|89008|2026-10-09 15:54|/usr/bin/xz|
+lrwxrwxrwx|1|root|root|2|2026-10-09 15:54|/usr/bin/xzcat|xz
+lrwxrwxrwx|1|root|root|6|2026-10-09 15:54|/usr/bin/xzcmp|xzdiff
+-rwxr-xr-x|1|root|root|7422|2026-10-09 15:54|/usr/bin/xzdiff|
+lrwxrwxrwx|1|root|root|6|2026-10-09 15:54|/usr/bin/xzegrep|xzgrep
+lrwxrwxrwx|1|root|root|6|2026-10-09 15:54|/usr/bin/xzfgrep|xzgrep
+-rwxr-xr-x|1|root|root|10333|2026-10-09 15:54|/usr/bin/xzgrep|
+-rwxr-xr-x|1|root|root|1813|2026-10-09 15:54|/usr/bin/xzless|
+-rwxr-xr-x|1|root|root|2190|2026-10-09 15:54|/usr/bin/xzmore|
+-rwxr-xr-x|1|root|root|35208|2026-08-25 15:09|/usr/bin/yes|
+lrwxrwxrwx|1|root|root|8|2024-04-08 15:59|/usr/bin/ypdomainname|hostname
+-rwxr-xr-x|1|root|root|1984|2026-07-03 11:53|/usr/bin/zcat|
+-rwxr-xr-x|1|root|root|1678|2026-07-03 11:53|/usr/bin/zcmp|
+-rwxr-xr-x|1|root|root|6447|2026-07-03 11:53|/usr/bin/zdiff|
+-rwxr-xr-x|1|root|root|31008|2026-12-21 15:51|/usr/bin/zdump|
+-rwxr-xr-x|1|root|root|29|2026-07-03 11:53|/usr/bin/zegrep|
+-rwxr-xr-x|1|root|root|29|2026-07-03 11:53|/usr/bin/zfgrep|
+-rwxr-xr-x|1|root|root|2081|2026-07-03 11:53|/usr/bin/zforce|
+-rwxr-xr-x|1|root|root|8103|2026-07-03 11:53|/usr/bin/zgrep|
+-rwxr-xr-x|1|root|root|70193|2026-12-17 12:41|/usr/bin/zipdetails|
+-rwxr-xr-x|1|root|root|2206|2026-07-03 11:53|/usr/bin/zless|
+-rwxr-xr-x|1|root|root|1842|2026-07-03 11:53|/usr/bin/zmore|
+-rwxr-xr-x|1|root|root|4577|2026-07-03 11:53|/usr/bin/znew|
+-rwxr-xr-x|1|root|root|1022760|2026-12-05 07:28|/usr/bin/zstd|
+lrwxrwxrwx|1|root|root|4|2026-12-05 07:28|/usr/bin/zstdcat|zstd
+-rwxr-xr-x|1|root|root|3869|2026-12-05 07:28|/usr/bin/zstdgrep|
+-rwxr-xr-x|1|root|root|197|2026-12-05 07:28|/usr/bin/zstdless|
+lrwxrwxrwx|1|root|root|4|2026-12-05 07:28|/usr/bin/zstdmt|zstd
+drwxr-xr-x|2|root|root|4096|2024-04-22 13:08|/usr/games|
+drwxr-xr-x|33|root|root|16384|install|/usr/include|
+drwxr-xr-x|77|root|root|4096|install|/usr/lib|
+drwxr-xr-x|2|root|root|4096|install|/usr/lib64|
+drwxr-xr-x|11|root|root|4096|install|/usr/libexec|
+drwxr-xr-x|10|root|root|4096|2026-03-23 12:56|/usr/local|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/local/bin|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/local/etc|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/local/games|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/local/include|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:56|/usr/local/lib|
+lrwxrwxrwx|1|root|root|9|2026-03-23 12:56|/usr/local/man|share/man
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/local/sbin|
+drwxr-xr-x|7|root|root|4096|2026-03-23 12:58|/usr/local/share|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/local/src|
+drwxr-xr-x|2|root|root|20480|install|/usr/sbin|
+-rwxr-xr-x|1|root|root|2165576|2024-03-31 02:34|/usr/sbin/ModemManager|
+-rwxr-xr-x|1|root|root|39680|2026-09-18 17:52|/usr/sbin/aa-load|
+-rwxr-xr-x|1|root|root|3225|2026-09-18 17:52|/usr/sbin/aa-remove-unknown|
+-rwxr-xr-x|1|root|root|40000|2026-09-18 17:52|/usr/sbin/aa-status|
+-rwxr-xr-x|1|root|root|137|2024-04-12 03:59|/usr/sbin/aa-teardown|
+-rwxr-xr-x|1|root|root|14904|2024-04-08 14:45|/usr/sbin/accessdb|
+-rwxr-xr-x|1|root|root|1053|2024-03-31 08:47|/usr/sbin/add-shell|
+-rwxr-xr-x|1|root|root|3075|2026-11-06 04:52|/usr/sbin/addgnupghome|
+lrwxrwxrwx|1|root|root|7|2023-07-05 17:42|/usr/sbin/addgroup|adduser
+-rwxr-xr-x|1|root|root|55191|2023-07-05 17:42|/usr/sbin/adduser|
+-rwxr-xr-x|1|root|root|60992|2026-11-23 19:53|/usr/sbin/agetty|
+-rwxr-xr-x|1|root|root|1629848|2026-09-18 17:52|/usr/sbin/apparmor_parser|
+lrwxrwxrwx|1|root|root|9|2026-09-18 17:52|/usr/sbin/apparmor_status|aa-status
+-rwxr-xr-x|1|root|root|2217|2026-11-06 04:52|/usr/sbin/applygnupgdefaults|
+-rwxr-xr-x|1|root|root|36862|2024-04-16 05:52|/usr/sbin/argdist-bpfcc|
+-rwxr-xr-x|1|root|root|26960|2026-04-15 06:53|/usr/sbin/arpd|
+lrwxrwxrwx|1|root|root|27|2024-04-08 15:59|/usr/sbin/arptables|/etc/alternatives/arptables
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/arptables-nft|xtables-nft-multi
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/arptables-nft-restore|xtables-nft-multi
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/arptables-nft-save|xtables-nft-multi
+lrwxrwxrwx|1|root|root|35|2024-04-08 15:59|/usr/sbin/arptables-restore|/etc/alternatives/arptables-restore
+lrwxrwxrwx|1|root|root|32|2024-04-08 15:59|/usr/sbin/arptables-save|/etc/alternatives/arptables-save
+-rwxr-xr-x|1|root|root|35144|2024-04-28 23:44|/usr/sbin/badblocks|
+-rwxr-xr-x|1|root|root|2380|2024-04-16 05:52|/usr/sbin/bashreadline-bpfcc|
+-rwxr-xr-x|1|root|root|698|2024-03-07 22:14|/usr/sbin/bashreadline.bt|
+-rwxr-xr-x|1|root|root|14648|2024-04-08 15:54|/usr/sbin/bcache-super-show|
+-rwxr-xr-x|1|root|root|16346|2024-04-16 05:52|/usr/sbin/bindsnoop-bpfcc|
+-rwxr-xr-x|1|root|root|11365|2024-04-16 05:52|/usr/sbin/biolatency-bpfcc|
+-rwxr-xr-x|1|root|root|664|2024-03-07 22:14|/usr/sbin/biolatency-kp.bt|
+-rwxr-xr-x|1|root|root|681|2024-03-07 22:14|/usr/sbin/biolatency.bt|
+-rwxr-xr-x|1|root|root|10248|2024-04-16 05:52|/usr/sbin/biolatpcts-bpfcc|
+-rwxr-xr-x|1|root|root|3957|2024-04-16 05:52|/usr/sbin/biopattern-bpfcc|
+-rwxr-xr-x|1|root|root|27856|2026-07-02 16:58|/usr/sbin/biosdecode|
+-rwxr-xr-x|1|root|root|10833|2024-04-16 05:52|/usr/sbin/biosnoop-bpfcc|
+-rwxr-xr-x|1|root|root|1148|2024-03-07 22:14|/usr/sbin/biosnoop.bt|
+-rwxr-xr-x|1|root|root|915|2024-03-07 22:14|/usr/sbin/biostacks.bt|
+-rwxr-xr-x|1|root|root|9567|2024-04-16 05:52|/usr/sbin/biotop-bpfcc|
+-rwxr-xr-x|1|root|root|1166|2024-04-16 05:52|/usr/sbin/bitesize-bpfcc|
+-rwxr-xr-x|1|root|root|567|2024-03-07 22:14|/usr/sbin/bitesize.bt|
+-rwxr-xr-x|1|root|root|16351|2024-11-27 19:06|/usr/sbin/blkdeactivate|
+-rwxr-xr-x|1|root|root|22912|2026-11-23 19:53|/usr/sbin/blkdiscard|
+-rwxr-xr-x|1|root|root|55720|2026-11-23 19:53|/usr/sbin/blkid|
+-rwxr-xr-x|1|root|root|35200|2026-11-23 19:53|/usr/sbin/blkzone|
+-rwxr-xr-x|1|root|root|35200|2026-11-23 19:53|/usr/sbin/blockdev|
+-rwxr-xr-x|1|root|root|2601|2024-04-16 05:52|/usr/sbin/bpflist-bpfcc|
+-rwxr-xr-x|1|root|root|1622|2026-12-07 13:56|/usr/sbin/bpftool|
+-rwxr-xr-x|1|root|root|111096|2026-04-15 06:53|/usr/sbin/bridge|
+-rwxr-xr-x|1|root|root|6627|2024-04-16 05:52|/usr/sbin/btrfsdist-bpfcc|
+-rwxr-xr-x|1|root|root|9985|2024-04-16 05:52|/usr/sbin/btrfsslower-bpfcc|
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/cache_check|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/cache_dump|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/cache_metadata_size|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/cache_repair|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/cache_restore|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/cache_writeback|pdata_tools
+-rwxr-xr-x|1|root|root|6531|2024-04-16 05:52|/usr/sbin/cachestat-bpfcc|
+-rwxr-xr-x|1|root|root|9367|2024-04-16 05:52|/usr/sbin/cachetop-bpfcc|
+-rwxr-xr-x|1|root|root|8477|2024-04-16 05:52|/usr/sbin/capable-bpfcc|
+-rwxr-xr-x|1|root|root|1926|2024-03-07 22:14|/usr/sbin/capable.bt|
+-rwxr-xr-x|1|root|root|58456|2026-04-09 15:04|/usr/sbin/capsh|
+-rwxr-xr-x|1|root|root|97008|2026-11-23 19:53|/usr/sbin/cfdisk|
+-rwxr-xr-x|1|root|root|170480|2024-03-31 05:38|/usr/sbin/cgdisk|
+-rwxr-xr-x|1|root|root|31104|2026-11-23 19:53|/usr/sbin/chcpu|
+-rwxr-xr-x|1|root|root|59576|2026-12-16 18:32|/usr/sbin/chgpasswd|
+-rwxr-xr-x|1|root|root|35200|2026-11-23 19:53|/usr/sbin/chmem|
+-rwxr-xr-x|1|root|root|55480|2026-12-16 18:32|/usr/sbin/chpasswd|
+-rwxr-xr-x|1|root|root|39432|2026-08-25 15:09|/usr/sbin/chroot|
+-rwxr-xr-x|1|root|root|53|2024-04-16 05:52|/usr/sbin/cobjnew-bpfcc|
+-rwxr-xr-x|1|root|root|11369|2024-04-16 05:52|/usr/sbin/compactsnoop-bpfcc|
+lrwxrwxrwx|1|root|root|4|2026-12-16 18:32|/usr/sbin/cpgr|cppw
+-rwxr-xr-x|1|root|root|49608|2026-12-16 18:32|/usr/sbin/cppw|
+-rwxr-xr-x|1|root|root|7013|2024-04-16 05:52|/usr/sbin/cpudist-bpfcc|
+-rwxr-xr-x|1|root|root|14938|2024-04-16 05:52|/usr/sbin/cpuunclaimed-bpfcc|
+-rwxr-xr-x|1|root|root|497|2024-03-07 22:14|/usr/sbin/cpuwalk.bt|
+-rwxr-xr-x|1|root|root|8607|2024-04-16 05:52|/usr/sbin/criticalstat-bpfcc|
+-rwxr-xr-x|1|root|root|60080|2024-03-31 00:06|/usr/sbin/cron|
+-rwxr-xr-x|1|root|root|1544|2024-06-05 13:46|/usr/sbin/cryptdisks_start|
+-rwxr-xr-x|1|root|root|844|2024-06-05 13:46|/usr/sbin/cryptdisks_stop|
+-rwxr-xr-x|1|root|root|231320|2024-11-14 03:44|/usr/sbin/cryptsetup|
+-rwxr-xr-x|1|root|root|14720|2026-11-23 19:53|/usr/sbin/ctrlaltdel|
+-rwxr-xr-x|1|root|root|7391|2024-04-16 05:52|/usr/sbin/dbslower-bpfcc|
+-rwxr-xr-x|1|root|root|3790|2024-04-16 05:52|/usr/sbin/dbstat-bpfcc|
+-rwxr-xr-x|1|root|root|82448|2026-04-15 06:53|/usr/sbin/dcb|
+-rwxr-xr-x|1|root|root|4126|2024-04-16 05:52|/usr/sbin/dcsnoop-bpfcc|
+-rwxr-xr-x|1|root|root|1261|2024-03-07 22:14|/usr/sbin/dcsnoop.bt|
+-rwxr-xr-x|1|root|root|3859|2024-04-16 05:52|/usr/sbin/dcstat-bpfcc|
+-rwxr-xr-x|1|root|root|20943|2024-04-16 05:52|/usr/sbin/deadlock-bpfcc|
+-rwxr-xr-x|1|root|root|231288|2024-04-28 23:44|/usr/sbin/debugfs|
+lrwxrwxrwx|1|root|root|7|2023-07-05 17:42|/usr/sbin/delgroup|deluser
+-rwxr-xr-x|1|root|root|18977|2023-07-05 17:42|/usr/sbin/deluser|
+lrwxrwxrwx|1|root|root|11|2026-04-30 12:32|/usr/sbin/depmod|../bin/kmod
+-rwxr-xr-x|1|root|root|154480|2026-04-15 06:53|/usr/sbin/devlink|
+-rwxr-xr-x|1|root|root|404888|2025-11-13 17:47|/usr/sbin/dhcpcd|
+-rwxr-xr-x|1|root|root|8568|2024-04-16 05:52|/usr/sbin/dirtop-bpfcc|
+-rwxr-xr-x|1|root|root|51592|2024-11-27 19:06|/usr/sbin/dmeventd|
+-rwxr-xr-x|1|root|root|138496|2026-07-02 16:58|/usr/sbin/dmidecode|
+-rwxr-xr-x|1|root|root|175160|2024-11-27 19:06|/usr/sbin/dmsetup|
+lrwxrwxrwx|1|root|root|7|2024-11-27 19:06|/usr/sbin/dmstats|dmsetup
+lrwxrwxrwx|1|root|root|8|2024-03-31 08:49|/usr/sbin/dosfsck|fsck.fat
+lrwxrwxrwx|1|root|root|8|2024-03-31 08:49|/usr/sbin/dosfslabel|fatlabel
+-rwxr-xr-x|1|root|root|4356|2024-04-12 12:40|/usr/sbin/dpkg-preconfigure|
+-rwxr-xr-x|1|root|root|4536|2024-04-12 12:40|/usr/sbin/dpkg-reconfigure|
+-rwxr-xr-x|1|root|root|6889|2024-04-16 05:52|/usr/sbin/drsnoop-bpfcc|
+-rwxr-xr-x|1|root|root|35136|2024-04-28 23:44|/usr/sbin/dumpe2fs|
+-rwxr-xr-x|1|root|root|18744|2024-04-28 23:44|/usr/sbin/e2freefrag|
+-rwxr-xr-x|1|root|root|373080|2024-04-28 23:44|/usr/sbin/e2fsck|
+-rwxr-xr-x|1|root|root|43328|2024-04-28 23:44|/usr/sbin/e2image|
+lrwxrwxrwx|1|root|root|7|2024-04-28 23:44|/usr/sbin/e2label|tune2fs
+lrwxrwxrwx|1|root|root|8|2024-04-28 23:44|/usr/sbin/e2mmpstatus|dumpe2fs
+-rwxr-xr-x|1|root|root|7294|2024-04-28 23:44|/usr/sbin/e2scrub|
+-rwxr-xr-x|1|root|root|5394|2024-04-28 23:44|/usr/sbin/e2scrub_all|
+-rwxr-xr-x|1|root|root|22840|2024-04-28 23:44|/usr/sbin/e2undo|
+-rwxr-xr-x|1|root|root|31104|2024-04-28 23:44|/usr/sbin/e4crypt|
+-rwxr-xr-x|1|root|root|35128|2024-04-28 23:44|/usr/sbin/e4defrag|
+lrwxrwxrwx|1|root|root|26|2024-04-08 15:59|/usr/sbin/ebtables|/etc/alternatives/ebtables
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/ebtables-nft|xtables-nft-multi
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/ebtables-nft-restore|xtables-nft-multi
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/ebtables-nft-save|xtables-nft-multi
+lrwxrwxrwx|1|root|root|34|2024-04-08 15:59|/usr/sbin/ebtables-restore|/etc/alternatives/ebtables-restore
+lrwxrwxrwx|1|root|root|31|2024-04-08 15:59|/usr/sbin/ebtables-save|/etc/alternatives/ebtables-save
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/ebtables-translate|xtables-nft-multi
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/era_check|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/era_dump|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/era_invalidate|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/era_restore|pdata_tools
+-rwxr-xr-x|1|root|root|667320|2024-04-08 15:57|/usr/sbin/ethtool|
+-rwxr-xr-x|1|root|root|10059|2024-04-16 05:52|/usr/sbin/execsnoop-bpfcc|
+-rwxr-xr-x|1|root|root|928|2024-03-07 22:14|/usr/sbin/execsnoop.bt|
+-rwxr-xr-x|1|root|root|9646|2024-04-16 05:52|/usr/sbin/exitsnoop-bpfcc|
+-rwxr-xr-x|1|root|root|6683|2024-04-16 05:52|/usr/sbin/ext4dist-bpfcc|
+-rwxr-xr-x|1|root|root|9948|2024-04-16 05:52|/usr/sbin/ext4slower-bpfcc|
+-rwxr-xr-x|1|root|root|22848|2026-08-26 19:28|/usr/sbin/faillock|
+-rwxr-xr-x|1|root|root|39304|2024-03-31 08:49|/usr/sbin/fatlabel|
+-rwxr-xr-x|1|root|root|117168|2026-11-23 19:53|/usr/sbin/fdisk|
+-rwxr-xr-x|1|root|root|18760|2024-04-28 23:44|/usr/sbin/filefrag|
+-rwxr-xr-x|1|root|root|5776|2024-04-16 05:52|/usr/sbin/filegone-bpfcc|
+-rwxr-xr-x|1|root|root|6528|2024-04-16 05:52|/usr/sbin/filelife-bpfcc|
+-rwxr-xr-x|1|root|root|7372|2024-04-16 05:52|/usr/sbin/fileslower-bpfcc|
+-rwxr-xr-x|1|root|root|6499|2024-04-16 05:52|/usr/sbin/filetop-bpfcc|
+-rwxr-xr-x|1|root|root|14720|2026-11-23 19:53|/usr/sbin/findfs|
+-rwxr-xr-x|1|root|root|59880|2024-03-31 05:38|/usr/sbin/fixparts|
+-rwxr-xr-x|1|root|root|24580|2024-11-27 19:06|/usr/sbin/fsadm|
+-rwxr-xr-x|1|root|root|43440|2026-11-23 19:53|/usr/sbin/fsck|
+-rwxr-xr-x|1|root|root|1185|2024-03-31 08:43|/usr/sbin/fsck.btrfs|
+-rwxr-xr-x|1|root|root|31168|2026-11-23 19:53|/usr/sbin/fsck.cramfs|
+lrwxrwxrwx|1|root|root|6|2024-04-28 23:44|/usr/sbin/fsck.ext2|e2fsck
+lrwxrwxrwx|1|root|root|6|2024-04-28 23:44|/usr/sbin/fsck.ext3|e2fsck
+lrwxrwxrwx|1|root|root|6|2024-04-28 23:44|/usr/sbin/fsck.ext4|e2fsck
+-rwxr-xr-x|1|root|root|80264|2024-03-31 08:49|/usr/sbin/fsck.fat|
+-rwxr-xr-x|1|root|root|55712|2026-11-23 19:53|/usr/sbin/fsck.minix|
+lrwxrwxrwx|1|root|root|8|2024-03-31 08:49|/usr/sbin/fsck.msdos|fsck.fat
+lrwxrwxrwx|1|root|root|8|2024-03-31 08:49|/usr/sbin/fsck.vfat|fsck.fat
+-rwxr-xr-x|1|root|root|2566|2024-10-17 07:36|/usr/sbin/fsck.xfs|
+-rwxr-xr-x|1|root|root|14720|2026-11-23 19:53|/usr/sbin/fsfreeze|
+-rwxr-xr-x|1|root|root|14648|2024-04-08 16:20|/usr/sbin/fstab-decode|
+-rwxr-xr-x|1|root|root|43392|2026-11-23 19:53|/usr/sbin/fstrim|
+-rwxr-xr-x|1|root|root|12981|2024-04-16 05:52|/usr/sbin/funccount-bpfcc|
+-rwxr-xr-x|1|root|root|5590|2024-04-16 05:52|/usr/sbin/funcinterval-bpfcc|
+-rwxr-xr-x|1|root|root|11549|2024-04-16 05:52|/usr/sbin/funclatency-bpfcc|
+-rwxr-xr-x|1|root|root|10630|2024-04-16 05:52|/usr/sbin/funcslower-bpfcc|
+-rwxr-xr-x|1|root|root|203248|2024-03-31 05:38|/usr/sbin/gdisk|
+-rwxr-xr-x|1|root|root|123472|2026-04-15 06:53|/usr/sbin/genl|
+-rwxr-xr-x|1|root|root|14648|2026-04-09 15:04|/usr/sbin/getcap|
+-rwxr-xr-x|1|root|root|3914|2024-04-16 05:52|/usr/sbin/gethostlatency-bpfcc|
+-rwxr-xr-x|1|root|root|1222|2024-03-07 22:14|/usr/sbin/gethostlatency.bt|
+-rwxr-xr-x|1|root|root|14648|2026-04-09 15:04|/usr/sbin/getpcaps|
+lrwxrwxrwx|1|root|root|6|2026-11-23 19:53|/usr/sbin/getty|agetty
+-rwxr-xr-x|1|root|root|72504|2026-12-16 18:32|/usr/sbin/groupadd|
+-rwxr-xr-x|1|root|root|64312|2026-12-16 18:32|/usr/sbin/groupdel|
+-rwxr-xr-x|1|root|root|59712|2026-12-16 18:32|/usr/sbin/groupmems|
+-rwxr-xr-x|1|root|root|72504|2026-12-16 18:32|/usr/sbin/groupmod|
+-rwxr-xr-x|1|root|root|59576|2026-12-16 18:32|/usr/sbin/grpck|
+-rwxr-xr-x|1|root|root|51352|2026-12-16 18:32|/usr/sbin/grpconv|
+-rwxr-xr-x|1|root|root|51352|2026-12-16 18:32|/usr/sbin/grpunconv|
+lrwxrwxrwx|1|root|root|35|2025-03-17 13:20|/usr/sbin/grub-bios-setup|../lib/grub/i386-pc/grub-bios-setup
+-rwxr-xr-x|1|root|root|1225824|2025-03-17 13:20|/usr/sbin/grub-install|
+-rwxr-xr-x|1|root|root|969128|2025-03-17 13:20|/usr/sbin/grub-macbless|
+-rwxr-xr-x|1|root|root|8840|2025-03-17 13:20|/usr/sbin/grub-mkconfig|
+-rwxr-xr-x|1|root|root|72384|2025-03-17 13:20|/usr/sbin/grub-mkdevicemap|
+-rwxr-xr-x|1|root|root|977576|2025-03-17 13:20|/usr/sbin/grub-probe|
+-rwxr-xr-x|1|root|root|4841|2025-03-17 13:20|/usr/sbin/grub-reboot|
+-rwxr-xr-x|1|root|root|3556|2025-03-17 13:20|/usr/sbin/grub-set-default|
+lrwxrwxrwx|1|root|root|16|2026-10-15 15:58|/usr/sbin/halt|../bin/systemctl
+-rwxr-xr-x|1|root|root|7019|2024-04-16 05:52|/usr/sbin/hardirqs-bpfcc|
+-rwxr-xr-x|1|root|root|142776|2024-04-08 15:58|/usr/sbin/hdparm|
+-rwxr-xr-x|1|root|root|35296|2026-12-21 15:51|/usr/sbin/iconvconfig|
+lrwxrwxrwx|1|root|root|22|2026-10-15 15:58|/usr/sbin/init|../lib/systemd/systemd
+-rwxr-xr-x|1|root|root|16445|2024-04-16 05:52|/usr/sbin/inject-bpfcc|
+lrwxrwxrwx|1|root|root|11|2026-04-30 12:32|/usr/sbin/insmod|../bin/kmod
+-rwxr-xr-x|1|root|root|4551|2022-10-06 18:03|/usr/sbin/install-sgmlcatalog|
+-rwxr-xr-x|1|root|root|2659|2024-03-31 08:47|/usr/sbin/installkernel|
+-rwxr-xr-x|1|root|root|68672|2024-11-14 03:44|/usr/sbin/integritysetup|
+-rwxr-xr-x|1|root|root|16517|2023-12-06 07:46|/usr/sbin/invoke-rc.d|
+lrwxrwxrwx|1|root|root|7|2026-04-15 06:53|/usr/sbin/ip|/bin/ip
+lrwxrwxrwx|1|root|root|27|2024-04-08 15:59|/usr/sbin/ip6tables|/etc/alternatives/ip6tables
+lrwxrwxrwx|1|root|root|14|2024-04-08 15:59|/usr/sbin/ip6tables-apply|iptables-apply
+lrwxrwxrwx|1|root|root|20|2024-04-08 15:59|/usr/sbin/ip6tables-legacy|xtables-legacy-multi
+lrwxrwxrwx|1|root|root|20|2024-04-08 15:59|/usr/sbin/ip6tables-legacy-restore|xtables-legacy-multi
+lrwxrwxrwx|1|root|root|20|2024-04-08 15:59|/usr/sbin/ip6tables-legacy-save|xtables-legacy-multi
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/ip6tables-nft|xtables-nft-multi
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/ip6tables-nft-restore|xtables-nft-multi
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/ip6tables-nft-save|xtables-nft-multi
+lrwxrwxrwx|1|root|root|35|2024-04-08 15:59|/usr/sbin/ip6tables-restore|/etc/alternatives/ip6tables-restore
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/ip6tables-restore-translate|xtables-nft-multi
+lrwxrwxrwx|1|root|root|32|2024-04-08 15:59|/usr/sbin/ip6tables-save|/etc/alternatives/ip6tables-save
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/ip6tables-translate|xtables-nft-multi
+lrwxrwxrwx|1|root|root|26|2024-04-08 15:59|/usr/sbin/iptables|/etc/alternatives/iptables
+-rwxr-xr-x|1|root|root|7052|2023-08-12 22:33|/usr/sbin/iptables-apply|
+lrwxrwxrwx|1|root|root|20|2024-04-08 15:59|/usr/sbin/iptables-legacy|xtables-legacy-multi
+lrwxrwxrwx|1|root|root|20|2024-04-08 15:59|/usr/sbin/iptables-legacy-restore|xtables-legacy-multi
+lrwxrwxrwx|1|root|root|20|2024-04-08 15:59|/usr/sbin/iptables-legacy-save|xtables-legacy-multi
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/iptables-nft|xtables-nft-multi
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/iptables-nft-restore|xtables-nft-multi
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/iptables-nft-save|xtables-nft-multi
+lrwxrwxrwx|1|root|root|34|2024-04-08 15:59|/usr/sbin/iptables-restore|/etc/alternatives/iptables-restore
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/iptables-restore-translate|xtables-nft-multi
+lrwxrwxrwx|1|root|root|31|2024-04-08 15:59|/usr/sbin/iptables-save|/etc/alternatives/iptables-save
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/iptables-translate|xtables-nft-multi
+-rwxr-xr-x|1|root|root|18744|2026-12-04 15:16|/usr/sbin/iscsi-iname|
+-rwxr-xr-x|1|root|root|5293|2026-12-04 15:16|/usr/sbin/iscsi_discovery|
+-rwxr-xr-x|1|root|root|379320|2026-12-04 15:16|/usr/sbin/iscsiadm|
+-rwxr-xr-x|1|root|root|293432|2026-12-04 15:16|/usr/sbin/iscsid|
+-rwxr-xr-x|1|root|root|281080|2026-12-04 15:16|/usr/sbin/iscsistart|
+-rwxr-xr-x|1|root|root|14720|2026-11-23 19:53|/usr/sbin/isosize|
+-rwxr-xr-x|1|root|root|55|2024-04-16 05:52|/usr/sbin/javacalls-bpfcc|
+-rwxr-xr-x|1|root|root|54|2024-04-16 05:52|/usr/sbin/javaflow-bpfcc|
+-rwxr-xr-x|1|root|root|52|2024-04-16 05:52|/usr/sbin/javagc-bpfcc|
+-rwxr-xr-x|1|root|root|56|2024-04-16 05:52|/usr/sbin/javaobjnew-bpfcc|
+-rwxr-xr-x|1|root|root|54|2024-04-16 05:52|/usr/sbin/javastat-bpfcc|
+-rwxr-xr-x|1|root|root|57|2024-04-16 05:52|/usr/sbin/javathreads-bpfcc|
+-rwxr-xr-x|1|root|root|18752|2024-03-31 09:02|/usr/sbin/kbdrate|
+-rwxr-xr-x|1|root|root|26856|2024-04-08 16:20|/usr/sbin/killall5|
+-rwxr-xr-x|1|root|root|4554|2024-04-16 05:52|/usr/sbin/killsnoop-bpfcc|
+-rwxr-xr-x|1|root|root|873|2024-03-07 22:14|/usr/sbin/killsnoop.bt|
+-rwxr-xr-x|1|root|root|13356|2024-04-16 05:52|/usr/sbin/klockstat-bpfcc|
+-rwxr-xr-x|1|root|root|43176|2026-06-04 10:26|/usr/sbin/kpartx|
+-rwxr-xr-x|1|root|root|11461|2024-04-16 05:52|/usr/sbin/kvmexit-bpfcc|
+-rwxr-xr-x|1|root|root|27008|2026-11-23 19:53|/usr/sbin/ldattach|
+-rwxr-xr-x|1|root|root|387|2026-12-21 15:51|/usr/sbin/ldconfig|
+-rwxr-xr-x|1|root|root|1051280|2026-12-21 15:51|/usr/sbin/ldconfig.real|
+-rwxr-xr-x|1|root|root|4584|2024-04-16 05:52|/usr/sbin/llcstat-bpfcc|
+-rwxr-xr-x|1|root|root|1127|2024-03-07 22:14|/usr/sbin/loads.bt|
+-rwxr-xr-x|1|root|root|4316|2024-08-08 13:37|/usr/sbin/locale-gen|
+-rwxr-xr-x|1|root|root|96504|2024-04-08 16:11|/usr/sbin/logrotate|
+-rwxr-xr-x|1|root|root|14496|2024-04-28 23:44|/usr/sbin/logsave|
+-rwxr-xr-x|1|root|root|76304|2026-11-23 19:53|/usr/sbin/losetup|
+lrwxrwxrwx|1|root|root|11|2026-04-30 12:32|/usr/sbin/lsmod|../bin/kmod
+-rwxr-xr-x|1|root|root|3401|2024-06-05 13:46|/usr/sbin/luksformat|
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvchange|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvconvert|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvcreate|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvdisplay|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvextend|lvm
+-rwxr-xr-x|1|root|root|3156712|2024-11-27 19:06|/usr/sbin/lvm|
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvmconfig|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvmdiskscan|lvm
+-rwxr-xr-x|1|root|root|10364|2024-11-27 19:06|/usr/sbin/lvmdump|
+-rwxr-xr-x|1|root|root|241632|2024-11-27 19:06|/usr/sbin/lvmpolld|
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvmsadc|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvmsar|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvreduce|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvremove|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvrename|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvresize|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvs|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/lvscan|lvm
+-rwxr-xr-x|1|root|root|589|2024-05-07 23:33|/usr/sbin/lxc|
+-rwxr-xr-x|1|root|root|589|2024-05-07 23:33|/usr/sbin/lxd|
+-rwxr-xr-x|1|root|root|22912|2024-04-08 15:54|/usr/sbin/make-bcache|
+-rwxr-xr-x|1|root|root|637144|2024-07-29 08:06|/usr/sbin/mdadm|
+-rwxr-xr-x|1|root|root|2295|2024-04-16 05:52|/usr/sbin/mdflush-bpfcc|
+-rwxr-xr-x|1|root|root|775|2024-03-07 22:14|/usr/sbin/mdflush.bt|
+-rwxr-xr-x|1|root|root|265016|2024-07-29 08:06|/usr/sbin/mdmon|
+-rwxr-xr-x|1|root|root|21298|2024-04-16 05:52|/usr/sbin/memleak-bpfcc|
+lrwxrwxrwx|1|root|root|8|2024-03-31 08:49|/usr/sbin/mkdosfs|mkfs.fat
+-rwxr-xr-x|1|root|root|133752|2024-04-28 23:44|/usr/sbin/mke2fs|
+-rwxr-xr-x|1|root|root|14720|2026-11-23 19:53|/usr/sbin/mkfs|
+-rwxr-xr-x|1|root|root|22912|2026-11-23 19:53|/usr/sbin/mkfs.bfs|
+-rwxr-xr-x|1|root|root|573752|2024-03-31 08:43|/usr/sbin/mkfs.btrfs|
+-rwxr-xr-x|1|root|root|35144|2026-11-23 19:53|/usr/sbin/mkfs.cramfs|
+lrwxrwxrwx|1|root|root|6|2024-04-28 23:44|/usr/sbin/mkfs.ext2|mke2fs
+lrwxrwxrwx|1|root|root|6|2024-04-28 23:44|/usr/sbin/mkfs.ext3|mke2fs
+lrwxrwxrwx|1|root|root|6|2024-04-28 23:44|/usr/sbin/mkfs.ext4|mke2fs
+-rwxr-xr-x|1|root|root|52048|2024-03-31 08:49|/usr/sbin/mkfs.fat|
+-rwxr-xr-x|1|root|root|43408|2026-11-23 19:53|/usr/sbin/mkfs.minix|
+lrwxrwxrwx|1|root|root|8|2024-03-31 08:49|/usr/sbin/mkfs.msdos|mkfs.fat
+lrwxrwxrwx|1|root|root|6|2026-07-11 15:55|/usr/sbin/mkfs.ntfs|mkntfs
+lrwxrwxrwx|1|root|root|8|2024-03-31 08:49|/usr/sbin/mkfs.vfat|mkfs.fat
+-rwxr-xr-x|1|root|root|449528|2024-10-17 07:36|/usr/sbin/mkfs.xfs|
+-rwxr-xr-x|1|root|root|22872|2026-08-26 19:28|/usr/sbin/mkhomedir_helper|
+-rwxr-xr-x|1|root|root|15762|2026-02-04 17:01|/usr/sbin/mkinitramfs|
+-rwxr-xr-x|1|root|root|14648|2024-04-28 23:44|/usr/sbin/mklost+found|
+-rwxr-xr-x|1|root|root|67976|2026-07-11 15:55|/usr/sbin/mkntfs|
+-rwxr-xr-x|1|root|root|51592|2026-11-23 19:53|/usr/sbin/mkswap|
+lrwxrwxrwx|1|root|root|11|2026-04-30 12:32|/usr/sbin/modinfo|../bin/kmod
+lrwxrwxrwx|1|root|root|11|2026-04-30 12:32|/usr/sbin/modprobe|../bin/kmod
+lrwxrwxrwx|1|root|root|11|2024-04-08 15:57|/usr/sbin/mount.fuse|mount.fuse3
+-rwxr-xr-x|1|root|root|18736|2024-04-08 15:57|/usr/sbin/mount.fuse3|
+lrwxrwxrwx|1|root|root|15|2026-07-11 15:55|/usr/sbin/mount.lowntfs-3g|/bin/lowntfs-3g
+lrwxrwxrwx|1|root|root|13|2026-07-11 15:55|/usr/sbin/mount.ntfs|mount.ntfs-3g
+lrwxrwxrwx|1|root|root|12|2026-07-11 15:55|/usr/sbin/mount.ntfs-3g|/bin/ntfs-3g
+-rwxr-xr-x|1|root|root|14968|2024-04-16 05:52|/usr/sbin/mountsnoop-bpfcc|
+-rwxr-xr-x|1|root|root|31960|2026-06-04 10:26|/usr/sbin/mpathpersist|
+-rwxr-xr-x|1|root|root|35128|2026-06-04 10:26|/usr/sbin/multipath|
+-rwxr-xr-x|1|root|root|18744|2026-06-04 10:26|/usr/sbin/multipathc|
+-rwxr-xr-x|1|root|root|145880|2026-06-04 10:26|/usr/sbin/multipathd|
+-rwxr-xr-x|1|root|root|3125|2024-04-16 05:52|/usr/sbin/mysqld_qslower-bpfcc|
+-rwxr-xr-x|1|root|root|1035|2024-03-07 22:14|/usr/sbin/naptime.bt|
+-rwxr-xr-x|1|root|root|41172|2026-11-16 17:08|/usr/sbin/needrestart|
+lrwxrwxrwx|1|root|root|31|2026-08-31 12:19|/usr/sbin/netplan|../share/netplan/netplan.script
+-rwxr-xr-x|1|root|root|5725|2024-04-16 05:52|/usr/sbin/netqtop-bpfcc|
+-rwxr-xr-x|1|root|root|88888|2026-12-16 18:32|/usr/sbin/newusers|
+-rwxr-xr-x|1|root|root|18736|2024-04-08 15:59|/usr/sbin/nfnl_osf|
+-rwxr-xr-x|1|root|root|5068|2024-04-16 05:52|/usr/sbin/nfsdist-bpfcc|
+-rwxr-xr-x|1|root|root|13939|2024-04-16 05:52|/usr/sbin/nfsslower-bpfcc|
+-rwxr-xr-x|1|root|root|26856|2026-12-01 20:58|/usr/sbin/nft|
+-rwxr-xr-x|1|root|root|52|2024-04-16 05:52|/usr/sbin/nodegc-bpfcc|
+-rwxr-xr-x|1|root|root|54|2024-04-16 05:52|/usr/sbin/nodestat-bpfcc|
+-rwxr-xr-x|1|root|root|14640|2026-12-16 18:32|/usr/sbin/nologin|
+-rwxr-xr-x|1|root|root|51592|2026-07-11 15:55|/usr/sbin/ntfsclone|
+-rwxr-xr-x|1|root|root|31104|2026-07-11 15:55|/usr/sbin/ntfscp|
+-rwxr-xr-x|1|root|root|22912|2026-07-11 15:55|/usr/sbin/ntfslabel|
+-rwxr-xr-x|1|root|root|63888|2026-07-11 15:55|/usr/sbin/ntfsresize|
+-rwxr-xr-x|1|root|root|51592|2026-07-11 15:55|/usr/sbin/ntfsundelete|
+-rwxr-xr-x|1|root|root|13779|2024-04-16 05:52|/usr/sbin/offcputime-bpfcc|
+-rwxr-xr-x|1|root|root|15676|2024-04-16 05:52|/usr/sbin/offwaketime-bpfcc|
+-rwxr-xr-x|1|root|root|3788|2025-06-04 14:29|/usr/sbin/on_ac_power|
+-rwxr-xr-x|1|root|root|2084|2024-04-16 05:52|/usr/sbin/oomkill-bpfcc|
+-rwxr-xr-x|1|root|root|1198|2024-03-07 22:14|/usr/sbin/oomkill.bt|
+-rwxr-xr-x|1|root|root|14581|2024-04-16 05:52|/usr/sbin/opensnoop-bpfcc|
+-rwxr-xr-x|1|root|root|953|2024-03-07 22:14|/usr/sbin/opensnoop.bt|
+-rwxr-xr-x|1|root|root|2510|2024-07-03 16:00|/usr/sbin/overlayroot-chroot|
+-rwxr-xr-x|1|root|root|14792|2026-07-02 16:58|/usr/sbin/ownership|
+-rwxr-xr-x|1|root|root|21465|2025-03-05 14:39|/usr/sbin/pam-auth-update|
+-rwxr-sr-x|1|root|shadow|26944|2026-08-26 19:28|/usr/sbin/pam_extrausers_chkpwd|
+-rwxr-xr-x|1|root|root|35136|2026-08-26 19:28|/usr/sbin/pam_extrausers_update|
+-rwxr-xr-x|1|root|root|2890|2025-03-05 14:39|/usr/sbin/pam_getenv|
+-rwxr-xr-x|1|root|root|467|2026-08-26 19:28|/usr/sbin/pam_namespace_helper|
+-rwxr-xr-x|1|root|root|14656|2026-08-26 19:28|/usr/sbin/pam_timestamp_check|
+-rwxr-xr-x|1|root|root|96664|2026-12-04 13:37|/usr/sbin/parted|
+-rwxr-xr-x|1|root|root|14720|2026-12-04 13:37|/usr/sbin/partprobe|
+-rwxr-xr-x|1|root|root|1430568|2024-07-01 18:48|/usr/sbin/pdata_tools|
+-rwxr-xr-x|1|root|root|55|2024-04-16 05:52|/usr/sbin/perlcalls-bpfcc|
+-rwxr-xr-x|1|root|root|54|2024-04-16 05:52|/usr/sbin/perlflow-bpfcc|
+-rwxr-xr-x|1|root|root|54|2024-04-16 05:52|/usr/sbin/perlstat-bpfcc|
+-rwxr-xr-x|1|root|root|54|2024-04-16 05:52|/usr/sbin/phpcalls-bpfcc|
+-rwxr-xr-x|1|root|root|53|2024-04-16 05:52|/usr/sbin/phpflow-bpfcc|
+-rwxr-xr-x|1|root|root|53|2024-04-16 05:52|/usr/sbin/phpstat-bpfcc|
+-rwxr-xr-x|1|root|root|1111|2024-04-16 05:52|/usr/sbin/pidpersec-bpfcc|
+-rwxr-xr-x|1|root|root|628|2024-03-07 22:14|/usr/sbin/pidpersec.bt|
+-rwxr-xr-x|1|root|root|14720|2026-11-23 19:53|/usr/sbin/pivot_root|
+-rwxr-xr-x|1|root|root|150088|2026-06-25 13:09|/usr/sbin/plymouthd|
+lrwxrwxrwx|1|root|root|16|2026-10-15 15:58|/usr/sbin/poweroff|../bin/systemctl
+-rwxr-xr-x|1|root|root|14224|2024-04-16 05:52|/usr/sbin/ppchcalls-bpfcc|
+-rwxr-xr-x|1|root|root|14756|2024-04-16 05:52|/usr/sbin/profile-bpfcc|
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/pvchange|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/pvck|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/pvcreate|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/pvdisplay|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/pvmove|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/pvremove|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/pvresize|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/pvs|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/pvscan|lvm
+-rwxr-xr-x|1|root|root|55448|2026-12-16 18:32|/usr/sbin/pwck|
+-rwxr-xr-x|1|root|root|47256|2026-12-16 18:32|/usr/sbin/pwconv|
+-rwxr-xr-x|1|root|root|22848|2026-08-26 19:28|/usr/sbin/pwhistory_helper|
+-rwxr-xr-x|1|root|root|47256|2026-12-16 18:32|/usr/sbin/pwunconv|
+-rwxr-xr-x|1|root|root|57|2024-04-16 05:52|/usr/sbin/pythoncalls-bpfcc|
+-rwxr-xr-x|1|root|root|56|2024-04-16 05:52|/usr/sbin/pythonflow-bpfcc|
+-rwxr-xr-x|1|root|root|54|2024-04-16 05:52|/usr/sbin/pythongc-bpfcc|
+-rwxr-xr-x|1|root|root|56|2024-04-16 05:52|/usr/sbin/pythonstat-bpfcc|
+-rwxr-xr-x|1|root|root|1061568|2026-11-03 19:28|/usr/sbin/qemu-ga|
+-rwxr-xr-x|1|root|root|5073|2024-04-16 05:52|/usr/sbin/rdmaucma-bpfcc|
+-rwxr-xr-x|1|root|root|6694|2024-04-16 05:52|/usr/sbin/readahead-bpfcc|
+-rwxr-xr-x|1|root|root|22944|2026-11-23 19:53|/usr/sbin/readprofile|
+lrwxrwxrwx|1|root|root|16|2026-10-15 15:58|/usr/sbin/reboot|../bin/systemctl
+-rwxr-xr-x|1|root|root|1111|2024-03-31 08:47|/usr/sbin/remove-shell|
+-rwxr-xr-x|1|root|root|3498|2024-04-16 05:52|/usr/sbin/reset-trace-bpfcc|
+-rwxr-xr-x|1|root|root|71992|2024-04-28 23:44|/usr/sbin/resize2fs|
+lrwxrwxrwx|1|root|root|17|2026-10-15 15:58|/usr/sbin/resolvconf|../bin/resolvectl
+lrwxrwxrwx|1|root|root|11|2026-04-30 12:32|/usr/sbin/rmmod|../bin/kmod
+lrwxrwxrwx|1|root|root|21|2024-04-08 16:20|/usr/sbin/rmt|/etc/alternatives/rmt
+-rwxr-xr-x|1|root|root|56024|2026-12-07 21:13|/usr/sbin/rmt-tar|
+-rwxr-xr-x|1|root|root|790256|2026-12-09 00:56|/usr/sbin/rsyslogd|
+-rwxr-xr-x|1|root|root|28992|2026-04-15 06:53|/usr/sbin/rtacct|
+-rwxr-xr-x|1|root|root|35200|2026-11-23 19:53|/usr/sbin/rtcwake|
+-rwxr-xr-x|1|root|root|119312|2026-04-15 06:53|/usr/sbin/rtmon|
+-rwxr-xr-x|1|root|root|55|2024-04-16 05:52|/usr/sbin/rubycalls-bpfcc|
+-rwxr-xr-x|1|root|root|54|2024-04-16 05:52|/usr/sbin/rubyflow-bpfcc|
+-rwxr-xr-x|1|root|root|52|2024-04-16 05:52|/usr/sbin/rubygc-bpfcc|
+-rwxr-xr-x|1|root|root|56|2024-04-16 05:52|/usr/sbin/rubyobjnew-bpfcc|
+-rwxr-xr-x|1|root|root|54|2024-04-16 05:52|/usr/sbin/rubystat-bpfcc|
+lrwxrwxrwx|1|root|root|16|2026-10-15 15:58|/usr/sbin/runlevel|../bin/systemctl
+-rwxr-xr-x|1|root|root|9526|2024-04-16 05:52|/usr/sbin/runqlat-bpfcc|
+-rwxr-xr-x|1|root|root|788|2024-03-07 22:14|/usr/sbin/runqlat.bt|
+-rwxr-xr-x|1|root|root|8248|2024-04-16 05:52|/usr/sbin/runqlen-bpfcc|
+-rwxr-xr-x|1|root|root|1037|2024-03-07 22:14|/usr/sbin/runqlen.bt|
+-rwxr-xr-x|1|root|root|9225|2024-04-16 05:52|/usr/sbin/runqslower-bpfcc|
+-rwxr-xr-x|1|root|root|55680|2026-11-23 19:53|/usr/sbin/runuser|
+-rwxr-xr-x|1|root|root|9104|2023-12-06 07:50|/usr/sbin/service|
+-rwxr-xr-x|1|root|root|14648|2026-04-09 15:04|/usr/sbin/setcap|
+-rwxr-xr-x|1|root|root|1799|2024-03-07 22:14|/usr/sbin/setuids.bt|
+-rwxr-xr-x|1|root|root|14712|2024-03-31 09:02|/usr/sbin/setvesablank|
+-rwxr-xr-x|1|root|root|14776|2024-03-31 09:02|/usr/sbin/setvtrgb|
+-rwxr-xr-x|1|root|root|108928|2026-11-23 19:53|/usr/sbin/sfdisk|
+-rwxr-xr-x|1|root|root|182768|2024-03-31 05:38|/usr/sbin/sgdisk|
+-rwxr-xr-x|1|root|root|2273|2024-05-07 13:44|/usr/sbin/shadowconfig|
+-rwxr-xr-x|1|root|root|7985|2024-04-16 05:52|/usr/sbin/shmsnoop-bpfcc|
+lrwxrwxrwx|1|root|root|16|2026-10-15 15:58|/usr/sbin/shutdown|../bin/systemctl
+-rwxr-xr-x|1|root|root|6537|2024-04-16 05:52|/usr/sbin/slabratetop-bpfcc|
+-rwxr-xr-x|1|root|root|8255|2024-04-16 05:52|/usr/sbin/sofdsnoop-bpfcc|
+-rwxr-xr-x|1|root|root|5723|2024-04-16 05:52|/usr/sbin/softirqs-bpfcc|
+-rwxr-xr-x|1|root|root|6103|2024-04-16 05:52|/usr/sbin/solisten-bpfcc|
+-rwxr-xr-x|1|root|root|925512|2026-10-08 17:19|/usr/sbin/sshd|
+-rwxr-xr-x|1|root|root|2133|2024-03-07 22:14|/usr/sbin/ssllatency.bt|
+-rwxr-xr-x|1|root|root|14013|2024-04-16 05:52|/usr/sbin/sslsniff-bpfcc|
+-rwxr-xr-x|1|root|root|2041|2024-03-07 22:14|/usr/sbin/sslsnoop.bt|
+-rwxr-xr-x|1|root|root|16655|2024-04-16 05:52|/usr/sbin/stackcount-bpfcc|
+-rwxr-xr-x|1|root|root|48632|2026-11-27 14:35|/usr/sbin/start-stop-daemon|
+-rwxr-xr-x|1|root|root|5041|2024-04-16 05:52|/usr/sbin/statsnoop-bpfcc|
+-rwxr-xr-x|1|root|root|1294|2024-03-07 22:14|/usr/sbin/statsnoop.bt|
+-rwxr-xr-x|1|root|root|279760|2026-12-14 16:38|/usr/sbin/sudo_logsrvd|
+-rwxr-xr-x|1|root|root|134832|2026-12-14 16:38|/usr/sbin/sudo_sendlog|
+-rwxr-xr-x|1|root|root|43392|2026-11-23 19:53|/usr/sbin/sulogin|
+-rwxr-xr-x|1|root|root|600|2024-03-07 22:14|/usr/sbin/swapin.bt|
+-rwxr-xr-x|1|root|root|18816|2026-11-23 19:53|/usr/sbin/swaplabel|
+-rwxr-xr-x|1|root|root|22912|2026-11-23 19:53|/usr/sbin/swapoff|
+-rwxr-xr-x|1|root|root|43392|2026-11-23 19:53|/usr/sbin/swapon|
+-rwxr-xr-x|1|root|root|22912|2026-11-23 19:53|/usr/sbin/switch_root|
+-rwxr-xr-x|1|root|root|1300|2024-04-16 05:52|/usr/sbin/syncsnoop-bpfcc|
+-rwxr-xr-x|1|root|root|839|2024-03-07 22:14|/usr/sbin/syncsnoop.bt|
+-rwxr-xr-x|1|root|root|8771|2024-04-16 05:52|/usr/sbin/syscount-bpfcc|
+-rwxr-xr-x|1|root|root|872|2024-03-07 22:14|/usr/sbin/syscount.bt|
+-rwxr-xr-x|1|root|root|31112|2026-07-13 14:43|/usr/sbin/sysctl|
+-rwxr-xr-x|1|root|root|936|2026-07-20 14:38|/usr/sbin/tarcat|
+-rwxr-xr-x|1|root|root|649296|2026-04-15 06:53|/usr/sbin/tc|
+-rwxr-xr-x|1|root|root|54|2024-04-16 05:52|/usr/sbin/tclcalls-bpfcc|
+-rwxr-xr-x|1|root|root|53|2024-04-16 05:52|/usr/sbin/tclflow-bpfcc|
+-rwxr-xr-x|1|root|root|55|2024-04-16 05:52|/usr/sbin/tclobjnew-bpfcc|
+-rwxr-xr-x|1|root|root|53|2024-04-16 05:52|/usr/sbin/tclstat-bpfcc|
+-rwxr-xr-x|1|root|root|9220|2024-04-16 05:52|/usr/sbin/tcpaccept-bpfcc|
+-rwxr-xr-x|1|root|root|1756|2024-03-07 22:14|/usr/sbin/tcpaccept.bt|
+-rwxr-xr-x|1|root|root|20591|2024-04-16 05:52|/usr/sbin/tcpcong-bpfcc|
+-rwxr-xr-x|1|root|root|18902|2024-04-16 05:52|/usr/sbin/tcpconnect-bpfcc|
+-rwxr-xr-x|1|root|root|1615|2024-03-07 22:14|/usr/sbin/tcpconnect.bt|
+-rwxr-xr-x|1|root|root|9285|2024-04-16 05:52|/usr/sbin/tcpconnlat-bpfcc|
+-rwxr-xr-x|1|root|root|7616|2024-04-16 05:52|/usr/sbin/tcpdrop-bpfcc|
+-rwxr-xr-x|1|root|root|2469|2024-03-07 22:14|/usr/sbin/tcpdrop.bt|
+-rwxr-xr-x|1|root|root|16949|2024-04-16 05:52|/usr/sbin/tcplife-bpfcc|
+-rwxr-xr-x|1|root|root|2785|2024-03-07 22:14|/usr/sbin/tcplife.bt|
+-rwxr-xr-x|1|root|root|14098|2024-04-16 05:52|/usr/sbin/tcpretrans-bpfcc|
+-rwxr-xr-x|1|root|root|2120|2024-03-07 22:14|/usr/sbin/tcpretrans.bt|
+-rwxr-xr-x|1|root|root|8913|2024-04-16 05:52|/usr/sbin/tcprtt-bpfcc|
+-rwxr-xr-x|1|root|root|14064|2024-04-16 05:52|/usr/sbin/tcpstates-bpfcc|
+-rwxr-xr-x|1|root|root|7814|2024-04-16 05:52|/usr/sbin/tcpsubnet-bpfcc|
+-rwxr-xr-x|1|root|root|2175|2024-04-16 05:52|/usr/sbin/tcpsynbl-bpfcc|
+-rwxr-xr-x|1|root|root|962|2024-03-07 22:14|/usr/sbin/tcpsynbl.bt|
+-rwxr-xr-x|1|root|root|12943|2024-04-16 05:52|/usr/sbin/tcptop-bpfcc|
+-rwxr-xr-x|1|root|root|18130|2024-04-16 05:52|/usr/sbin/tcptracer-bpfcc|
+lrwxrwxrwx|1|root|root|16|2026-10-15 15:58|/usr/sbin/telinit|../bin/systemctl
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/thin_check|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/thin_delta|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/thin_dump|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/thin_ls|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/thin_metadata_size|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/thin_repair|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/thin_restore|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/thin_rmap|pdata_tools
+lrwxrwxrwx|1|root|root|11|2024-07-01 18:48|/usr/sbin/thin_trim|pdata_tools
+-rwxr-xr-x|1|root|root|1858|2024-04-16 05:52|/usr/sbin/threadsnoop-bpfcc|
+-rwxr-xr-x|1|root|root|712|2024-03-07 22:14|/usr/sbin/threadsnoop.bt|
+-rwxr-xr-x|1|root|root|92688|2026-04-15 06:53|/usr/sbin/tipc|
+-rwxr-xr-x|1|root|root|4157|2024-04-16 05:52|/usr/sbin/tplist-bpfcc|
+-rwxr-xr-x|1|root|root|43892|2024-04-16 05:52|/usr/sbin/trace-bpfcc|
+-rwxr-xr-x|1|root|root|7694|2024-04-16 05:52|/usr/sbin/ttysnoop-bpfcc|
+-rwxr-xr-x|1|root|root|113216|2024-04-28 23:44|/usr/sbin/tune2fs|
+-rwxr-xr-x|1|root|root|11970|2024-04-16 05:52|/usr/sbin/ucalls|
+-rwxr-xr-x|1|root|root|8115|2024-04-16 05:52|/usr/sbin/uflow|
+-rwxr-xr-x|1|root|root|4959|2024-03-11 13:18|/usr/sbin/ufw|
+-rwxr-xr-x|1|root|root|7823|2024-04-16 05:52|/usr/sbin/ugc|
+-rwxr-xr-x|1|root|root|14640|2026-08-17 14:49|/usr/sbin/umount.udisks2|
+-rwxr-xr-x|1|root|root|789|2024-03-07 22:14|/usr/sbin/undump.bt|
+-rwxr-sr-x|1|root|shadow|31040|2026-08-26 19:28|/usr/sbin/unix_chkpwd|
+-rwxr-xr-x|1|root|root|35136|2026-08-26 19:28|/usr/sbin/unix_update|
+-rwxr-xr-x|1|root|root|6181|2024-04-16 05:52|/usr/sbin/uobjnew|
+-rwxr-xr-x|1|root|root|5678|2026-11-30 14:02|/usr/sbin/update-ca-certificates|
+-rwxr-xr-x|1|root|root|9393|2022-10-06 18:03|/usr/sbin/update-catalog|
+-rwxr-xr-x|1|root|root|64|2025-03-17 11:36|/usr/sbin/update-grub|
+-rwxr-xr-x|1|root|root|301|2015-03-27 17:50|/usr/sbin/update-grub-gfxpayload|
+lrwxrwxrwx|1|root|root|11|2025-03-17 13:20|/usr/sbin/update-grub2|update-grub
+-rwxr-xr-x|1|root|root|3492|2022-08-27 20:16|/usr/sbin/update-ieee-data|
+-rwxr-xr-x|1|root|root|1700|2024-01-13 19:09|/usr/sbin/update-info-dir|
+-rwxr-xr-x|1|root|root|6908|2026-02-04 17:01|/usr/sbin/update-initramfs|
+-rwxr-xr-x|1|root|root|3057|2024-08-08 13:37|/usr/sbin/update-locale|
+-rwxr-xr-x|1|root|root|35392|2024-04-08 15:54|/usr/sbin/update-passwd|
+-rwxr-xr-x|1|root|root|1778|2024-04-08 16:15|/usr/sbin/update-pciids|
+-rwxr-xr-x|1|root|root|18147|2023-12-06 07:47|/usr/sbin/update-rc.d|
+-rwxr-xr-x|1|root|root|7605|2024-01-24 09:14|/usr/sbin/update-secureboot-policy|
+-rwxr-xr-x|1|root|root|3984|2024-03-31 08:47|/usr/sbin/update-shells|
+-rwxr-xr-x|1|root|root|17284|2023-12-12 02:01|/usr/sbin/update-xmlcatalog|
+-rwxr-xr-x|1|root|root|1596|2025-03-17 11:36|/usr/sbin/upgrade-from-grub-legacy|
+-rwxr-xr-x|1|root|root|61096|2024-04-08 16:21|/usr/sbin/usb_modeswitch|
+-rwxr-xr-x|1|root|root|27418|2024-04-08 16:21|/usr/sbin/usb_modeswitch_dispatcher|
+-rwxr-xr-x|1|root|root|142304|2026-12-16 18:32|/usr/sbin/useradd|
+-rwxr-xr-x|1|root|root|93016|2026-12-16 18:32|/usr/sbin/userdel|
+-rwxr-xr-x|1|root|root|129880|2026-12-16 18:32|/usr/sbin/usermod|
+-rwxr-xr-x|1|root|root|12412|2024-04-16 05:52|/usr/sbin/ustat|
+-rwxr-xr-x|1|root|root|4100|2024-04-16 05:52|/usr/sbin/uthreads|
+-rwxr-xr-x|1|root|root|31624|2026-11-23 19:53|/usr/sbin/uuidd|
+-rwxr-xr-x|1|root|root|1773|2022-08-02 15:34|/usr/sbin/validlocale|
+-rwxr-xr-x|1|root|root|14640|2024-03-31 09:02|/usr/sbin/vcstime|
+-rwxr-xr-x|1|root|root|35392|2026-04-15 06:53|/usr/sbin/vdpa|
+-rwxr-xr-x|1|root|root|44992|2024-11-14 03:44|/usr/sbin/veritysetup|
+-rwxr-xr-x|1|root|root|1390|2024-04-16 05:52|/usr/sbin/vfscount-bpfcc|
+-rwxr-xr-x|1|root|root|515|2024-03-07 22:14|/usr/sbin/vfscount.bt|
+-rwxr-xr-x|1|root|root|4159|2024-04-16 05:52|/usr/sbin/vfsstat-bpfcc|
+-rwxr-xr-x|1|root|root|721|2024-03-07 22:14|/usr/sbin/vfsstat.bt|
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgcfgbackup|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgcfgrestore|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgchange|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgck|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgconvert|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgcreate|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgdisplay|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgexport|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgextend|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgimport|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgimportclone|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgmerge|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgmknodes|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgreduce|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgremove|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgrename|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgs|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgscan|lvm
+lrwxrwxrwx|1|root|root|3|2024-11-27 19:06|/usr/sbin/vgsplit|lvm
+lrwxrwxrwx|1|root|root|4|2026-12-16 18:32|/usr/sbin/vigr|vipw
+-rwxr-xr-x|1|root|root|61976|2026-12-16 18:32|/usr/sbin/vipw|
+-rwxr-xr-x|1|root|root|8900|2024-04-16 05:52|/usr/sbin/virtiostat-bpfcc|
+-rwxr-xr-x|1|root|root|258776|2026-12-14 16:38|/usr/sbin/visudo|
+-rwxr-xr-x|1|root|root|14928|2026-07-02 16:58|/usr/sbin/vpddecode|
+-rwxr-xr-x|1|root|root|8291|2024-04-16 05:52|/usr/sbin/wakeuptime-bpfcc|
+-rwxr-xr-x|1|root|root|39296|2026-11-23 19:53|/usr/sbin/wipefs|
+-rwxr-xr-x|1|root|root|1699|2024-03-07 22:14|/usr/sbin/writeback.bt|
+-rwxr-xr-x|1|root|root|2174|2024-10-17 07:36|/usr/sbin/xfs_admin|
+-rwxr-xr-x|1|root|root|695|2024-10-17 07:36|/usr/sbin/xfs_bmap|
+-rwxr-xr-x|1|root|root|92608|2024-10-17 07:36|/usr/sbin/xfs_copy|
+-rwxr-xr-x|1|root|root|705088|2024-10-17 07:36|/usr/sbin/xfs_db|
+-rwxr-xr-x|1|root|root|14504|2024-10-17 07:36|/usr/sbin/xfs_estimate|
+-rwxr-xr-x|1|root|root|800|2024-10-17 07:36|/usr/sbin/xfs_freeze|
+-rwxr-xr-x|1|root|root|43192|2024-10-17 07:36|/usr/sbin/xfs_fsr|
+-rwxr-xr-x|1|root|root|39152|2024-10-17 07:36|/usr/sbin/xfs_growfs|
+-rwxr-xr-x|1|root|root|1294|2024-10-17 07:36|/usr/sbin/xfs_info|
+-rwxr-xr-x|1|root|root|208536|2024-10-17 07:36|/usr/sbin/xfs_io|
+-rwxr-xr-x|1|root|root|80144|2024-10-17 07:36|/usr/sbin/xfs_logprint|
+-rwxr-xr-x|1|root|root|35048|2024-10-17 07:36|/usr/sbin/xfs_mdrestore|
+-rwxr-xr-x|1|root|root|816|2024-10-17 07:36|/usr/sbin/xfs_metadump|
+-rwxr-xr-x|1|root|root|1040|2024-10-17 07:36|/usr/sbin/xfs_mkfile|
+-rwxr-xr-x|1|root|root|685|2024-10-17 07:36|/usr/sbin/xfs_ncheck|
+-rwxr-xr-x|1|root|root|92328|2024-10-17 07:36|/usr/sbin/xfs_quota|
+-rwxr-xr-x|1|root|root|658760|2024-10-17 07:36|/usr/sbin/xfs_repair|
+-rwxr-xr-x|1|root|root|18584|2024-10-17 07:36|/usr/sbin/xfs_rtcp|
+-rwxr-xr-x|1|root|root|108816|2024-10-17 07:36|/usr/sbin/xfs_scrub|
+-rwxr-xr-x|1|root|root|7841|2024-10-17 07:36|/usr/sbin/xfs_scrub_all|
+-rwxr-xr-x|1|root|root|43320|2024-10-17 07:36|/usr/sbin/xfs_spaceman|
+-rwxr-xr-x|1|root|root|4723|2024-04-16 05:52|/usr/sbin/xfsdist-bpfcc|
+-rwxr-xr-x|1|root|root|972|2024-03-07 22:14|/usr/sbin/xfsdist.bt|
+-rwxr-xr-x|1|root|root|7964|2024-04-16 05:52|/usr/sbin/xfsslower-bpfcc|
+-rwxr-xr-x|1|root|root|95176|2024-04-08 15:59|/usr/sbin/xtables-legacy-multi|
+lrwxrwxrwx|1|root|root|17|2024-04-08 15:59|/usr/sbin/xtables-monitor|xtables-nft-multi
+-rwxr-xr-x|1|root|root|224424|2024-04-08 15:59|/usr/sbin/xtables-nft-multi|
+-rwxr-xr-x|1|root|root|14488|2024-03-31 17:34|/usr/sbin/zerofree|
+-rwxr-xr-x|1|root|root|5427|2024-04-16 05:52|/usr/sbin/zfsdist-bpfcc|
+-rwxr-xr-x|1|root|root|8657|2024-04-16 05:52|/usr/sbin/zfsslower-bpfcc|
+-rwxr-xr-x|1|root|root|67984|2026-12-21 15:51|/usr/sbin/zic|
+-rwxr-xr-x|1|root|root|55824|2026-11-23 19:53|/usr/sbin/zramctl|
+drwxr-xr-x|124|root|root|4096|install|/usr/share|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:56|/usr/share/doc/adduser|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/apparmor|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/apport|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/apport-core-dump-handler|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/apport-symptoms|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/appstream|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/apt|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/apt-utils|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/base-files|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/base-passwd|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/bash|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/bash-completion|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/bc|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/bcache-tools|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/bind9-dnsutils|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/bind9-host|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/bind9-libs|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/bolt|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/bpfcc-tools|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/bpftrace|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/bsdextrautils|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/bsdutils|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/btrfs-progs|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/busybox-initramfs|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/busybox-static|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/byobu|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/ca-certificates|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/cloud-guest-utils|
+drwxr-xr-x|4|root|root|4096|install|/usr/share/doc/cloud-init|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/cloud-initramfs-copymods|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/cloud-initramfs-dyn-netconf|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/command-not-found|
+lrwxrwxrwx|1|root|root|22|2024-02-26 12:58|/usr/share/doc/console-setup|keyboard-configuration
+lrwxrwxrwx|1|root|root|22|2024-02-26 12:58|/usr/share/doc/console-setup-linux|keyboard-configuration
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/coreutils|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/cpio|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:56|/usr/share/doc/cron|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/cron-daemon-common|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/cryptsetup|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/cryptsetup-bin|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/cryptsetup-initramfs|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/curl|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/dash|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/dbus|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/dbus-bin|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/dbus-daemon|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/dbus-session-bus-common|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/dbus-system-bus-common|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/dbus-user-session|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/debconf|
+lrwxrwxrwx|1|root|root|7|2024-04-12 12:40|/usr/share/doc/debconf-i18n|debconf
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/debianutils|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/dhcpcd-base|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/diffutils|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/dirmngr|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/distro-info|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/distro-info-data|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/dmeventd|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/dmidecode|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/dmsetup|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/dosfstools|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/dpkg|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/dracut-install|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/e2fsprogs|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/e2fsprogs-l10n|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/eatmydata|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/ed|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:59|/usr/share/doc/efibootmgr|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/eject|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/ethtool|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/fdisk|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/file|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/finalrd|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/findutils|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/fontconfig-config|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/fonts-dejavu-core|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/fonts-dejavu-mono|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/fonts-ubuntu-console|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/friendly-recovery|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/ftp|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/fuse3|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/fwupd|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/fwupd-signed|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/gawk|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/gcc-14-base|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/gdisk|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/gettext-base|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/gir1.2-girepository-2.0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/gir1.2-glib-2.0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/gir1.2-packagekitglib-1.0|
+drwxr-xr-x|4|root|root|4096|install|/usr/share/doc/git|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/git-man|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/gnupg|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/gnupg-l10n|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/gnupg-utils|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/gpg|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/gpg-agent|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/gpg-wks-client|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/gpgconf|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/gpgsm|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/gpgv|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/grep|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/groff-base|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/grub-common|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:59|/usr/share/doc/grub-efi-amd64-bin|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:59|/usr/share/doc/grub-efi-amd64-signed|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/grub-gfxpayload-lists|
+lrwxrwxrwx|1|root|root|11|2025-03-17 13:20|/usr/share/doc/grub-pc|grub-common
+lrwxrwxrwx|1|root|root|11|2025-03-17 13:20|/usr/share/doc/grub-pc-bin|grub-common
+lrwxrwxrwx|1|root|root|11|2025-03-17 13:20|/usr/share/doc/grub2-common|grub-common
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/gzip|
+drwxr-xr-x|4|root|root|4096|2026-03-23 12:57|/usr/share/doc/hdparm|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/hostname|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/htop|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/hwdata|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/ibverbs-providers|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/ieee-data|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/inetutils-telnet|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/info|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/init|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/init-system-helpers|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/initramfs-tools|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/initramfs-tools-bin|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/initramfs-tools-core|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/install-info|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/iproute2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/iptables|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/iputils-ping|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/iputils-tracepath|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/iso-codes|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/jq|
+drwxr-xr-x|6|root|root|4096|2026-03-23 12:56|/usr/share/doc/kbd|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/keyboard-configuration|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/keyboxd|
+lrwxrwxrwx|1|root|root|8|2026-01-12 02:55|/usr/share/doc/klibc-utils|libklibc
+lrwxrwxrwx|1|root|root|8|2024-04-18 10:06|/usr/share/doc/kmod|libkmod2
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/kpartx|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/krb5-locales|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/landscape-common|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/less|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libacl1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libaio1t64|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libaom3|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libapparmor1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libappstream5|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libapt-pkg6.0t64|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libarchive13t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libargon2-1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libassuan0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libatasmart4|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libatm1t64|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libattr1|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libaudit-common|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libaudit1|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libblkid1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libblockdev-crypto3|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libblockdev-fs3|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libblockdev-loop3|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libblockdev-mdraid3|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libblockdev-nvme3|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libblockdev-part3|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libblockdev-swap3|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libblockdev-utils3|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libblockdev3|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libbpf1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libbpfcc|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libbrotli1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libbsd0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libbytesize-common|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libbytesize1|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libbz2-1.0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libc-bin|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libc-dev-bin|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libc-devtools|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libc6|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libc6-dev|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libcap-ng0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libcap2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libcap2-bin|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libcbor0.10|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libclang-cpp18|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libclang1-18|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libcom-err2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libcrypt-dev|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libcrypt1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libcryptsetup12|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libcurl3t64-gnutls|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libcurl4t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libdb5.3t64|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libdbus-1-3|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libde265-0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libdebconfclient0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libdeflate0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libdevmapper-event1.02.1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libdevmapper1.02.1|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libdrm-amdgpu1|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libdrm-common|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libdrm2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libduktape207|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libdw1t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libeatmydata1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libedit2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libefiboot1t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libefivar1t64|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libelf1t64|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/liberror-perl|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libestr0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libevdev2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libevent-core-2.1-7t64|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libexpat1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libext2fs2t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libfastjson4|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libfdisk1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libffi8|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libfido2-1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libflashrom1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libfontconfig1|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libfreetype6|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libfribidi0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libftdi1-2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libfuse3-3|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libfwupd2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libfwupd3|
+lrwxrwxrwx|1|root|root|11|2024-04-12 12:30|/usr/share/doc/libgcc-s1|gcc-14-base
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libgcrypt20|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libgd3|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libgdbm-compat4t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libgdbm6t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libgirepository-1.0-1|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libglib2.0-0t64|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libglib2.0-bin|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libglib2.0-data|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libgmp10|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libgnutls30t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libgpg-error-l10n|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libgpg-error0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libgpgme11t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libgpm2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libgssapi-krb5-2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libgstreamer1.0-0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libgudev-1.0-0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libgusb2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libheif-plugin-aomdec|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libheif-plugin-aomenc|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libheif-plugin-libde265|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libheif1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libhogweed6t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libibverbs1|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libicu74|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libidn2-0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libinih1|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/libintl-perl|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libintl-xs-perl|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libip4tc2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libip6tc2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libisns0t64|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/libjansson4|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libjbig0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libjcat1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libjpeg-turbo8|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libjpeg8|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libjq1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libjson-c5|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libjson-glib-1.0-0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libjson-glib-1.0-common|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libk5crypto3|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libkeyutils1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libklibc|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libkmod2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libkrb5-3|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libkrb5support0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libksba8|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libldap-common|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libldap2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/liblerc4|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libllvm18|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/liblmdb0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/liblocale-gettext-perl|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/liblvm2cmd2.03|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/liblz4-1|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/liblzma5|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/liblzo2-2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libmagic-mgc|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libmagic1t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libmaxminddb0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libmbim-glib4|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libmbim-proxy|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libmbim-utils|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libmd0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libmm-glib0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libmnl0|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/libmodule-find-perl|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libmodule-scandeps-perl|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libmount1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libmpfr6|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libmspack0t64|
+lrwxrwxrwx|1|root|root|9|2024-04-08 16:14|/usr/share/doc/libncurses6|libtinfo6
+lrwxrwxrwx|1|root|root|9|2024-04-08 16:14|/usr/share/doc/libncursesw6|libtinfo6
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libnetfilter-conntrack3|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libnetplan1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libnettle8t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libnewt0.52|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libnfnetlink0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libnftables1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libnftnl11|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libnghttp2-14|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libnl-3-200|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libnl-genl-3-200|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libnl-route-3-200|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libnpth0t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libnspr4|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libnss-systemd|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libnss3|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libntfs-3g89t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libnuma1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libnvme1t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libonig5|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libopeniscsiusr|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/libp11-kit0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libpackagekit-glib2-18|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libpam-cap|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/libpam-modules|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libpam-modules-bin|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libpam-runtime|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libpam-systemd|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libpam0g|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libparted2t64|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libpcap0.8t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libpci3|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libpcre2-8-0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libperl5.38t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libpipeline1|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libplymouth5|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libpng16-16t64|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libpolkit-agent-1-0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libpolkit-gobject-1-0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libpopt0|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/libproc-processtable-perl|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libproc2-0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libprotobuf-c1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libpsl5t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libpython3-stdlib|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libpython3.12-minimal|
+lrwxrwxrwx|1|root|root|21|2024-04-10 05:33|/usr/share/doc/libpython3.12-stdlib|libpython3.12-minimal
+lrwxrwxrwx|1|root|root|20|2026-03-03 12:15|/usr/share/doc/libpython3.12t64|libpython3.12-stdlib
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libqmi-glib5|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libqmi-proxy|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libqmi-utils|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libqrtr-glib0|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:56|/usr/share/doc/libreadline8t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libreiserfscore0t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/librtmp1|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libsasl2-2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libsasl2-modules|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libsasl2-modules-db|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libseccomp2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libselinux1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libsemanage-common|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libsemanage2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libsensors-config|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libsensors5|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libsepol2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libsgutils2-1.46-2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libsharpyuv0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libsigsegv2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libslang2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libsmartcols1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libsodium23|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libsort-naturally-perl|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libsqlite3-0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libss2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libssh-4|
+drwxr-xr-x|2|root|root|4096|2024-03-31 06:42|/usr/share/doc/libssl3|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libssl3t64|
+lrwxrwxrwx|1|root|root|11|2024-04-12 12:30|/usr/share/doc/libstdc++6|gcc-14-base
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/libstemmer0d|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libsystemd-shared|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libsystemd0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libtasn1-6|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libtcl8.6|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/libterm-readkey-perl|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libtext-charwidth-perl|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libtext-iconv-perl|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libtext-wrapi18n-perl|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libtiff6|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libtinfo6|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libtirpc-common|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libtirpc3t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libtraceevent1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libtraceevent1-plugin|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libtracefs1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libtss2-esys-3.0.2-0t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libtss2-mu-4.0.1-0t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libtss2-sys1t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libtss2-tcti-cmd0t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libtss2-tcti-device0t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libtss2-tcti-mssim0t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libtss2-tcti-swtpm0t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libuchardet0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libudev1|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libudisks2-0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libunistring5|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libunwind8|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/liburcu8t64|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/liburing2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libusb-1.0-0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libutempter0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libuuid1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libuv1t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libvolume-key1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libwebp7|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libwrap0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libx11-6|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libx11-data|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libxau6|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libxcb1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libxdmcp6|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libxext6|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libxkbcommon0|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libxml2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libxmlb2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libxmlsec1t64|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libxmlsec1t64-openssl|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libxmuu1|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libxpm4|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/libxslt1.1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libxtables12|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libxxhash0|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/libyaml-0-2|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/libzstd1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/linux-base|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/linux-headers-6.8.0-106|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/linux-headers-6.8.0-106-generic|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/linux-headers-6.8.0-163|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/linux-headers-6.8.0-163-generic|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/linux-headers-generic|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/linux-headers-virtual|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/linux-image-6.8.0-106-generic|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/linux-image-6.8.0-163-generic|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/linux-image-virtual|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/linux-libc-dev|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/linux-modules-6.8.0-106-generic|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/linux-modules-6.8.0-163-generic|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/linux-tools-6.8.0-106|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/linux-tools-6.8.0-106-generic|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/linux-tools-6.8.0-163|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/linux-tools-6.8.0-163-generic|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/linux-tools-common|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/linux-virtual|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/locales|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/login|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/logrotate|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/logsave|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/lsb-release|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/lshw|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/lsof|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/lvm2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/lxd-agent-loader|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/lxd-installer|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/man-db|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/manpages|
+lrwxrwxrwx|1|root|root|8|2024-04-02 16:20|/usr/share/doc/manpages-dev|manpages
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:56|/usr/share/doc/mawk|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/mdadm|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/media-types|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/modemmanager|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:59|/usr/share/doc/mokutil|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/motd-news-config|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/mount|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/mtr-tiny|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/multipath-tools|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/nano|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/ncurses-base|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/ncurses-bin|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/ncurses-term|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/needrestart|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/netbase|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:56|/usr/share/doc/netcat-openbsd|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/netplan|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/netplan-generator|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/netplan.io|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/networkd-dispatcher|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/nftables|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/ntfs-3g|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/numactl|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/open-iscsi|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/open-vm-tools|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/openssh-client|
+lrwxrwxrwx|1|root|root|14|2026-03-04 17:55|/usr/share/doc/openssh-server|openssh-client
+lrwxrwxrwx|1|root|root|14|2026-03-04 17:55|/usr/share/doc/openssh-sftp-server|openssh-client
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/openssl|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/os-prober|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/overlayroot|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/packagekit|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/packagekit-tools|
+lrwxrwxrwx|1|root|root|13|2024-03-31 06:44|/usr/share/doc/parted|libparted2t64
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/passwd|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/pastebinit|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/patch|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/pci.ids|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/pciutils|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/perl|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/perl-base|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/perl-modules-5.38|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/pinentry-curses|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/plymouth|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/plymouth-theme-ubuntu-text|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/polkitd|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/pollinate|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/powermgmt-base|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/procps|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/psmisc|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/publicsuffix|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python-apt-common|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python-babel-localedata|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-apport|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-apt|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-attr|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-automat|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-babel|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-bcrypt|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-blinker|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-boto3|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-botocore|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-bpfcc|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-certifi|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/python3-cffi-backend|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-chardet|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-click|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-colorama|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-commandnotfound|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-configobj|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-constantly|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-cryptography|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-dateutil|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/python3-dbus|
+lrwxrwxrwx|1|root|root|7|2024-04-12 12:40|/usr/share/doc/python3-debconf|debconf
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-debian|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-distro|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-distro-info|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-distupgrade|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-gdbm|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/python3-gi|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-hamcrest|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-httplib2|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-hyperlink|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-idna|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-incremental|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/python3-jinja2|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-jmespath|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/python3-json-pointer|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/python3-jsonpatch|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/python3-jsonschema|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-jwt|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-launchpadlib|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-lazr.restfulclient|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-lazr.uri|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/python3-magic|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/python3-markdown-it|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/python3-markupsafe|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/python3-mdurl|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-minimal|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-netaddr|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/python3-netifaces|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-netplan|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-newt|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-oauthlib|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-openssl|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/python3-packaging|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/python3-pexpect|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-pkg-resources|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-problem-report|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/python3-ptyprocess|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-pyasn1|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-pyasn1-modules|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/python3-pygments|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-pyparsing|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/python3-pyrsistent|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-requests|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:56|/usr/share/doc/python3-rich|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-s3transfer|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:58|/usr/share/doc/python3-serial|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-service-identity|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-setuptools|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-six|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/python3-software-properties|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/python3-systemd|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-twisted|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:56|/usr/share/doc/python3-typing-extensions|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-tz|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-update-manager|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3-urllib3|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-wadllib|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:56|/usr/share/doc/python3-yaml|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/python3-zope.interface|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3.12|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/python3.12-minimal|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/qemu-guest-agent|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/readline-common|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/rpcsvc-proto|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/rsync|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/rsyslog|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/run-one|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/sbsigntool|
+drwxr-xr-x|4|root|root|4096|2026-03-23 12:58|/usr/share/doc/screen|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/secureboot-db|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/sed|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/sensible-utils|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/sg3-utils|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/sg3-utils-udev|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/sgml-base|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:56|/usr/share/doc/shared-mime-info|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:59|/usr/share/doc/shim-signed|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/snapd|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/software-properties-common|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/sosreport|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:58|/usr/share/doc/squashfs-tools|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/ssh-import-id|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/strace|
+drwxr-xr-x|3|root|root|4096|install|/usr/share/doc/sudo|
+drwxr-xr-x|5|root|root|4096|2026-03-23 12:57|/usr/share/doc/sysstat|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/systemd|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/systemd-dev|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/systemd-hwe-hwdb|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/systemd-resolved|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/systemd-sysv|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/systemd-timesyncd|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/sysvinit-utils|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/tar|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/tcl|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/tcl8.6|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/tcpdump|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/telnet|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/thin-provisioning-tools|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/time|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/tmux|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/tnftp|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/tpm-udev|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/trace-cmd|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/tzdata|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/ubuntu-kernel-accessories|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/ubuntu-keyring|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/ubuntu-minimal|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/ubuntu-pro-client|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/ubuntu-pro-client-l10n|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/ubuntu-release-upgrader-core|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/ubuntu-server|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/ubuntu-standard|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:56|/usr/share/doc/ucf|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/udev|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/udisks2|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/ufw|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/unattended-upgrades|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/update-manager-core|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/update-notifier-common|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/usb-modeswitch|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/usb-modeswitch-data|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/usb.ids|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/usbutils|
+drwxr-xr-x|4|root|root|4096|install|/usr/share/doc/util-linux|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/uuid-runtime|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/vim|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/vim-common|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/vim-runtime|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/vim-tiny|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/wget|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/whiptail|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/xauth|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/usr/share/doc/xdg-user-dirs|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/xfsprogs|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:57|/usr/share/doc/xkb-data|
+drwxr-xr-x|3|root|root|4096|2026-03-23 12:57|/usr/share/doc/xml-core|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/xxd|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/xz-utils|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:58|/usr/share/doc/zerofree|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/zlib1g|
+drwxr-xr-x|2|root|root|4096|install|/usr/share/doc/zstd|
+drwxr-xr-x|6|root|root|4096|install|/usr/src|
+drwxr-xr-x|15|root|root|4096|install|/var|
+-rw-r--r--|1|root|root|208|2026-03-23 12:56|/var/.updated|
+drwxr-xr-x|2|root|root|4096|install|/var/backups|
+drwxr-xr-x|16|root|root|4096|install|/var/cache|
+drwxrwsrwt|2|root|root|4096|2026-03-23 12:58|/var/crash|
+drwxr-xr-x|44|root|root|4096|install|/var/lib|
+drwxrwsr-x|2|root|staff|4096|2024-04-22 13:08|/var/local|
+lrwxrwxrwx|1|root|root|9|2026-03-23 12:56|/var/lock|/run/lock
+drwxrwxr-x|10|root|syslog|4096|install|/var/log|
+lrwxrwxrwx|1|root|root|39|2026-03-23 12:56|/var/log/README|../../usr/share/doc/systemd/README.logs
+-rw-r--r--|1|root|root|11000|install|/var/log/alternatives.log|
+-rw-r-----|1|root|adm|0|install|/var/log/apport.log|
+drwxr-xr-x|2|root|root|4096|install|/var/log/apt|
+-rw-r-----|1|syslog|adm|82271|install|/var/log/auth.log|
+-rw-rw----|1|root|utmp|768|install|/var/log/btmp|
+-rw-r-----|1|root|adm|142686|install|/var/log/cloud-init-output.log|
+-rw-r-----|1|syslog|adm|95106|install|/var/log/cloud-init.log|
+drwxr-xr-x|2|root|root|4096|2026-01-19 15:31|/var/log/dist-upgrade|
+-rw-r-----|1|root|adm|79085|install|/var/log/dmesg|
+-rw-r-----|1|root|adm|79044|install|/var/log/dmesg.0|
+-rw-r-----|1|root|adm|19607|install|/var/log/dmesg.1.gz|
+-rw-r-----|1|root|adm|19345|install|/var/log/dmesg.2.gz|
+-rw-r--r--|1|root|root|199672|install|/var/log/dpkg.log|
+drwxr-sr-x|3|root|systemd-journal|4096|install|/var/log/journal|
+-rw-r-----|1|syslog|adm|323932|install|/var/log/kern.log|
+drwxr-xr-x|2|landscape|landscape|4096|install|/var/log/landscape|
+-rw-rw-r--|1|root|utmp|0|2026-03-23 12:58|/var/log/lastlog|
+drwx------|2|root|root|4096|install|/var/log/private|
+-rw-r-----|1|syslog|adm|1063244|install|/var/log/syslog|
+drwxr-xr-x|2|root|root|4096|install|/var/log/sysstat|
+drwxr-x---|2|root|adm|4096|install|/var/log/unattended-upgrades|
+-rw-rw-r--|1|root|utmp|9216|install|/var/log/wtmp|
+drwxrwsr-x|2|root|mail|4096|2026-03-23 12:56|/var/mail|
+drwxr-xr-x|2|root|root|4096|2026-03-23 12:56|/var/opt|
+lrwxrwxrwx|1|root|root|4|2026-03-23 12:56|/var/run|/run
+drwxr-xr-x|2|root|root|4096|2026-03-17 19:23|/var/snap|
+drwxr-xr-x|4|root|root|4096|2026-03-23 12:56|/var/spool|
+drwxrwxrwt|9|root|root|4096|install|/var/tmp|
