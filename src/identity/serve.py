@@ -15,15 +15,23 @@ TICK = 0.1          # seconds between looks for a cut that is due
 LARGEST = 65536     # bytes accepted in a form
 
 
-def build(config, log, isolate, cut_log=None):
-    def alert(event):
-        with open(log, "a") as out:
-            out.write(json.dumps(event) + "\n")
+def _sink(target):
+    """Where an event goes: a callable is used as-is (so serve can feed a live controller), a path gets
+    JSON lines appended (the CLI's log files), None drops it. Backward compatible with the path callers."""
+    if target is None:
+        return lambda event: None
+    if callable(target):
+        return target
 
-    def record_cut(event):
-        if cut_log is not None:
-            with open(cut_log, "a") as out:
-                out.write(json.dumps(event) + "\n")
+    def write(event):
+        with open(target, "a") as out:
+            out.write(json.dumps(event) + "\n")
+    return write
+
+
+def build(config, log, isolate, cut_log=None):
+    alert = _sink(log)
+    record_cut = _sink(cut_log)
 
     real, fake = ([Login(*x) for x in config[kind]] for kind in ("real", "fake"))
     secret = bytes.fromhex(config["secret"])
