@@ -1,0 +1,46 @@
+{
+  "app": "deceptrix",
+  "source": { "clone": "https://github.com/3dl-dev/deceptrix", "dir": "deceptrix" },
+  "binds": [
+    { "name": "python", "probe": "python3 --version", "required": true,
+      "why": "Python 3.12+ runs the engine." },
+    { "name": "local-model", "probe": "test -n \"$DECEPTRIX_MODEL_URL\"", "required": false,
+      "why": "an OpenAI-compatible local model used to fit fakes to a real host and to run the petard (lights-out local ops). Bound BY REFERENCE (DECEPTRIX_MODEL_URL), never by value. When absent, fitting uses the built-in generator and there is no local petard." },
+    { "name": "consented-target", "probe": "test \"$DECEPTRIX_CONSENT\" = \"i-own-or-consent-for-this-network\"", "required": false,
+      "why": "ONLY for a live deployment (the watch/enforce step the operator runs on their own network). Decoys run only on a network you own or have consent for (safety rule, non-negotiable). The self-proving profile below needs no target and no consent: it uses invented data in-process and touches nothing external." }
+  ],
+  "default_profile": "selftest",
+  "profiles": {
+    "selftest": {
+      "isolation": {
+        "none": true,
+        "why": "Hermetic: the self-proof uses invented data in-process, mints a throwaway seed, opens no socket, and reaches no network or real machine. There is nothing to isolate."
+      },
+      "preflight": [
+        { "name": "no-attack-tooling", "probe": "python3 -m decoy.selfcheck --no-attack-tools", "required": true,
+          "why": "Confirms the install ships no attack/lab tooling and the controller keeps metadata only (never a credential)." }
+      ],
+      "bringup": [
+        { "name": "install", "run": "python3 -m pip install -e . >/dev/null" },
+        { "name": "mint-seed", "run": "python3 -m world.seed --new > ./.deceptrix-seed && chmod 600 ./.deceptrix-seed",
+          "why": "A per-install secret seed from fresh randomness. Safety comes from this, not from the code being secret. Never carried, never logged, never leaves the install." }
+      ],
+      "health": [
+        { "name": "engine-imports", "check": "python3 -c \"import identity.selftest, decoy.selfcheck, world.seed\"" }
+      ],
+      "acceptance": [
+        { "name": "used-fake-alarms", "check": "python3 -m identity.selftest --plant-use-detect",
+          "why": "Plant fakes, PRESENT one to the sign-in (a controlled use, never an attack tool), and pass only if the controller records a fake touch and raises the alarm without logging the credential." },
+        { "name": "real-login-is-silent", "check": "python3 -m identity.selftest --real-login-no-alarm",
+          "why": "A real login raises nothing: the guard against false alarms." },
+        { "name": "used-fake-cuts-and-survives-restart", "check": "python3 -m identity.selftest --plant-use-cut",
+          "why": "A used fake cuts the laptop AND ends the user's sessions, and the cut survives a restart (durable controller journal)." },
+        { "name": "clean-uninstall", "check": "python3 -m identity.selftest --residue-clean",
+          "why": "Uninstall leaves the machine as if the decoys were never there." }
+      ]
+    }
+  },
+  "operators_note": "sysop = a capable agent (Claude): clone, mint the seed, install, run the self-proof. petard = a local model (e.g. qwen4-35b): lights-out local ops from a generated corpus, nothing leaves the network. preflight = the safety gate: no attack tooling ships, consent is asserted before any live deployment.",
+  "deploy_note": "The self-proving profile above is what this skill grades on any machine: it proves the engine works (plant a fake, use it, the alarm fires, the laptop and user are cut, a real login stays silent, uninstall leaves no residue), all on invented data with a per-install seed and no attack tools. Deploying against a LIVE network (survey a real host, fit fakes to it, plant, WATCH, then ENFORCE with cut-off) is the operator step: it runs on a target you own or have consent for ($DECEPTRIX_CONSENT), behind the controller you host. The lab has run that path end to end; packaging it as one graded command against a consented target is the next build.",
+  "carry_bind_notes": "CARRY (define what 'proven' means, travel inlined): the bringup order, the seed-first rule, the preflight safety gate, and every acceptance check. BIND (genuinely per-receiver, resolved at hoist): the local-model URL (by reference), and for a live deployment the consented target. The seed is neither carried nor bound; it is MINTED fresh on the receiver."
+}
