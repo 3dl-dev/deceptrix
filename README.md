@@ -94,8 +94,11 @@ These are our own results. Logins and people in them are invented. Nobody uses D
 | **A thief goes straight to the account already signed in** | **No fake was touched, no alarm, in 10 of 10 runs** | Lab, attacker scripted by us |
 | Unmodified HackBrowserData reads saved Edge logins | It took all 105: 100 fakes and 5 ordinary ones | Lab |
 | Unmodified LaZagne reads Credential Manager | It took the fake in 5 of 5 runs | Lab |
-| Our strongest filter hunts for fakes, keeping 90% of real machines | Fakes were over 99.9% of what was left at 1 million fakes, 94.5% at 5,000 and 63.4% at 500 | Simulation on 12 machines: names, dates and versions from 7 of our own, and 5 invented |
+| Our strongest filter hunts for fakes, keeping 90% of real machines | Fakes were over 99.9% of what was left at 1 million fakes, 94.5% at 5,000 and 63.4% at 500 | Simulation on 12 machines: names, dates and versions from 7 of our own, and 5 invented. **The fakes listed every service of the machine they copied; the decoy machines in this repository don't** |
 | A month of scripted normal work | No false alarms | Simulation |
+
+**The decoy machines in this repository hide far worse than that simulation.** They offer only SSH and a web server. In a later check with fakes like those,
+on the machines we develop with, only about 1% of what our filter kept at 500 fakes was fake, and 7 to 15% at 5,000. They are planned for release 3.
 
 A company would have hundreds or thousands of fakes, not a million, and at 500 the filter still
 removes most of them. That is the result we most need to improve. The login tests used 100 fakes on
