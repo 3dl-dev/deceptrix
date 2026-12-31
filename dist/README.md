@@ -1,8 +1,11 @@
 # Run Deceptrix as a skill
 
-Deceptrix is built to be operated by an AI assistant. `deceptrix/config.json` is its
-[hoistable](https://github.com/baron-3dl/hoistable) recipe: the Layer-2 description of how to
-clone, install, and self-prove Deceptrix on a machine, graded against reality.
+The skill lets an AI assistant download Deceptrix and run its self-test on your machine. The same
+recipe can also run the demo and the decoy sites below. **None of it protects anything yet:** it doesn't
+look at your logins, plant anything on your laptops, or guard a network. Those are planned; the [README](../README.md) says what comes in which release.
+
+`deceptrix/config.json` is the [hoistable](https://github.com/baron-3dl/hoistable) recipe the skill is
+built from.
 
 ## Get the one-file skill
 
@@ -30,8 +33,9 @@ python3 -m identity.selftest --plant-use-detect --real-login-no-alarm --plant-us
 
 You should see the safety check pass, then four `PASS` lines: a planted fake raises the alarm
 the controller records (without logging the credential), a real login stays silent, a used
-fake cuts the laptop and the user and the cut survives a restart, and uninstall leaves no
-residue. All of it on invented data, with a per-install seed, and no attack tools.
+fake gets a cut recorded for its laptop and user that is still there after a restart, and
+the test cleans up its own folder. It uses invented data and no attack tools, and
+cuts off no real machine or account.
 
 ## See the side-by-side demo
 
@@ -39,9 +43,10 @@ residue. All of it on invented data, with a per-install seed, and no attack tool
 python3 tools/demo/run_demo.py
 ```
 
-Runs the same attack twice, with and without the decoy pack, and prints the result: without
-fakes the scripted harvester reaches the file every run; with them it is caught every run, one
-alarm cuts access, and the cut survives a controller restart. The `demo` profile in the recipe
+Runs the same attack with and without the decoy pack, 20 times each, and prints the result: without
+fakes the scripted harvester reaches the file every run; with 100 fakes, a thief trying
+stolen passwords is caught in 20 of 20 runs, and one trying stolen sign-in cookies in 19 of 20. The cut
+survives a controller restart. The `demo` profile in the recipe
 runs this for you. It is a simulation (a scripted attacker, in-process, no real sign-in), not a
 live deployment.
 
@@ -52,17 +57,13 @@ python3 -m identity.deploy --loopback-acceptance --mode watch
 python3 -m identity.deploy --loopback-acceptance --mode enforce
 ```
 
-One step past the in-process self-proof: this stands up the real controller and the served
-decoy and real sites on `127.0.0.1`, then drives a real HTTP login through the whole path
-(socket to site to sign-in to controller). In `watch`, a used fake raises the alarm in the
-controller and nothing is cut; in `enforce`, it also cuts the laptop and the user. A real login
-over HTTP stays silent in both. The cut is recorded in the controller journal only, never the
-host firewall. The `watch` and `enforce` profiles in the recipe run these for you.
+This starts the controller and the decoy sites on `127.0.0.1`, then signs in to them over HTTP.
+In `watch`, a used fake raises the alarm and nothing is cut. In `enforce`, a cut of the laptop and
+user is also recorded, in the controller's log only: your firewall and accounts are not touched. A
+real login raises nothing in either.
 
-## What this proves, and what comes next
+## What this shows, and what it doesn't
 
-The self-proof and the loopback deploy show the engine works, end to end, on your machine. Pointing
-it at a live network (survey a real host, fit fakes to it, plant, watch, then enforce against your
-real sign-in) is the operator step: it runs on a target you own or have consent for, behind a
-controller you host. Decoys run only on a network you control. The lab has run that path end to
-end; packaging it as one graded command against a consented target is the next build.
+These commands show that the alarm and the decision work on your machine. They don't show Deceptrix
+protecting a laptop or a network, and no command here can do that yet. Parts of that path have run in
+our lab. The first release that puts it in one installer is being built.

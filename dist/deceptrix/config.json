@@ -5,9 +5,9 @@
     { "name": "python", "probe": "python3 --version", "required": true,
       "why": "Python 3.12+ runs the engine." },
     { "name": "local-model", "probe": "test -n \"$DECEPTRIX_MODEL_URL\"", "required": false,
-      "why": "an OpenAI-compatible local model used to fit fakes to a real host and to run the petard (lights-out local ops). Bound BY REFERENCE (DECEPTRIX_MODEL_URL), never by value. When absent, fitting uses the built-in generator and there is no local petard." },
+      "why": "NOT USED YET: no profile here calls a model. Day-to-day running by a local, OpenAI-compatible model is planned for release 2. It will be bound BY REFERENCE (DECEPTRIX_MODEL_URL), never by value." },
     { "name": "consented-target", "probe": "test \"$DECEPTRIX_CONSENT\" = \"i-own-or-consent-for-this-network\"", "required": false,
-      "why": "ONLY for a live deployment (the watch/enforce step the operator runs on their own network). Decoys run only on a network you own or have consent for (safety rule, non-negotiable). The self-proving profile below needs no target and no consent: it uses invented data in-process and touches nothing external." }
+      "why": "NOT USED YET: no profile here touches a real network. Installing on real machines is planned for release 1, and decoys will run only on a network you own or have consent for (safety rule, non-negotiable). Every profile below uses invented data on this one machine." }
   ],
   "default_profile": "selftest",
   "profiles": {
@@ -17,7 +17,7 @@
         "why": "Hermetic: the self-proof uses invented data in-process, mints a throwaway seed, opens no socket, and reaches no network or real machine. There is nothing to isolate."
       },
       "preflight": [
-        { "name": "no-attack-tooling", "probe": "python3 -m decoy.selfcheck --no-attack-tools", "required": true,
+        { "name": "no-attack-tooling", "probe": "PYTHONPATH=src python3 -m decoy.selfcheck --no-attack-tools", "required": true,
           "why": "Confirms the install ships no attack/lab tooling and the controller keeps metadata only (never a credential)." }
       ],
       "bringup": [
@@ -34,9 +34,9 @@
         { "name": "real-login-is-silent", "check": "python3 -m identity.selftest --real-login-no-alarm",
           "why": "A real login raises nothing: the guard against false alarms." },
         { "name": "used-fake-cuts-and-survives-restart", "check": "python3 -m identity.selftest --plant-use-cut",
-          "why": "A used fake cuts the laptop AND ends the user's sessions, and the cut survives a restart (durable controller journal)." },
+          "why": "A used fake makes the controller decide to cut the laptop and the user, and that decision survives a restart (it is in the controller's journal). It is a record: no machine or account is touched." },
         { "name": "clean-uninstall", "check": "python3 -m identity.selftest --residue-clean",
-          "why": "Uninstall leaves the machine as if the decoys were never there." }
+          "why": "The self-test keeps its seed and journal in one throwaway folder, removes that, and checks that nothing is left there or outside it. It says nothing about a laptop: removing fakes from one is planned for release 1." }
       ]
     },
     "demo": {
@@ -45,7 +45,7 @@
         "why": "The demo is an in-process simulation on invented data: a scripted harvester, no network, no real sign-in, no real machine touched."
       },
       "preflight": [
-        { "name": "no-attack-tooling", "probe": "python3 -m decoy.selfcheck --no-attack-tools", "required": true,
+        { "name": "no-attack-tooling", "probe": "PYTHONPATH=src python3 -m decoy.selfcheck --no-attack-tools", "required": true,
           "why": "Same safety gate: no attack tooling ships, controller is metadata-only." }
       ],
       "bringup": [
@@ -56,7 +56,7 @@
       ],
       "acceptance": [
         { "name": "side-by-side-demo-runs", "check": "python3 tools/demo/run_demo.py | grep -Eq 'caught the attacker [ .]*20/20'",
-          "why": "Runs the shipped side-by-side demo and confirms the decisive result: with the decoy pack the attacker is caught every run (and, in the baseline arm, reaches the file every run). This is the demo a user runs to SEE it work; it is a simulation, not a live deployment." }
+          "why": "Runs the shipped side-by-side demo and confirms the decisive result: with 100 fakes, a thief trying stolen passwords is caught in 20 of 20 runs, and without fakes reaches the file in 20 of 20. (Trying stolen sign-in cookies: 19 of 20.) This is the demo a user runs to SEE it work; it is a simulation, not a live deployment." }
       ]
     },
     "watch": {
@@ -65,7 +65,7 @@
         "why": "Loopback only: the controller and the decoy/real sites run on 127.0.0.1 with a benign record-only isolate (the cut is journalled, never iptables on the host). It touches no real network or machine."
       },
       "preflight": [
-        { "name": "no-attack-tooling", "probe": "python3 -m decoy.selfcheck --no-attack-tools", "required": true,
+        { "name": "no-attack-tooling", "probe": "PYTHONPATH=src python3 -m decoy.selfcheck --no-attack-tools", "required": true,
           "why": "Same safety gate: no attack tooling ships, controller is metadata-only." }
       ],
       "bringup": [
@@ -76,7 +76,7 @@
       ],
       "acceptance": [
         { "name": "served-fake-alarms-watch", "check": "python3 -m identity.deploy --loopback-acceptance --mode watch",
-          "why": "Stands up the real controller and served decoy/real sites on loopback, PRESENTS a fake login over HTTP (socket -> site -> signin -> controller), and passes iff the controller records the fake-login alarm (watch = warn, no cut) and a real login over HTTP stays silent. One step past the in-process selftest: it proves the served HTTP path. Deploying against a real network remains the operator step." }
+          "why": "Stands up the real controller and served decoy/real sites on loopback, PRESENTS a fake login over HTTP (socket -> site -> signin -> controller), and passes iff the controller records the fake-login alarm (watch = warn, no cut) and a real login over HTTP stays silent. One step past the in-process selftest: it proves the served HTTP path. It does not install on a real network; nothing here does yet." }
       ]
     },
     "enforce": {
@@ -85,7 +85,7 @@
         "why": "Loopback only, as watch: controller and sites on 127.0.0.1 with a benign record-only isolate; no iptables on the host."
       },
       "preflight": [
-        { "name": "no-attack-tooling", "probe": "python3 -m decoy.selfcheck --no-attack-tools", "required": true,
+        { "name": "no-attack-tooling", "probe": "PYTHONPATH=src python3 -m decoy.selfcheck --no-attack-tools", "required": true,
           "why": "Same safety gate." }
       ],
       "bringup": [
@@ -96,11 +96,11 @@
       ],
       "acceptance": [
         { "name": "served-fake-cuts-enforce", "check": "python3 -m identity.deploy --loopback-acceptance --mode enforce",
-          "why": "As watch, but a used fake over HTTP must also CUT the laptop and end the user's sessions (recorded in the controller journal), while a real login stays silent. Enforce is switched on per group after a watch-only soak; always has a release button." }
+          "why": "As watch, but a used fake over HTTP must also make the controller record a cut of the laptop and the user, while a real login stays silent. Nothing is really cut. Real cuts, chosen group by group and with a way to release them, are planned for release 2." }
       ]
     }
   },
-  "operators_note": "sysop = a capable agent (Claude): clone, mint the seed, install, run the self-proof. petard = a local model (e.g. qwen4-35b): lights-out local ops from a generated corpus, nothing leaves the network. preflight = the safety gate: no attack tooling ships, consent is asserted before any live deployment.",
-  "deploy_note": "The self-proving profile above is what this skill grades on any machine: it proves the engine works (plant a fake, use it, the alarm fires, the laptop and user are cut, a real login stays silent, uninstall leaves no residue), all on invented data with a per-install seed and no attack tools. Deploying against a LIVE network (survey a real host, fit fakes to it, plant, WATCH, then ENFORCE with cut-off) is the operator step: it runs on a target you own or have consent for ($DECEPTRIX_CONSENT), behind the controller you host. The lab has run that path end to end; packaging it as one graded command against a consented target is the next build.",
-  "carry_bind_notes": "CARRY (define what 'proven' means, travel inlined): the bringup order, the seed-first rule, the preflight safety gate, and every acceptance check. BIND (genuinely per-receiver, resolved at hoist): the local-model URL (by reference), and for a live deployment the consented target. The seed is neither carried nor bound; it is MINTED fresh on the receiver."
+  "operators_note": "sysop = a capable agent (Claude): clone, mint the seed, install, run the self-proof. petard = a local model running it day to day: planned for release 2, nothing here uses one. preflight = the safety gate: no attack tooling ships.",
+  "deploy_note": "The self-proving profile above is what this skill grades on any machine: it tests the engine (plant a fake, use it, the alarm fires, a cut is recorded, a real login stays silent, its own files are removed again), all on invented data with a per-install seed and no attack tools. It cannot protect a network yet. Installing on real laptops, with alerts, is planned for release 1; cutting off for release 2. Parts of that path have run in our lab.",
+  "carry_bind_notes": "CARRY (define what 'proven' means, travel inlined): the bringup order, the seed-first rule, the preflight safety gate, and every acceptance check. BIND (genuinely per-receiver, resolved at hoist): the local-model URL (by reference), and the consented target; nothing uses either yet. The seed is neither carried nor bound; it is MINTED fresh on the receiver."
 }

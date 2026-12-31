@@ -1,4 +1,4 @@
-from identity.signin import Login, SignIn, breach_odds
+from identity.signin import Login, SignIn, breach_odds, fake_session_token, password_hash
 
 REAL = Login("mail.lab", "ana", "right horse", "laptop-1")
 MAIL = Login("wiki.lab", "ana", "another one", "laptop-1")
@@ -11,6 +11,29 @@ def service(delay=0.0):
     s = SignIn(real=[REAL, MAIL, OTHER], fake=[FAKE], alert=alerts.append, isolate=cut.append,
                delay=delay, clock=lambda: now[0])
     return s, now, alerts, cut
+
+
+def test_a_hash_only_fake_login_detects_its_own_password_and_cuts():
+    # The product enrols a password fake HASH-only (the controller never holds a usable password). The decoy
+    # site must still recognise the fake's own password when the attacker harvests it and logs in -- it
+    # verifies the submitted password against the enrolled scrypt hash, not a stored plaintext.
+    now, alerts, cut = [100.0], [], []
+    hashed = Login("reports.lab", "ana", "", "laptop-1", password_hash=password_hash("minted-fp"))
+    s = SignIn(real=[REAL], fake=[hashed], alert=alerts.append, isolate=cut.append, clock=lambda: now[0])
+    # the fake's own (harvested) password -> login touch + cut, exactly like a plaintext fake
+    assert s.sign_in("reports.lab", "ana", "minted-fp", "10.0.0.5") is None
+    assert len(alerts) == 1 and alerts[0]["kind"] == "login" and alerts[0]["user"] == "ana"
+    assert cut == ["laptop-1"]
+    assert "minted-fp" not in str(alerts)                    # the password is never echoed in the touch
+
+
+def test_a_hash_only_fake_login_treats_a_wrong_password_as_a_visit():
+    now, alerts, cut = [100.0], [], []
+    hashed = Login("reports.lab", "ana", "", "laptop-1", password_hash=password_hash("minted-fp"))
+    s = SignIn(real=[REAL], fake=[hashed], alert=alerts.append, isolate=cut.append, clock=lambda: now[0])
+    assert s.sign_in("reports.lab", "ana", "wrong", "10.0.0.5") is None
+    assert len(alerts) == 1 and alerts[0]["kind"] == "visit" and alerts[0]["user"] is None
+    assert not cut                                           # one wrong password does not cut
 
 
 def test_a_real_login_works_and_raises_nothing():
@@ -31,13 +54,14 @@ def test_a_mistyped_password_warns_on_a_fake_name_but_does_not_cut():
     assert s.sign_in("mail.lab", "ana", "right horse", "10.0.0.5")               # the real user still gets in
 
 
-def test_repeated_guesses_on_a_fake_name_escalate_to_a_cut():
+def test_repeated_guesses_on_a_fake_name_cut_whoever_guessed_and_not_its_owner():
     s, _, alerts, cut = service()                                                # delay 0, escalate 3
     for i in range(3):
-        assert s.sign_in("reports.lab", "ana", f"guess{i}", "10.0.0.5") is None
+        assert s.sign_in("reports.lab", "ana", f"guess{i}", "203.0.113.7") is None
     assert [a["kind"] for a in alerts] == ["visit", "visit", "visit"]
-    assert cut == ["laptop-1"]                                                   # the third crossed the threshold
-    assert s.sign_in("mail.lab", "ana", "right horse", "10.0.0.5") is None       # the laptop is cut off
+    assert s.blocked == {"203.0.113.7"} and cut == []                            # the third crossed the threshold
+    assert s.sign_in("mail.lab", "ana", "right horse", "203.0.113.7") is None    # the guesser is cut off
+    assert s.sign_in("mail.lab", "ana", "right horse", "10.0.0.5")               # the employee is not
 
 
 def test_a_fake_login_cuts_off_the_laptop_it_was_planted_on_wherever_it_is_used():
@@ -143,3 +167,22 @@ def test_without_the_secret_there_is_no_cookie_detection():
     assert s.fake_cookies == {}
     assert s.valid("reports.lab", fake_session_token(b"seed", "reports.lab", "ana")) is None
     assert not any(a["kind"] == "fake-session" for a in alerts)
+
+
+def test_an_empty_password_is_never_a_fakes_own():
+    # A cookie fake is enrolled with no password at all, so nothing typed into the form can be its password.
+    alerts, cut = [], []
+    cookie_only = Login("reports.lab", "ana", "", "laptop-1")
+    s = SignIn([REAL], [cookie_only], alerts.append, cut.append, secret=b"seed")
+    assert s.sign_in("reports.lab", "ana", "", "203.0.113.7") is None
+    assert [a["kind"] for a in alerts] == ["visit"] and cut == []
+
+
+def test_a_login_kept_as_a_cookie_and_a_password_alarms_on_both():
+    alerts = []
+    fakes = [Login("reports.lab", "ana", "", "laptop-1", password_hash("minted")), Login("reports.lab", "ana", "", "laptop-1")]
+    for order in (fakes, fakes[::-1]):
+        s = SignIn([], order, alerts.append, [].append, secret=b"seed")
+        s.sign_in("reports.lab", "ana", "minted", "x")
+        s.valid("reports.lab", fake_session_token(b"seed", "reports.lab", "ana"), "x")
+    assert [a["kind"] for a in alerts] == ["login", "fake-session"] * 2

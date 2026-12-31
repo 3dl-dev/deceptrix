@@ -1,0 +1,7 @@
+# Go build artifacts. Binaries land at the module root when you build there (e.g. a GOOS=windows
+# cross-compile check); anchor the names with a leading / so they can't match source dirs like
+# cmd/agent or cmd/cookieplant.
+*.exe
+/agent
+/cookieplant
+/cookieplant.exe

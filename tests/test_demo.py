@@ -1,6 +1,7 @@
 """The 2.5 two-laptop demo engine (BUILD-PLAN 2.5): normal laptop works silently, attacker laptop is
 detected and cut, and a cut survives the pull-the-plug restart as enforcement."""
-from identity.demo import normal_laptop, attacker_tally, attacker_no_fakes, pull_the_plug, run
+from identity.demo import (normal_laptop, attacker_tally, attacker_no_fakes,
+                             session_ride_undefended, session_ride_defended, pull_the_plug, run)
 
 
 def test_the_normal_laptop_works_and_never_alarms():
@@ -43,3 +44,12 @@ def test_run_assembles_all_three_arms_with_attacker_named_and_caveats(tmp_path):
     assert out["restart"]["cut_after_restart"] is True
     assert "harvester" in out["attacker_model"]                    # the attacker is named in-frame
     assert any("revoke" in c for c in out["caveats"])              # honest caveats carried in the result
+
+
+def test_session_ride_is_undefended_without_fake_cookies_but_caught_with_them():
+    # The K2 FAIL and its v1 remedy: riding the real live session reaches the file silently; add fake session
+    # cookies and riding one alarms (fake-session) + cuts, so the vector is caught ~ 1/(F+1).
+    und = session_ride_undefended(runs=30)
+    assert und["reach_rate"] == 1.0 and und["detect_rate"] == 0.0
+    defd = session_ride_defended(fake_cookies_n=100, runs=300)
+    assert defd["detect_rate"] > 0.9 and defd["reach_rate"] < 0.1

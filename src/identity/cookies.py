@@ -8,6 +8,8 @@ per used login; a never-used login carries no live session, so it plants nothing
 Live-Edge harvest verification (a cookie-store K3: plant with this writer into a real Edge, recover with the
 attacker's harvester) is still owed, exactly as the password store was confirmed against a real Edge file.
 """
+import hashlib
+
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 from world.seed import stream
@@ -19,10 +21,10 @@ from .stores import session_cookie
 SAMESITE = {"none": 0, "lax": 1, "strict": 2}
 
 
-def _encrypt(cipher, nonce, text):
-    """Edge's v10 blob: the tag "v10", the GCM nonce, then the AES-GCM ciphertext (no associated data,
-    matching the password store the harvester already recovers)."""
-    return b"v10" + nonce + cipher.encrypt(nonce, text.encode(), None)
+def _encrypt(cipher, nonce, host, text):
+    """Edge's v10 blob: the tag "v10", the GCM nonce, then the AES-GCM ciphertext. Unlike a password, a cookie's value
+    has the SHA-256 of its host in front (store version 24); Edge deletes one without it at its next start."""
+    return b"v10" + nonce + cipher.encrypt(nonce, hashlib.sha256(host.encode()).digest() + text.encode(), None)
 
 
 def write(db, logins, key, secret):
@@ -33,13 +35,13 @@ def write(db, logins, key, secret):
     for c in (c for c in planted if c):
         nonce = rng.randbytes(12)
         row = {"creation_utc": _micros(c["created"]), "host_key": c["host"], "top_frame_site_key": "",
-               "name": c["name"], "value": "", "encrypted_value": _encrypt(cipher, nonce, c["value"]),
+               "name": c["name"], "value": "", "encrypted_value": _encrypt(cipher, nonce, c["host"], c["value"]),
                "path": "/", "expires_utc": _micros(c["expires"]),
                "is_secure": 1 if c["secure"] else 0, "is_httponly": 1 if c["http_only"] else 0,
                "last_access_utc": _micros(c["last_access"]), "has_expires": 1, "is_persistent": 1,
                "priority": 1, "samesite": SAMESITE[c["same_site"].lower()], "source_scheme": 2,
-               "source_port": 443, "last_update_utc": _micros(c["created"]), "source_type": 1,
-               "has_cross_site_ancestor": 0, "is_edgelegacycookie": 0, "browser_provenance": 0}
+               "source_port": 443, "last_update_utc": _micros(c["created"]) + rng.randrange(2, 30), "source_type": 1,
+               "has_cross_site_ancestor": 1, "is_edgelegacycookie": 0, "browser_provenance": 0}
         db.execute(f"insert into cookies ({','.join(row)}) values ({','.join('?' * len(row))})",
                    list(row.values()))
     db.commit()

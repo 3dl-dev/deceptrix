@@ -3,7 +3,7 @@ a touch of a real system must NEVER be reported, and every touch of a decoy MUST
 
 - `login`  = a fake's own username AND password.            -> alarm, cut the laptop.
 - `visit`  = a GET of a decoy site, OR a wrong password on   -> warn; user is null. One does not cut, but
-             a fake username.                                   repeated visits for a laptop escalate.
+             a fake username.                                   repeated wrong passwords cut the source.
 A real login, a real page view, and a real user's own typo (on a real name) are not touches at all.
 """
 import time
@@ -59,13 +59,14 @@ def test_a_wrong_password_on_a_fake_username_is_a_visit_but_does_not_cut_on_the_
     assert cut == []                                            # typo tolerance: no cut on the first
 
 
-def test_repeated_wrong_passwords_on_a_fake_username_escalate_to_a_cut():
+def test_repeated_wrong_passwords_on_a_fake_username_cut_the_source():
     touches, cut, signin = harness()                            # delay 0, default escalate threshold 3
     for i in range(3):
         assert signin.sign_in("decoy.corp.example", "ana", f"WRONG{i}", "9.9.9.9") is None
     assert [t["kind"] for t in touches] == ["visit", "visit", "visit"]   # every attempt warned
-    assert cut == ["LT-1"]                                      # the third crossed the threshold
-    assert signin.sign_in("real.corp.example", "ana", "real-pw", "1.2.3.4") is None  # laptop is cut now
+    assert signin.blocked == {"9.9.9.9"} and cut == []          # the third crossed the threshold
+    assert signin.sign_in("real.corp.example", "ana", "real-pw", "9.9.9.9") is None  # the source is cut now
+    assert signin.sign_in("real.corp.example", "ana", "real-pw", "1.2.3.4")          # the fake's owner is not
 
 
 def test_the_escalation_threshold_is_configurable():
@@ -76,9 +77,9 @@ def test_the_escalation_threshold_is_configurable():
     signin = SignIn(real, fake, touches.append, cut.append, 0.0, escalate=5)
     for i in range(4):
         signin.sign_in("decoy.corp.example", "ana", f"x{i}", "s")
-    assert cut == []                                            # four warnings, still under 5
+    assert signin.blocked == set()                              # four warnings, still under 5
     signin.sign_in("decoy.corp.example", "ana", "x4", "s")
-    assert cut == ["LT-1"]                                      # the fifth cuts
+    assert signin.blocked == {"s"} and cut == []                # the fifth cuts
 
 
 def test_an_unknown_username_is_not_a_touch():

@@ -46,6 +46,28 @@ func Survey(profileDir string) (Report, error) {
 	return r, nil
 }
 
+// SurveyWithCredentials is Survey plus the Credential Manager store, when a lister is given (nil skips
+// it, as off Windows). Credential Manager is name-keyed, so the agent passes our planted target names as
+// oursCreds; they are matched transiently in-process and never leave the machine (CONTRACTS §1).
+func SurveyWithCredentials(profileDir string, creds store.CredLister, oursCreds []string) (Report, error) {
+	r, err := Survey(profileDir)
+	if err != nil {
+		return r, err
+	}
+	if creds != nil {
+		s, err := store.SurveyCredentials(creds, oursCreds)
+		if err != nil {
+			return r, err
+		}
+		r.Stores = append(r.Stores, s)
+		r.TotalEntries += s.Entries
+		if s.InUse {
+			r.AnyInUse = true
+		}
+	}
+	return r, nil
+}
+
 func exists(p string) bool {
 	_, err := os.Stat(p)
 	return err == nil

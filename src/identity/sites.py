@@ -18,6 +18,35 @@ REFUSED = ("Invalid username or password.", "Incorrect username or password.",
            "The username or password is incorrect.", "Login failed. Please try again.")
 
 
+def _derive_identity(host, secret):
+    """The one place a site's seed-derived identity is drawn, in a fixed order. Returns the rng MID-STREAM
+    (so Site keeps drawing from the same position) plus (login_path, fields, cookie, refused). Any code that
+    needs only one of these -- e.g. the enrolment reply, which must tell the agent the cookie NAME to plant
+    under -- goes through this, so a standalone lookup and a built Site can never disagree."""
+    rng = stream(secret, f"site:{host}", 0)
+    login_path, fields = rng.choice(LOGIN_PATHS), rng.choice(FIELDS)
+    cookie, refused = rng.choice(COOKIES), rng.choice(REFUSED)
+    return rng, login_path, fields, cookie, refused
+
+
+def cookie_name(host, secret):
+    """The seed-derived cookie name for a host's decoy site: what the agent must plant its cookie under for
+    the ride to be recognised. The controller returns this per cookie fake so the agent never guesses it."""
+    return _derive_identity(host, secret)[3]
+
+
+def login_form(host, secret, origin):
+    """The fully-assembled saved-login form the agent plants for a password fake, so it submits to the decoy
+    sign-in the site actually serves. `origin` is that site's exact serving origin (scheme://authority) --
+    the serve layer's to supply, since scheme, port and realm are deployment facts, not seed-derived. The
+    login path and field names ARE seed-derived (the same draw the Site uses), so site and planted row agree.
+    The controller returns this verbatim; the agent never reassembles it."""
+    _, login_path, fields, _, _ = _derive_identity(host, secret)
+    base = origin.rstrip("/")
+    return {"origin_url": base + login_path, "signon_realm": base + "/",
+            "username_element": fields[0], "password_element": fields[1]}
+
+
 class Site:
     def __init__(self, host, words, secret, signin, on_visit=None, laptop=None):
         """words: the company's own, the only source of page names. on_visit+laptop mark a DECOY site:
@@ -26,11 +55,9 @@ class Site:
         words = sorted(set(words))
         if len(words) < FEWEST_WORDS:
             raise ValueError(f"a site needs at least {FEWEST_WORDS} of the company's words")
-        rng = stream(secret, f"site:{host}", 0)
+        rng, self.login_path, self.fields, self.cookie, self.refused = _derive_identity(host, secret)
         self.host, self.signin, self.on_visit, self.laptop = host, signin, on_visit, laptop
         self.name = re.split(r"[.\-_]", host)[0].title()
-        self.login_path, self.fields = rng.choice(LOGIN_PATHS), rng.choice(FIELDS)
-        self.cookie, self.refused = rng.choice(COOKIES), rng.choice(REFUSED)
         self.look = (f"body{{font-family:{rng.choice(['sans-serif', 'Arial', 'Verdana', 'Georgia'])};"
                      f"margin:{rng.randrange(8, 48)}px;color:#{rng.randrange(0x40):02x}{rng.randrange(0x40):02x}"
                      f"{rng.randrange(0x50):02x}}}")

@@ -143,3 +143,74 @@ def test_a_restart_re_enforces_prior_cuts_not_just_remembers_them(tmp_path):
     assert s.sign_in("mail.lab", "ana", "rp", "x") is None   # ana re-cut (user)
     assert "LT-1" in dropped and "LT-9" not in dropped       # laptop re-dropped; failed one is not
     assert s.sign_in("mail.lab", "bob", "bp", "x")           # an uncut user carries on
+
+
+def test_planted_handles_are_recorded_and_survive_replay(tmp_path):
+    # CONTRACTS §1/§2: after planting, the agent reports the native store handle keyed by the id it minted,
+    # so a later survey subtracts our fake as `ours` and remove/check targets the exact row.
+    j = tmp_path / "journal"
+    c = Controller(j)
+    c.enrol([{"id": "a1", "store": "cookies", "service": "f1.lab", "user": "ana", "laptop": "LT-1"}])
+    c.record_handles({"a1": "42"})          # cookie rowid, rendered as a string (opaque to the controller)
+    assert c.handle_of("a1") == "42"
+    assert c.handle_of("nope") is None
+    c2 = Controller(j)                      # restart: rebuilt from the journal, the agent kept nothing
+    assert c2.handle_of("a1") == "42"
+
+
+def test_record_handles_accumulates_across_calls(tmp_path):
+    c = Controller(tmp_path / "journal")
+    c.record_handles({"a1": "1"})
+    c.record_handles({"a2": "2"})
+    assert c.handle_of("a1") == "1" and c.handle_of("a2") == "2"
+
+
+def _planted(c):
+    c.enrol([{"id": "a1", "store": "cookies", "service": "f1.lab", "user": "ana", "laptop": "LT-1"},
+             {"id": "a2", "store": "passwords", "service": "f2.lab", "user": "ana", "laptop": "LT-1"}])
+    c.record_handles({"a1": "10", "a2": "20"})
+    return c
+
+
+def test_schedule_remove_lists_the_fake_with_its_handle_and_clears_on_forget(tmp_path):
+    # the operator rotates a fake out: /orders tells the agent to un-plant it (by its native handle); the
+    # order clears once the agent forgets it after removing the row -- no new ack endpoint, forget is the ack.
+    j = tmp_path / "journal"
+    c = _planted(Controller(j))
+    c.schedule_remove(["a1"])
+    assert c.agent_orders("LT-1")["remove"] == [{"id": "a1", "store": "cookies", "handle": "10"}]
+    assert Controller(j).agent_orders("LT-1")["remove"] == [{"id": "a1", "store": "cookies", "handle": "10"}]  # replay
+    c.forget(["a1"])
+    assert c.agent_orders("LT-1")["remove"] == [] and not c.is_planted("a1")
+
+
+def test_schedule_refresh_lists_the_record_and_clears_when_a_fresh_handle_is_reported(tmp_path):
+    # a cookie near expiry: /orders tells the agent to re-plant it; the order clears when the agent reports a
+    # fresh handle (record_handles) -- /planted is the ack, no new endpoint.
+    c = _planted(Controller(tmp_path / "journal"))
+    c.schedule_refresh(["a2"])
+    order = c.agent_orders("LT-1")["refresh"]
+    assert len(order) == 1 and order[0]["id"] == "a2" and order[0]["handle"] == "20"
+    assert order[0]["store"] == "passwords"                 # which row/columns to date-patch
+    assert order[0]["record"]["service"] == "f2.lab"        # descriptor for context (no dates: plant-local)
+    c.record_handles({"a2": "20"})                          # date-patched in place; SAME handle re-acked
+    assert c.agent_orders("LT-1")["refresh"] == [] and c.handle_of("a2") == "20"
+
+
+def test_agent_orders_is_empty_by_default(tmp_path):
+    assert _planted(Controller(tmp_path / "journal")).agent_orders("LT-1") == {"refresh": [], "remove": []}
+
+
+def test_a_batched_ack_clears_every_id_not_just_the_first(tmp_path):
+    # the agent sends ONE /planted re-reporting all refreshed handles and ONE /forget with all removed ids
+    # (one round-trip per pass); both must clear EVERY id in the batch, not only the first.
+    c = _planted(Controller(tmp_path / "journal"))
+    c.enrol([{"id": "a3", "store": "cookies", "service": "f3.lab", "user": "ana", "laptop": "LT-1"}])
+    c.record_handles({"a3": "30"})
+    c.schedule_refresh(["a1", "a2"])
+    c.schedule_remove(["a3"])
+    c.record_handles({"a1": "10", "a2": "20"})      # one batched /planted re-reporting both refreshed ids
+    assert c.agent_orders("LT-1")["refresh"] == []        # both cleared, not just a1
+    c.schedule_remove(["a1"])                        # and a batched /forget clears every removed id
+    c.forget(["a1", "a3"])
+    assert c.agent_orders("LT-1")["remove"] == [] and not c.is_planted("a1") and not c.is_planted("a3")

@@ -8,8 +8,8 @@ import "time"
 // Survey is what the agent reports to the controller for one store: counts only, never names or secrets.
 type Survey struct {
 	Store   string `json:"store"`
-	InUse   bool   `json:"in_use"`   // at least one entry of the person's own (not one of ours)
-	Entries int    `json:"entries"`  // count of the person's own entries (ours subtracted)
+	InUse   bool   `json:"in_use"`  // at least one entry of the person's own (not one of ours)
+	Entries int    `json:"entries"` // count of the person's own entries (ours subtracted)
 }
 
 // Entry is one entry's usage shape. It never leaves the laptop; it feeds the agent's own fitting.

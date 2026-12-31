@@ -4,7 +4,7 @@ from urllib.parse import urlencode
 import pytest
 
 from identity.signin import Login, SignIn
-from identity.sites import Site
+from identity.sites import Site, cookie_name, login_form
 
 WORDS = ["invoice", "supplier", "audit", "shipment", "payroll", "budget", "contract", "warehouse"]
 REAL, FAKE = Login("mail.lab", "ana", "right horse", "laptop-1"), Login("reports.lab", "ana", "never used", "laptop-1")
@@ -14,6 +14,34 @@ def lab():
     alerts = []
     signin = SignIn([REAL], [FAKE], alerts.append, lambda laptop: None)
     return Site("mail.lab", WORDS, b"s", signin), Site("reports.lab", WORDS, b"s", signin), alerts
+
+
+def test_cookie_name_is_the_single_source_for_a_sites_cookie():
+    # the agent must plant under the name the site will read; cookie_name() is that one derivation, so a
+    # built site and the standalone helper can never disagree -- for several hosts and secrets.
+    for secret in (b"s", b"other", b"\x00\x11seed"):
+        for host in ("mail.lab", "reports.lab", "git.corp", "s7.lab"):
+            assert cookie_name(host, secret) == Site(host, WORDS, secret, None).cookie
+
+
+def test_login_form_matches_the_sites_own_path_and_fields():
+    # the agent plants a password fake's login row pointing at the decoy sign-in; login_form assembles that
+    # row from the SAME seed-derived path + fields the site serves, plus the serve layer's origin, so the
+    # harvested-then-submitted login lands on the form the site verifies.
+    for secret in (b"s", b"other", b"\x00\x11seed"):
+        for host in ("mail.lab", "git.corp", "s7.lab"):
+            site = Site(host, WORDS, secret, None)
+            form = login_form(host, secret, f"https://{host}")
+            assert form["origin_url"] == f"https://{host}{site.login_path}"
+            assert form["signon_realm"] == f"https://{host}/"
+            assert (form["username_element"], form["password_element"]) == tuple(site.fields)
+
+
+def test_login_form_takes_the_origin_verbatim_including_a_port():
+    # the serve layer owns the exact origin (scheme, port); login_form never guesses it
+    form = login_form("mail.lab", b"s", "http://mail.lab:8443")
+    assert form["origin_url"].startswith("http://mail.lab:8443/")
+    assert form["signon_realm"] == "http://mail.lab:8443/"
 
 
 def enter(site, user, password):

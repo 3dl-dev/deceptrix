@@ -27,8 +27,8 @@ func loginDataFixture(t *testing.T) string {
 	}
 	ins := `insert into logins (origin_url, username_value, signon_realm, date_created, blacklisted_by_user, scheme, times_used, date_last_used) values (?,?,?,?,0,0,?,?)`
 	rows := []struct {
-		realm, user      string
-		timesUsed, last  int64
+		realm, user     string
+		timesUsed, last int64
 	}{
 		{"https://reports.lab/", "ana", 4, created + 9_000_000}, // id 1 (ours)
 		{"https://mail.lab/", "ana", 7, created + 5_000_000},    // id 2 (real, used)

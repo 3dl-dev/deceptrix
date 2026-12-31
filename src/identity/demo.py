@@ -6,10 +6,12 @@ the cut is re-enforced, not merely remembered.
 
 Built from the proven pieces (SignIn decision, Controller durable record, serve.reapply_cuts boot wiring);
 the engine returns a structured result so a narrator (tools/demo/run_demo.py) or a test can read it."""
+import random
+
 from .attack import reach_run
 from .controller import Controller
 from .serve import reapply_cuts
-from .signin import Login, SignIn
+from .signin import Login, SignIn, fake_session_token
 
 PRIZE = Login("files.lab", "ana", "realpw", "LT-NORMAL")
 WORK = [PRIZE, Login("mail.lab", "ana", "mp", "LT-NORMAL"), Login("wiki.lab", "ana", "wp", "LT-NORMAL")]
@@ -79,6 +81,43 @@ def pull_the_plug(journal_path):
             "orders_in_journal": [o["target"] for o in back.orders()]}
 
 
+def _session_ride(fake_cookies_n, runs, defended):
+    prize = Login("files.lab", "ana", "realpw", "LT-DECOY")
+    cookie_fakes = ([Login(f"ride{i}.lab", "ana", f"cp{i}", "LT-DECOY") for i in range(fake_cookies_n)]
+                    if defended else [])
+    secret = b"demo-seed" if defended else b""
+    out = []
+    for seed in range(runs):
+        alerts, cuts = [], []
+        s = SignIn([prize], cookie_fakes, alerts.append, cuts.append, delay=0.0, secret=secret)
+        real_tok = s.sign_in(prize.service, prize.user, prize.password, "10.0.0.5")   # the real live session
+        rides = [(prize.service, real_tok, True)] + [
+            (f.service, fake_session_token(secret, f.service, f.user), False) for f in cookie_fakes]
+        random.Random(seed).shuffle(rides)
+        reached = False
+        for service, tok, is_real in rides:
+            who = s.valid(service, tok, "attacker")
+            if is_real and who:
+                reached = True
+                break
+        out.append((reached, any(a["kind"] == "fake-session" for a in alerts)))
+    return {"runs": runs, "fakes": fake_cookies_n,
+            "reached": sum(r for r, _ in out), "detected": sum(d for _, d in out),
+            "reach_rate": sum(r for r, _ in out) / runs, "detect_rate": sum(d for _, d in out) / runs}
+
+
+def session_ride_undefended(runs=20):
+    """Before v1's fake session cookies: the attacker rides the one real live session, reaches the file and
+    touches nothing -- the K2 session-ride FAIL (0/10) that put fake session cookies into v1."""
+    return _session_ride(0, runs, defended=False)
+
+
+def session_ride_defended(fake_cookies_n=100, runs=20):
+    """With fake session cookies planted alongside the real one: riding a fake alarms ("fake-session") and
+    cuts, so the session-ride vector is caught like a fake login -- reach falls to ~ 1/(F+1)."""
+    return _session_ride(fake_cookies_n, runs, defended=True)
+
+
 CAVEATS = ("in-process sim -- not real Microsoft/Google/AWS sign-in, and not a human attacker",
            "detection is instant; PREVENTION of copied real creds needs a near-realtime session revoke "
            "(a 15-min provider revoke leaves a window -- see 2.4)")
@@ -87,6 +126,8 @@ CAVEATS = ("in-process sim -- not real Microsoft/Google/AWS sign-in, and not a h
 def run(journal_path, fakes_n=100, runs=20):
     return {"attacker_model": ATTACKER, "caveats": list(CAVEATS),
             "baseline_no_fakes": attacker_no_fakes(runs),      # arm 1: must never cut
-            "attacker": attacker_tally(fakes_n, runs),          # arm 2: with our fakes
+            "attacker": attacker_tally(fakes_n, runs),          # arm 2: with our fakes (login harvest)
+            "session_ride": {"undefended": session_ride_undefended(runs),
+                             "defended": session_ride_defended(fakes_n, runs)},   # arm 2b: the K2 FAIL, now fixed
             "normal": normal_laptop(),                          # arm 3: employee, no false alarm
             "restart": pull_the_plug(journal_path)}

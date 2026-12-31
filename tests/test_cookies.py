@@ -1,6 +1,7 @@
 """Fake session cookies planted into a real Edge Cookies DB (version 24, tests/data/edge_cookies_schema.sql).
 The writer must satisfy every NOT NULL column and the unique index, keep the plaintext value empty like Edge,
 and encrypt the token with the same v10/AES-GCM scheme the password store uses. One cookie per used login."""
+import hashlib
 import sqlite3
 from datetime import timedelta
 from pathlib import Path
@@ -48,8 +49,9 @@ def test_the_value_is_encrypted_v10_the_plaintext_column_is_empty_and_it_round_t
     row = db_with(saved).execute("select * from cookies").fetchone()
     assert row["value"] == "" and row["encrypted_value"][:3] == b"v10"   # Edge: plaintext empty, blob in v10
     blob = row["encrypted_value"]
-    token = AESGCM(KEY).decrypt(blob[3:15], blob[15:], None).decode()
-    assert token == fake_session_token(b"s", saved.site.host, saved.user)  # the token the service recognises
+    value = AESGCM(KEY).decrypt(blob[3:15], blob[15:], None)
+    assert value[:32] == hashlib.sha256(saved.site.host.encode()).digest()          # without it Edge deletes the cookie
+    assert value[32:].decode() == fake_session_token(b"s", saved.site.host, saved.user)  # what the service recognises
 
 
 def test_name_host_dates_and_flags_match_the_record_projection():

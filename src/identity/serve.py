@@ -29,14 +29,15 @@ def _sink(target):
     return write
 
 
-def build(config, log, isolate, cut_log=None):
+def build(config, log, isolate, cut_log=None, block=lambda source: None):
     alert = _sink(log)
     record_cut = _sink(cut_log)
 
     real, fake = ([Login(*x) for x in config[kind]] for kind in ("real", "fake"))
     secret = bytes.fromhex(config["secret"])
     # the install seed goes to SignIn too, so planted fake session cookies are recognised (ride detection)
-    signin = SignIn(real, fake, alert, isolate, config["delay"], cut_log=record_cut, secret=secret)
+    signin = SignIn(real, fake, alert, isolate, config["delay"], cut_log=record_cut, secret=secret,
+                    block=block, laptop_at={a: laptop for laptop, a in config.get("laptops", {}).items()}.get)
     prize = config.get("file_service") or {}      # one host may hold the file the attack must reach
     real_hosts = {x.service for x in real}
     decoy_laptop = {x.service: x.laptop for x in fake if x.service not in real_hosts}  # a host only in fakes
@@ -107,16 +108,19 @@ def server(sites, signin, address):
     return web
 
 
+def block(address):
+    """Cuts an address off here. In the lab every site is on this machine."""
+    subprocess.run(["iptables", "-I", "INPUT", "-s", address, "-j", "DROP"], check=True)
+
+
 def drop(addresses):
-    """Cuts a laptop off here. In the lab every site is on this machine."""
-    def isolate(laptop):
-        subprocess.run(["iptables", "-I", "INPUT", "-s", addresses[laptop], "-j", "DROP"], check=True)
-    return isolate
+    """Cuts a laptop off here, by its address."""
+    return lambda laptop: block(addresses[laptop])
 
 
 def main(config, log, address, cert=None, key=None):
     config = json.loads(Path(config).read_text())
-    sites, signin = build(config, log, drop(config["laptops"]))
+    sites, signin = build(config, log, drop(config["laptops"]), block=block)
     web = server(sites, signin, (address, 443 if cert else 80))
     if cert:
         context = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
@@ -129,7 +133,7 @@ if __name__ == "__main__":
     main(*sys.argv[1:])
 
 
-def reapply_cuts(controller, signin, isolate):
+def reapply_cuts(controller, signin, isolate, block=lambda source: None):
     """On boot, re-apply enforcement for every cut still in force in the controller's journal (applied
     only). The controller is the durable record; this makes a restarted system re-assert the cuts rather
     than merely remember them (CONTRACTS §5-§6; the demo's pull-the-plug test)."""
@@ -138,3 +142,5 @@ def reapply_cuts(controller, signin, isolate):
         signin.enforce_cut(target)
         if "laptop" in target:
             isolate(target["laptop"])
+        elif "source" in target:
+            block(target["source"])

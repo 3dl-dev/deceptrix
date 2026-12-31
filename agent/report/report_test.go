@@ -67,3 +67,48 @@ func TestSurveySkipsMissingStores(t *testing.T) {
 		t.Fatalf("want empty report for a profile with no stores, got %+v", r)
 	}
 }
+
+// SurveyWithCredentials folds the Credential Manager store into the aggregate when a lister is given,
+// subtracting our planted targets by name; a nil lister (off Windows) leaves the browser stores alone.
+func TestSurveyWithCredentials(t *testing.T) {
+	dir := t.TempDir() // no browser stores present: isolates the Credential Manager contribution
+	lister := func() ([]string, error) {
+		return []string{"git.corp", "vpn.corp", "fake.corp"}, nil
+	}
+	r, err := SurveyWithCredentials(dir, lister, []string{"fake.corp"})
+	if err != nil {
+		t.Fatal(err)
+	}
+	var cred *struct {
+		entries int
+		inUse   bool
+	}
+	for _, s := range r.Stores {
+		if s.Store == "credential_manager" {
+			cred = &struct {
+				entries int
+				inUse   bool
+			}{s.Entries, s.InUse}
+		}
+	}
+	if cred == nil {
+		t.Fatal("credential_manager store missing from the aggregate")
+	}
+	if cred.entries != 2 || !cred.inUse {
+		t.Errorf("credential_manager = {entries %d inUse %v}, want {2 true}", cred.entries, cred.inUse)
+	}
+	if r.TotalEntries != 2 || !r.AnyInUse {
+		t.Errorf("rollup = {total %d anyInUse %v}, want {2 true}", r.TotalEntries, r.AnyInUse)
+	}
+
+	// nil lister: no credential_manager store at all.
+	r2, err := SurveyWithCredentials(dir, nil, nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, s := range r2.Stores {
+		if s.Store == "credential_manager" {
+			t.Error("nil lister should not add a credential_manager store")
+		}
+	}
+}

@@ -9,59 +9,15 @@ package main
 
 import (
 	"database/sql"
-	"encoding/base64"
-	"encoding/json"
 	"flag"
 	"fmt"
 	"os"
-	"strings"
 	"time"
-	"unsafe"
 
 	"deceptrix/agent/store"
+	"deceptrix/agent/winkey"
 	_ "modernc.org/sqlite"
-	"golang.org/x/sys/windows"
 )
-
-var crypt32 = windows.NewLazySystemDLL("crypt32.dll")
-var procUnprotect = crypt32.NewProc("CryptUnprotectData")
-
-// dpapiUnprotect calls CryptUnprotectData in the current user's context.
-func dpapiUnprotect(in []byte) ([]byte, error) {
-	var out windows.DataBlob
-	inBlob := windows.DataBlob{Size: uint32(len(in)), Data: &in[0]}
-	r, _, err := procUnprotect.Call(uintptr(unsafe.Pointer(&inBlob)), 0, 0, 0, 0, 0,
-		uintptr(unsafe.Pointer(&out)))
-	if r == 0 {
-		return nil, fmt.Errorf("CryptUnprotectData failed: %v", err)
-	}
-	defer windows.LocalFree(windows.Handle(unsafe.Pointer(out.Data)))
-	return append([]byte(nil), unsafe.Slice(out.Data, out.Size)...), nil
-}
-
-// edgeKey reads os_crypt.encrypted_key from Local State, strips the 5-byte "DPAPI" prefix and unprotects it.
-func edgeKey(localState string) ([]byte, error) {
-	raw, err := os.ReadFile(localState)
-	if err != nil {
-		return nil, err
-	}
-	var ls struct {
-		OSCrypt struct {
-			EncryptedKey string `json:"encrypted_key"`
-		} `json:"os_crypt"`
-	}
-	if err := json.Unmarshal(raw, &ls); err != nil {
-		return nil, err
-	}
-	blob, err := base64.StdEncoding.DecodeString(ls.OSCrypt.EncryptedKey)
-	if err != nil {
-		return nil, err
-	}
-	if !strings.HasPrefix(string(blob), "DPAPI") {
-		return nil, fmt.Errorf("encrypted_key is not DPAPI-wrapped")
-	}
-	return dpapiUnprotect(blob[5:])
-}
 
 func main() {
 	localState := flag.String("localstate", "", "path to Edge Local State")
@@ -69,12 +25,13 @@ func main() {
 	host := flag.String("host", "", "cookie host_key")
 	name := flag.String("name", "", "cookie name")
 	token := flag.String("token", "", "the fake session token (plaintext) to encrypt and plant")
-	remove := flag.Bool("remove", false, "delete the row (host_key,name) instead of planting it (undoes a plant)")
+	remove := flag.Bool("remove", false, "delete the planted row by its -rowid (undoes a plant)")
+	rowid := flag.Int64("rowid", 0, "native handle (rowid) a plant returned, for -remove")
 	flag.Parse()
 
 	if *remove {
-		if *cookiesDB == "" || *host == "" || *name == "" {
-			fmt.Println("ERROR: -remove needs -cookies -host -name")
+		if *cookiesDB == "" || *rowid == 0 {
+			fmt.Println("ERROR: -remove needs -cookies -rowid (the rowid a plant printed)")
 			os.Exit(2)
 		}
 		db, err := sql.Open("sqlite", "file:"+*cookiesDB)
@@ -83,13 +40,12 @@ func main() {
 			os.Exit(1)
 		}
 		defer db.Close()
-		res, err := db.Exec(`delete from cookies where host_key=? and name=?`, *host, *name)
+		n, err := store.RemoveCookie(db, *rowid)
 		if err != nil {
 			fmt.Println("ERROR delete:", err)
 			os.Exit(1)
 		}
-		n, _ := res.RowsAffected()
-		fmt.Printf("REMOVED host=%s name=%s rows=%d\n", *host, *name, n)
+		fmt.Printf("REMOVED rowid=%d rows=%d\n", *rowid, n)
 		return
 	}
 
@@ -98,14 +54,9 @@ func main() {
 		os.Exit(2)
 	}
 
-	key, err := edgeKey(*localState)
+	key, err := winkey.EdgeKey(*localState)
 	if err != nil {
 		fmt.Println("ERROR key:", err)
-		os.Exit(1)
-	}
-	enc, err := store.V10(key, *token)
-	if err != nil {
-		fmt.Println("ERROR encrypt:", err)
 		os.Exit(1)
 	}
 
@@ -115,19 +66,12 @@ func main() {
 		os.Exit(1)
 	}
 	defer db.Close()
-	created := store.ToChrome(time.Now())
-	expires := created + int64(14*24*time.Hour/time.Microsecond)
-	// OR REPLACE so re-planting the same cookie refreshes it rather than hitting the unique index
-	// (host_key, top_frame_site_key, has_cross_site_ancestor, name, path, source_scheme, source_port).
-	_, err = db.Exec(`insert or replace into cookies
-		(creation_utc, host_key, top_frame_site_key, name, value, encrypted_value, path, expires_utc,
-		 is_secure, is_httponly, last_access_utc, has_expires, is_persistent, priority, samesite,
-		 source_scheme, source_port, last_update_utc, source_type, has_cross_site_ancestor)
-		values (?,?,'',?, '', ?, '/', ?, 1,1,?,1,1,1,1,2,443,?,1,0)`,
-		created, *host, *name, enc, expires, created, created)
+	// The shared, Linux-tested plant path (store.PlantCookie): v10-encrypt under the DPAPI key and
+	// upsert in place so a re-plant refreshes the row and keeps its native handle.
+	id, err := store.PlantCookie(db, key, store.CookiePlant{Host: *host, Name: *name, Token: *token, Created: time.Now()})
 	if err != nil {
-		fmt.Println("ERROR insert:", err)
+		fmt.Println("ERROR plant:", err)
 		os.Exit(1)
 	}
-	fmt.Printf("PLANTED host=%s name=%s key_len=%d blob_len=%d\n", *host, *name, len(key), len(enc))
+	fmt.Printf("PLANTED host=%s name=%s key_len=%d rowid=%d\n", *host, *name, len(key), id)
 }
